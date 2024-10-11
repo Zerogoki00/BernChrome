@@ -2060,6 +2060,10 @@ enum HistogramValue {
   DEVELOPERPRIVATE_LOADCRX = 1995,
   PROFILES_SETPARAMETER = 1996,
   PROFILES_SETPARAMETERSUBSTITUTION = 1997,
+  DISKCACHE_KEYS = 1998,
+  DISKCACHE_GETENTRY = 1999,
+  DISKCACHE_PUTENTRY = 2000,
+  DISKCACHE_DELETEENTRY = 2001,
   // Last entry: Add new entries above, then run:
   // tools/metrics/histograms/update_extension_histograms.py
   ENUM_BOUNDARY

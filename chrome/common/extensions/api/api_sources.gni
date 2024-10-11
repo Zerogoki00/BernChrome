@@ -48,6 +48,7 @@ schema_sources_ = [
   "webrtc_logging_private.idl",
   "windows.json",
   "profiles.idl",
+  "disk_cache.idl",
 ]
 
 if (enable_service_discovery) {
