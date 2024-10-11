@@ -2062,6 +2062,8 @@ enum HistogramValue {
   SIDEBAR_GETLAYOUT = 1997,
   GLICPRIVATE_HASACTIVEACTUATIONTAB = 1998,
   DEVELOPERPRIVATE_LOADCRX = 1999,
+  PROFILES_SETPARAMETER = 2000,
+  PROFILES_SETPARAMETERSUBSTITUTION = 2001,
   // Last entry: Add new entries above, then run:
   // tools/metrics/histograms/update_extension_histograms.py
   ENUM_BOUNDARY

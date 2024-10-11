@@ -187,6 +187,10 @@
       "0D9E73D7176D542D1CDD17F148C15EFED3F574C0" // Contextual Tasks Component Extension
     ]
   }],
+  "profiles": {
+    "channel": "stable",
+    "extension_types": ["extension", "legacy_packaged_app"]
+  },
   "crashReportPrivate": {
     "channel": "dev",
     "extension_types": ["extension", "legacy_packaged_app", "platform_app"],

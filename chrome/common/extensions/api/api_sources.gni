@@ -48,6 +48,7 @@ schema_sources_ = [
   # as such do not belong in a conditional.
   "webrtc_logging_private.idl",
   "windows.json",
+  "profiles.idl",
 ]
 
 if (enable_service_discovery) {
