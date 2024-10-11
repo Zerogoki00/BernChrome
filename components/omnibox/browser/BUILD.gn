@@ -70,6 +70,7 @@ aggregate_vector_icons("omnibox_vector_icons") {
     "extension_filled.icon",
     "find_in_page.icon",
     "find_in_page_chrome_refresh_old.icon",
+    "hash_net.icon",
     "http_chrome_refresh_old.icon",
     "http_old.icon",
     "incognito.icon",

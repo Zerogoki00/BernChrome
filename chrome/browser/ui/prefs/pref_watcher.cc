@@ -91,6 +91,9 @@ const char* const kWebPrefsToObserve[] = {
 #endif
     prefs::kPageColorsBlockList,
     prefs::kXSLTDeprecationBannerSuppressed,
+    prefs::kHashNetOn,
+    prefs::kHashNetAgentsList,
+    prefs::kHashNetPrivateKey,
 };
 
 }  // namespace
