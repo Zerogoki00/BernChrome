@@ -115,6 +115,10 @@ class CONTENT_EXPORT GeneratedCodeCacheContext
       base::span<const uint8_t> cache_key);
 #endif  // !BUILDFLAG(IS_FUCHSIA)
 
+  base::FilePath generated_js_code_cache_path() const { return generated_js_code_cache_path_; }
+  base::FilePath generated_wasm_code_cache_path() const { return generated_wasm_code_cache_path_; }
+  base::FilePath generated_webui_js_code_cache_path() const { return generated_webui_js_code_cache_path_; }
+
  private:
   friend class base::RefCountedThreadSafe<GeneratedCodeCacheContext>;
   ~GeneratedCodeCacheContext();
@@ -125,6 +129,10 @@ class CONTENT_EXPORT GeneratedCodeCacheContext
   void ShutdownOnThreadForTesting(
       base::OnceClosure callback,
       DedicatedTaskRunnerForResource task_runner_for_resource);
+
+  base::FilePath generated_js_code_cache_path_;
+  base::FilePath generated_wasm_code_cache_path_;
+  base::FilePath generated_webui_js_code_cache_path_;
 
   // Created, used and deleted on the code cache thread. Disabled when
   // PersistentCacheForCodeCache is enabled.
