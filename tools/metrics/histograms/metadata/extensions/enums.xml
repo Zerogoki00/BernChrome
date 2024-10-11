@@ -2948,6 +2948,8 @@ Called by update_extension_histograms.py.-->
   <int value="1993" label="EXPERIMENTALAIDATA_GETTEXTSURROUNDINGSELECTION"/>
   <int value="1994" label="CONTEXTUALTASKSPRIVATE_REGISTERAIMTHREADFORPROMO"/>
   <int value="1995" label="DEVELOPERPRIVATE_LOADCRX"/>
+  <int value="1996" label="PROFILES_SETPARAMETER"/>
+  <int value="1997" label="PROFILES_SETPARAMETERSUBSTITUTION"/>
 </enum>
 
 <!-- LINT.ThenChange(//extensions/browser/extension_function_histogram_value.h:HistogramValue) -->
@@ -3349,6 +3351,7 @@ Called by update_extension_permission.py.-->
   <int value="273" label="kPublicSuffix"/>
   <int value="274" label="kEnterpriseWebrtc"/>
   <int value="275" label="kMimeTypesHandlerPdf"/>
+  <int value="276" label="kProfiles"/>
 </enum>
 
 <enum name="ExtensionPinReason">

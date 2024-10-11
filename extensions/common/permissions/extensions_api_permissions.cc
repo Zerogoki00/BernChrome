@@ -163,6 +163,7 @@ constexpr APIPermissionInfo::InitInfo permissions_to_register[] = {
     {APIPermissionID::kWebView, "webview",
      APIPermissionInfo::kFlagCannotBeOptional},
     {APIPermissionID::kWindowShape, "app.window.shape"},
+    {APIPermissionID::kProfiles, "profiles"},
 };
 
 }  // namespace
