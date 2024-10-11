@@ -2960,6 +2960,10 @@ Called by update_extension_histograms.py.-->
   <int value="2003" label="DISKCACHE_GETENTRY"/>
   <int value="2004" label="DISKCACHE_PUTENTRY"/>
   <int value="2005" label="DISKCACHE_DELETEENTRY"/>
+  <int value="2006" label="HSTSCACHE_KEYS"/>
+  <int value="2007" label="HSTSCACHE_GETENTRY"/>
+  <int value="2008" label="HSTSCACHE_PUTENTRY"/>
+  <int value="2009" label="HSTSCACHE_DELETEENTRY"/>
 </enum>
 
 <!-- LINT.ThenChange(//extensions/browser/extension_function_histogram_value.h:HistogramValue) -->
@@ -3363,6 +3367,7 @@ Called by update_extension_permission.py.-->
   <int value="275" label="kMimeTypesHandlerPdf"/>
   <int value="276" label="kProfiles"/>
   <int value="277" label="kDiskCache"/>
+  <int value="278" label="kHstsCache"/>
 </enum>
 
 <enum name="ExtensionPinReason">
