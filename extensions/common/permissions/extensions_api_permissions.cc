@@ -165,6 +165,7 @@ constexpr APIPermissionInfo::InitInfo permissions_to_register[] = {
     {APIPermissionID::kWindowShape, "app.window.shape"},
     {APIPermissionID::kProfiles, "profiles"},
     {APIPermissionID::kDiskCache, "diskCache"},
+    {APIPermissionID::kHstsCache, "hstsCache"},
 };
 
 }  // namespace

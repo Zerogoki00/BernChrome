@@ -2064,6 +2064,10 @@ enum HistogramValue {
   DISKCACHE_GETENTRY = 1999,
   DISKCACHE_PUTENTRY = 2000,
   DISKCACHE_DELETEENTRY = 2001,
+  HSTSCACHE_KEYS = 2002,
+  HSTSCACHE_GETENTRY = 2003,
+  HSTSCACHE_PUTENTRY = 2004,
+  HSTSCACHE_DELETEENTRY = 2005,
   // Last entry: Add new entries above, then run:
   // tools/metrics/histograms/update_extension_histograms.py
   ENUM_BOUNDARY
