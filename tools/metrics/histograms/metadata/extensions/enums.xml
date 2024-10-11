@@ -2964,6 +2964,7 @@ Called by update_extension_histograms.py.-->
   <int value="2007" label="HSTSCACHE_GETENTRY"/>
   <int value="2008" label="HSTSCACHE_PUTENTRY"/>
   <int value="2009" label="HSTSCACHE_DELETEENTRY"/>
+  <int value="2010" label="SQLITECACHE_EXEC"/>
 </enum>
 
 <!-- LINT.ThenChange(//extensions/browser/extension_function_histogram_value.h:HistogramValue) -->
@@ -3368,6 +3369,7 @@ Called by update_extension_permission.py.-->
   <int value="276" label="kProfiles"/>
   <int value="277" label="kDiskCache"/>
   <int value="278" label="kHstsCache"/>
+  <int value="279" label="kSqliteCache"/>
 </enum>
 
 <enum name="ExtensionPinReason">

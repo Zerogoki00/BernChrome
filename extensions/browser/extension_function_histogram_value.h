@@ -2072,6 +2072,7 @@ enum HistogramValue {
   HSTSCACHE_GETENTRY = 2007,
   HSTSCACHE_PUTENTRY = 2008,
   HSTSCACHE_DELETEENTRY = 2009,
+  SQLITECACHE_EXEC = 2010,
   // Last entry: Add new entries above, then run:
   // tools/metrics/histograms/update_extension_histograms.py
   ENUM_BOUNDARY
