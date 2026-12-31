@@ -49,6 +49,7 @@ import org.chromium.chrome.browser.app.MainLayoutSwitcher;
 import org.chromium.chrome.browser.crash.ChromePureJavaExceptionReporter;
 import org.chromium.chrome.browser.customtabs.CustomTabDelegateFactory;
 import org.chromium.chrome.browser.flags.ChromeFeatureList;
+import org.chromium.chrome.browser.night_mode.NightModeUtils;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.tab.Tab;
 import org.chromium.chrome.browser.tab.TabBuilder;
@@ -401,6 +402,10 @@ public class WarmupManager {
     }
 
     static void applyThemeOverlays(Context context) {
+        if (NightModeUtils.isAmoledThemeEnabled()) {
+            context.getTheme().applyStyle(R.style.ThemeOverlay_BrowserUI_Amoled, true);
+        }
+
         // TODO(twellington): Look at improving code sharing with ChromeBaseAppCompatActivity
         // if the number of these overlays grows. The two below are experimental / are planned to be
         // removed by mid 2025 or sooner.

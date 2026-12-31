@@ -414,6 +414,9 @@ public class ChromeBaseAppCompatActivity extends AppCompatActivity
         super.onConfigurationChanged(newConfig);
         NightModeUtils.updateConfigurationForNightMode(
                 this, mNightModeStateProvider.isInNightMode(), newConfig);
+        if (NightModeUtils.isAmoledThemeEnabled()) {
+            applySingleThemeOverlay(R.style.ThemeOverlay_BrowserUI_Amoled);
+        }
         // newConfig will have the default system locale so reapply the app locale override if
         // needed: https://crbug.com/40197440
         GlobalAppLocaleController.getInstance().maybeOverrideContextConfig(this);
@@ -598,6 +601,10 @@ public class ChromeBaseAppCompatActivity extends AppCompatActivity
             }
         }
 
+        if (NightModeUtils.isAmoledThemeEnabled()) {
+            applySingleThemeOverlay(R.style.ThemeOverlay_BrowserUI_Amoled);
+        }
+
         // TODO(https://crbug.com/392634251): Explore setting elegantTextHeight to 'true' on older
         // OS versions.
         if (ChromeFeatureList.sAndroidElegantTextHeight.isEnabled()
@@ -627,8 +634,12 @@ public class ChromeBaseAppCompatActivity extends AppCompatActivity
 
     /** Sets the default task description that will appear in the recents UI. */
     protected void setDefaultTaskDescription() {
-        final TaskDescription taskDescription =
-                new TaskDescription(null, null, getColor(R.color.default_task_description_color));
+        @ColorInt
+        int color =
+                NightModeUtils.isAmoledThemeEnabled()
+                        ? SemanticColorUtils.getDefaultBgColor(this)
+                        : getColor(R.color.default_task_description_color);
+        final TaskDescription taskDescription = new TaskDescription(null, null, color);
         setTaskDescription(taskDescription);
     }
 

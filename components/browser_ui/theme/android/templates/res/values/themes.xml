@@ -433,6 +433,23 @@ Note: This is a jinja2 template, processed at build time into the final resource
         <!-- TODO(crbug.com/438804527): Update Incognito theme overlay with missing attributes. -->
     </style>
 
+    <!-- BernChrome AMOLED pure-black dark surface overlay. Applied after
+         DynamicColors so accent colors are preserved while surfaces use true black. -->
+    <style name="ThemeOverlay.BrowserUI.Amoled" parent="">
+        <item name="android:colorBackground">@color/amoled_surface</item>
+        <item name="colorSurface">@color/amoled_surface</item>
+        <item name="colorSurfaceDim">@color/amoled_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/amoled_surface</item>
+        <item name="colorSurfaceContainerLow">@color/amoled_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/amoled_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/amoled_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amoled_surface_container_highest</item>
+        <item name="colorSurfaceBright">@color/amoled_surface_bright</item>
+        <item name="colorSurfaceVariant">@color/amoled_surface_variant</item>
+        <item name="colorOutlineVariant">@color/amoled_outline_variant</item>
+        <item name="elevationOverlayEnabled">false</item>
+    </style>
+
     <!-- Test only theme, forcing light colors. -->
     <style name="ThemeOverlay.BrowserUI.ForcedLightForTesting" parent="">
         {{ color_palette_light_attributes() }}

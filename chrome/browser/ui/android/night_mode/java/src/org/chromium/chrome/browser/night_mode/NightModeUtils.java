@@ -120,6 +120,13 @@ public class NightModeUtils {
     }
 
     /**
+     * @return Whether the AMOLED pure-black theme is currently selected.
+     */
+    public static boolean isAmoledThemeEnabled() {
+        return getThemeSetting() == ThemeType.AMOLED;
+    }
+
+    /**
      * Sets the theme setting. This may trigger activity recreation if the effective night mode
      * changes.
      *
@@ -139,6 +146,8 @@ public class NightModeUtils {
      */
     public static String getThemeSettingTitle(Context context, @ThemeType int theme) {
         switch (theme) {
+            case ThemeType.AMOLED:
+                return context.getString(R.string.amoled_mode);
             case ThemeType.DARK:
                 return context.getString(R.string.dark_mode);
             case ThemeType.LIGHT:

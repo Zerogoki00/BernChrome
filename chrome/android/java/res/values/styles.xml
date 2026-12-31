@@ -108,6 +108,10 @@ found in the LICENSE file.
         <item name="android:colorAccent">@macro/preference_category_text_color_contained</item>
     </style>
 
+    <style name="ThemeOverlay.Chromium.Settings.Amoled" parent="">
+        <item name="colorSurfaceContainerHigh">@color/amoled_surface</item>
+    </style>
+
     <style name="ThemeOverlay.Chromium.Settings.InputFields" parent="">
         <item name="textInputStyle">@style/Widget.Chromium.Settings.TextInputLayout.OutlinedBox</item>
         <item name="autoCompleteTextViewStyle">@style/Widget.Chromium.Settings.AutoCompleteTextView.OutlinedBox</item>
