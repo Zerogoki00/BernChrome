@@ -76,6 +76,7 @@ public class ProxyCustomConfigPreference extends Preference {
     private boolean mIsBinding;
 
     // Bound views.
+    private @Nullable View mRootView;
     private @Nullable TextInputLayout mTypeLayout;
     private @Nullable AutoCompleteTextView mTypeDropdown;
     private @Nullable View mFixedContainer;
@@ -141,6 +142,7 @@ public class ProxyCustomConfigPreference extends Preference {
     @Override
     public void onBindViewHolder(PreferenceViewHolder holder) {
         super.onBindViewHolder(holder);
+        mRootView = holder.itemView;
 
         mTypeLayout = (TextInputLayout) holder.findViewById(R.id.proxy_type_layout);
         mTypeDropdown = (AutoCompleteTextView) holder.findViewById(R.id.proxy_type_dropdown);
@@ -285,6 +287,9 @@ public class ProxyCustomConfigPreference extends Preference {
     }
 
     private void syncEnabledState() {
+        if (mRootView != null) {
+            mRootView.setAlpha(mControlsEnabled ? 1.0f : 0.5f);
+        }
         if (mTypeLayout != null) mTypeLayout.setEnabled(mControlsEnabled);
         if (mTypeDropdown != null) mTypeDropdown.setEnabled(mControlsEnabled);
         if (mHostLayout != null) mHostLayout.setEnabled(mControlsEnabled);

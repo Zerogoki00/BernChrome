@@ -973,7 +973,12 @@ public class MainSettings extends ChromeBaseSettingsFragment
     private void updateProxyPreference() {
         Preference proxyPref = findPreference(PREF_PROXY);
         if (proxyPref != null) {
-            proxyPref.setSummary(ProxySettingsBridge.formatSummary(getContext(), getProfile()));
+            Profile profile = getProfile();
+            boolean userEditable =
+                    ProxySettingsBridge.getControlState(profile)
+                            == ProxySettingsBridge.ControlState.USER;
+            proxyPref.setEnabled(userEditable);
+            proxyPref.setSummary(ProxySettingsBridge.formatSummary(getContext(), profile));
         }
     }
 
