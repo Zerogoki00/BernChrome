@@ -41,6 +41,12 @@ ${this.showPackDialog_ ? html`
 ` : ''}
 <div id="devDrawer" ?expanded="${this.expanded_}">
   <div id="buttonStrip">
+<if expr="is_android">
+    <cr-button ?hidden="${!this.canLoadUnpacked_()}" id="loadCRX"
+        @click="${this.onLoadCRXClick_}">
+      Load .crx / .zip
+    </cr-button>
+</if>
     <cr-button ?hidden="${!this.canLoadUnpacked_()}" id="loadUnpacked"
         @click="${this.onLoadUnpackedClick_}">
       $i18n{toolbarLoadUnpacked}

@@ -670,6 +670,11 @@ interface DeveloperPrivate {
   // |PromiseValue|: error
   static Promise<LoadError?> loadUnpacked(optional LoadUnpackedOptions options);
 
+  // Loads a user-selected .crx or .zip extension archive (used on Android).
+  // |options|: Additional configuration parameters.
+  // |PromiseValue|: error
+  static Promise<LoadError?> loadCRX(optional LoadUnpackedOptions options);
+
   // Installs the file that was dragged and dropped onto the associated
   // page.
   static Promise<undefined> installDroppedFile();

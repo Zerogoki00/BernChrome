@@ -373,6 +373,31 @@ class DeveloperPrivateLoadUnpackedFunction
   std::optional<ui::SelectedFileInfo> selected_file_for_testing_;
 };
 
+class DeveloperPrivateLoadCRXFunction : public DeveloperPrivateAPIFunction,
+                                        public ui::SelectFileDialog::Listener {
+ public:
+  DECLARE_EXTENSION_FUNCTION("developerPrivate.loadCRX",
+                             DEVELOPERPRIVATE_LOADCRX)
+  DeveloperPrivateLoadCRXFunction();
+
+  // ui::SelectFileDialog::Listener:
+  void FileSelected(const ui::SelectedFileInfo& file, int index) override;
+  void FileSelectionCanceled() override;
+
+ protected:
+  ~DeveloperPrivateLoadCRXFunction() override;
+
+  // DeveloperPrivateAPIFunction:
+  ResponseAction Run() override;
+
+ private:
+  void ShowSelectFileDialog();
+  void StartFileLoad(const ui::SelectedFileInfo& file);
+  void Finish(ResponseValue response_value);
+
+  scoped_refptr<ui::SelectFileDialog> select_file_dialog_;
+};
+
 class DeveloperPrivateInstallDroppedFileFunction
     : public DeveloperPrivateAPIFunction {
  public:
