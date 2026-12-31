@@ -22,6 +22,7 @@ import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.browser.ntp_customization.BottomSheetDelegate;
 import org.chromium.chrome.browser.ntp_customization.NtpCustomizationMetricsUtils;
+import org.chromium.chrome.browser.ntp_customization.NtpCustomizationUtils;
 import org.chromium.chrome.browser.ntp_customization.R;
 import org.chromium.components.browser_ui.widget.MaterialSwitchWithText;
 import org.chromium.components.image_fetcher.ImageFetcher;
@@ -231,6 +232,7 @@ public class NtpSingleThemeCollectionCoordinator {
         mIsThemeCollectionSelected = false;
 
         mTitle.setText(mThemeCollectionTitle);
+        setDailyRefreshSwitchButtonStatus();
         fetchImagesForCollection();
     }
 
@@ -284,6 +286,12 @@ public class NtpSingleThemeCollectionCoordinator {
 
     /** Sets the status of the daily refresh button. */
     private void setDailyRefreshSwitchButtonStatus() {
+        if (NtpCustomizationUtils.isBernkastelCollection(mThemeCollectionId)) {
+            mDailyRefreshSwitchButton.setVisibility(View.GONE);
+            return;
+        }
+        mDailyRefreshSwitchButton.setVisibility(View.VISIBLE);
+
         boolean isChecked =
                 mNtpThemeCollectionManager.getSelectedThemeCollectionId() != null
                         && mNtpThemeCollectionManager

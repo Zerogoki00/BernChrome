@@ -31,6 +31,7 @@ import org.chromium.chrome.browser.ntp_customization.theme.ThemeBottomSheetObser
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.components.image_fetcher.ImageFetcher;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /** Coordinator for the NTP appearance theme collections bottom sheet in the NTP customization. */
@@ -76,7 +77,7 @@ public class NtpThemeCollectionsCoordinator implements ThemeBottomSheetObserver 
         mImageFetcher = NtpCustomizationUtils.createImageFetcher(profile);
         mNtpThemeCollectionManager = ntpThemeCollectionManager;
         mOnDailyRefreshCancelledCallback = onDailyRefreshCancelledCallback;
-        mThemeCollectionsList = themeCollectionsList;
+        mThemeCollectionsList = new ArrayList<>(themeCollectionsList);
 
         mItemMaxWidth =
                 mContext.getResources()
@@ -243,6 +244,15 @@ public class NtpThemeCollectionsCoordinator implements ThemeBottomSheetObserver 
 
         mBottomSheetDelegate.showBottomSheet(BottomSheetType.SINGLE_THEME_COLLECTION);
         NtpCustomizationMetricsUtils.recordThemeCollectionShow(themeCollectionHash);
+    }
+
+    /** Updates the displayed theme collections list once remote collections finish loading. */
+    public void updateThemeCollections(List<BackgroundCollection> themeCollectionsList) {
+        mThemeCollectionsList.clear();
+        mThemeCollectionsList.addAll(themeCollectionsList);
+        if (mNtpThemeCollectionsAdapter != null) {
+            mNtpThemeCollectionsAdapter.setItems(mThemeCollectionsList);
+        }
     }
 
     /**

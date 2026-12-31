@@ -233,6 +233,13 @@ public class NtpThemeCoordinator {
             }
 
             @Override
+            public void onThemeCollectionsUpdated(List<BackgroundCollection> themeCollectionsList) {
+                if (mNtpThemeCollectionsCoordinator != null) {
+                    mNtpThemeCollectionsCoordinator.updateThemeCollections(themeCollectionsList);
+                }
+            }
+
+            @Override
             public void onChromeDefaultClicked() {
                 notifyBottomSheetBackgroundTypeChanged();
             }

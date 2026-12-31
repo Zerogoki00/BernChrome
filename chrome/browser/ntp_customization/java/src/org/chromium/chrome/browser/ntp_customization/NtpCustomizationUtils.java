@@ -82,6 +82,8 @@ import org.chromium.base.ResettersForTesting;
 import org.chromium.base.shared_preferences.SharedPreferencesManager;
 import org.chromium.base.task.AsyncTask;
 import org.chromium.base.task.BackgroundOnlyAsyncTask;
+import org.chromium.base.task.PostTask;
+import org.chromium.base.task.TaskTraits;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.browser.composeplate.ComposeplateUtils;
@@ -93,6 +95,7 @@ import org.chromium.chrome.browser.ntp_customization.theme.chrome_colors.NtpThem
 import org.chromium.chrome.browser.ntp_customization.theme.chrome_colors.NtpThemeColorInfo.NtpThemeColorId;
 import org.chromium.chrome.browser.ntp_customization.theme.chrome_colors.NtpThemeColorUtils;
 import org.chromium.chrome.browser.ntp_customization.theme.daily_refresh.NtpThemeDailyRefreshManager;
+import org.chromium.chrome.browser.ntp_customization.theme.theme_collections.BackgroundCollection;
 import org.chromium.chrome.browser.ntp_customization.theme.theme_collections.CustomBackgroundInfo;
 import org.chromium.chrome.browser.ntp_customization.theme.theme_collections.CustomBackgroundInfo.CustomBackgroundInfoVersion;
 import org.chromium.chrome.browser.ntp_customization.theme.upload_image.BackgroundImageInfo;
@@ -129,6 +132,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
+import java.lang.ref.SoftReference;
 import java.nio.file.Paths;
 import java.util.Objects;
 import java.util.concurrent.Executor;
@@ -1331,6 +1335,53 @@ public class NtpCustomizationUtils {
                 GlobalDiscardableReferencePool.getReferencePool());
     }
 
+    public static final String BERNKASTEL_COLLECTION_ID = "bernchrome_bernkastel";
+    public static final String BERNKASTEL_COLLECTION_NAME = "Bernkastel & Lambdadelta";
+    public static final String BERNKASTEL_IMAGE_URL = "https://files.catbox.moe/bkikzi.jpg";
+
+    private static @Nullable SoftReference<Bitmap> sBernkastelBitmapRef;
+
+    public static BackgroundCollection createBernkastelCollection() {
+        return new BackgroundCollection(
+                BERNKASTEL_COLLECTION_ID,
+                BERNKASTEL_COLLECTION_NAME,
+                new GURL(BERNKASTEL_IMAGE_URL),
+                BERNKASTEL_COLLECTION_ID.hashCode());
+    }
+
+    public static boolean isBernkastelCollection(@Nullable String collectionId) {
+        return BERNKASTEL_COLLECTION_ID.equals(collectionId);
+    }
+
+    public static boolean isBernkastelImageUrl(@Nullable GURL imageUrl) {
+        return imageUrl != null && BERNKASTEL_IMAGE_URL.equals(imageUrl.getSpec());
+    }
+
+    public static void loadBernkastelBitmapAsync(Callback<@Nullable Bitmap> callback) {
+        Bitmap cached = sBernkastelBitmapRef != null ? sBernkastelBitmapRef.get() : null;
+        if (cached != null && !cached.isRecycled()) {
+            PostTask.postTask(TaskTraits.UI_DEFAULT, () -> callback.onResult(cached));
+            return;
+        }
+
+        new AsyncTask<@Nullable Bitmap>() {
+            @Override
+            protected @Nullable Bitmap doInBackground() {
+                return BitmapFactory.decodeResource(
+                        ContextUtils.getApplicationContext().getResources(),
+                        R.drawable.ntp_theme_bernkastel);
+            }
+
+            @Override
+            protected void onPostExecute(@Nullable Bitmap bitmap) {
+                if (bitmap != null) {
+                    sBernkastelBitmapRef = new SoftReference<>(bitmap);
+                }
+                callback.onResult(bitmap);
+            }
+        }.executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR);
+    }
+
     /**
      * Fetches an image for the theme collection.
      *
@@ -1340,6 +1391,11 @@ public class NtpCustomizationUtils {
      */
     public static void fetchThemeCollectionImage(
             ImageFetcher imageFetcher, GURL imageUrl, Callback<@Nullable Bitmap> callback) {
+        if (isBernkastelImageUrl(imageUrl)) {
+            loadBernkastelBitmapAsync(callback);
+            return;
+        }
+
         ImageFetcher.Params params =
                 ImageFetcher.Params.create(
                         imageUrl,

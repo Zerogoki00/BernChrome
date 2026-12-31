@@ -38,6 +38,7 @@
   - **External download manager** (`Settings > Downloads`, automatically bypassing `.crx` extension downloads)
   - **Disable pull-to-refresh toggle** (`Settings > Gesture settings`)
   - **Skip first-run splash screen**
+  - **A secret Bernkastel & Lambdadelta theme (easter egg)**
 - **Cleaner UI & Privacy Defaults:**
   - **Disabled Ask Gemini (Glic), Google Discover, Safety Check, and New Tab Page tip cards**
   - **All Autofill & password-saving toggles OFF by default** (still user-toggleable; third-party Android autofill providers and WebAuthn passkeys remain supported)

@@ -13,6 +13,7 @@
 #include "base/command_line.h"
 #include "base/functional/bind.h"
 #include "base/metrics/histogram_macros.h"
+#include "base/no_destructor.h"
 #include "base/observer_list.h"
 #include "base/strings/strcat.h"
 #include "components/application_locale_storage/application_locale_storage.h"
@@ -52,6 +53,31 @@ constexpr char kCollectionImagesPath[] =
 constexpr char kNextCollectionImagePath[] =
     "/cast/chromecast/home/wallpaper/image?rt=b";
 
+// Built-in BernChrome theme collection always presented first regardless of
+// remote Backdrop availability.
+constexpr char kBernkastelCollectionId[] = "bernchrome_bernkastel";
+constexpr char kBernkastelCollectionName[] = "Bernkastel & Lambdadelta";
+constexpr char kBernkastelImageUrl[] = "https://files.catbox.moe/bkikzi.jpg";
+
+CollectionInfo CreateBernkastelCollectionInfo() {
+  CollectionInfo info;
+  info.collection_id = kBernkastelCollectionId;
+  info.collection_name = kBernkastelCollectionName;
+  info.preview_image_url = GURL(kBernkastelImageUrl);
+  return info;
+}
+
+CollectionImage CreateBernkastelCollectionImage() {
+  CollectionImage image;
+  image.collection_id = kBernkastelCollectionId;
+  image.asset_id = 1;
+  image.image_url = GURL(kBernkastelImageUrl);
+  image.thumbnail_image_url = GURL(kBernkastelImageUrl);
+  image.attribution = {kBernkastelCollectionName};
+  image.attribution_action_url = GURL();
+  return image;
+}
+
 // Returns the configured collections base URL with |path| appended.
 GURL GetUrl(std::string_view path) {
   return GURL(base::CommandLine::ForCurrentProcess()->HasSwitch(
@@ -77,6 +103,7 @@ NtpBackgroundService::NtpBackgroundService(
   collections_api_url_ = GetUrl(kCollectionsPath);
   collection_images_api_url_ = GetUrl(kCollectionImagesPath);
   next_image_api_url_ = GetUrl(kNextCollectionImagePath);
+  collection_info_.push_back(CreateBernkastelCollectionInfo());
 }
 
 NtpBackgroundService::~NtpBackgroundService() = default;
@@ -179,6 +206,7 @@ void NtpBackgroundService::FetchCollectionInfo() {
 void NtpBackgroundService::OnCollectionInfoFetchComplete(
     std::optional<std::string> response_body) {
   collection_info_.clear();
+  collection_info_.push_back(CreateBernkastelCollectionInfo());
   // The loader will be deleted when the request is handled.
   std::unique_ptr<network::SimpleURLLoader> loader_deleter(
       std::move(collections_loader_));
@@ -205,6 +233,9 @@ void NtpBackgroundService::OnCollectionInfoFetchComplete(
   for (int i = 0; i < collections_response.collections_size(); ++i) {
     ntp::background::Collection collection =
         collections_response.collections(i);
+    if (collection.collection_id() == kBernkastelCollectionId) {
+      continue;
+    }
     if (collection.preview_size() > 0 &&
         collection.preview(0).has_image_url()) {
       collection_info_.push_back(CollectionInfo::CreateFromProto(
@@ -221,6 +252,11 @@ void NtpBackgroundService::OnCollectionInfoFetchComplete(
 void NtpBackgroundService::FetchCollectionImageInfo(
     const std::string& collection_id,
     FetchCollectionImageCallback callback) {
+  if (collection_id == kBernkastelCollectionId) {
+    std::move(callback).Run({CreateBernkastelCollectionImage()},
+                            ErrorType::NONE);
+    return;
+  }
   FetchCollectionImageInfoInternal(
       collection_id,
       base::BindOnce(&NtpBackgroundService::OnCollectionImageInfoFetchComplete,
@@ -231,6 +267,11 @@ void NtpBackgroundService::FetchCollectionImageInfo(
 void NtpBackgroundService::FetchCollectionImageInfo(
     const std::string& collection_id) {
   collection_images_error_info_.ClearError();
+  if (collection_id == kBernkastelCollectionId) {
+    collection_images_ = {CreateBernkastelCollectionImage()};
+    NotifyObservers(FetchComplete::COLLECTION_IMAGE_INFO);
+    return;
+  }
   // Ignore subsequent requests to fetch collection image info.
   // TODO(crbug.com/40916951): Prioritize the latest request to fetch collection
   // images.
@@ -296,6 +337,10 @@ void NtpBackgroundService::OnCollectionImageInfoReceived(
 void NtpBackgroundService::VerifyImageURL(
     const GURL& url,
     base::OnceCallback<void(int)> image_url_headers_received_callback) {
+  if (url == GURL(kBernkastelImageUrl)) {
+    std::move(image_url_headers_received_callback).Run(net::HTTP_OK);
+    return;
+  }
   constexpr net::NetworkTrafficAnnotationTag traffic_annotation =
       net::DefineNetworkTrafficAnnotation("ntp_image_url_verification",
                                           R"(
@@ -444,6 +489,14 @@ void NtpBackgroundService::FetchNextCollectionImage(
     const std::string& collection_id,
     const std::optional<std::string>& resume_token) {
   next_image_error_info_.ClearError();
+  if (collection_id == kBernkastelCollectionId) {
+    requested_next_image_collection_id_ = collection_id;
+    requested_next_image_resume_token_.clear();
+    next_image_ = CreateBernkastelCollectionImage();
+    next_image_resume_token_.clear();
+    NotifyObservers(FetchComplete::NEXT_IMAGE_INFO);
+    return;
+  }
   if (next_image_loader_ != nullptr) {
     return;
   }
@@ -672,6 +725,9 @@ void NtpBackgroundService::RemoveObserver(
 }
 
 bool NtpBackgroundService::IsValidBackdropUrl(const GURL& url) const {
+  if (url == GURL(kBernkastelImageUrl)) {
+    return true;
+  }
   for (auto& image : collection_images_) {
     if (image.image_url == url) {
       return true;
@@ -682,6 +738,9 @@ bool NtpBackgroundService::IsValidBackdropUrl(const GURL& url) const {
 
 bool NtpBackgroundService::IsValidBackdropCollection(
     const std::string& collection_id) const {
+  if (collection_id == kBernkastelCollectionId) {
+    return true;
+  }
   for (auto& collection : collection_info_) {
     if (collection.collection_id == collection_id) {
       return true;
@@ -718,6 +777,11 @@ void NtpBackgroundService::SetNextCollectionImageForTesting(
 }
 
 const GURL& NtpBackgroundService::GetThumbnailUrl(const GURL& image_url) {
+  static const base::NoDestructor<GURL> kBernkastelThumbnailUrl(
+      kBernkastelImageUrl);
+  if (image_url == *kBernkastelThumbnailUrl) {
+    return *kBernkastelThumbnailUrl;
+  }
   for (auto& image : collection_images_) {
     if (image.image_url == image_url) {
       return image.thumbnail_image_url;
