@@ -56,6 +56,10 @@ void ProxyConfigServiceMojo::OnProxyConfigUpdated(
   config_pending_ = false;
   config_ = proxy_config;
 
+  if (proxy_config_updated_callback_) {
+    proxy_config_updated_callback_.Run(config_.value());
+  }
+
   for (auto& observer : observers_)
     observer.OnProxyConfigChanged(config_, CONFIG_VALID);
 }
@@ -112,6 +116,11 @@ void ProxyConfigServiceMojo::FlushPollerForTesting() {
   if (proxy_poller_client_) {
     proxy_poller_client_.FlushForTesting();  // IN-TEST
   }
+}
+
+void ProxyConfigServiceMojo::SetProxyConfigUpdatedCallback(
+    ProxyConfigUpdatedCallback callback) {
+  proxy_config_updated_callback_ = std::move(callback);
 }
 
 }  // namespace network

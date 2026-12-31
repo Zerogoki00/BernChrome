@@ -214,6 +214,16 @@ class NET_EXPORT HttpAuthCache {
   // Clears all added entries. Returns true if any entries were cleared.
   bool ClearAllEntries();
 
+  // Clears all proxy auth entries while preserving server auth entries and
+  // configured SOCKS5 credentials. Returns true if any entries were cleared.
+  bool ClearProxyEntries();
+
+  // Sets or gets optional SOCKS5 RFC 1929 username/password credentials
+  // configured for the current proxy settings.
+  void SetSocks5Credentials(std::string username, std::string password);
+  const std::string& socks5_username() const { return socks5_username_; }
+  const std::string& socks5_password() const { return socks5_password_; }
+
   // Updates a stale digest entry on server |scheme_host_port| for realm |realm|
   // and scheme |scheme|. The cached auth challenge is replaced with
   // |auth_challenge| and the nonce count is reset.
@@ -279,6 +289,9 @@ class NET_EXPORT HttpAuthCache {
   bool key_server_entries_by_network_anonymization_key_;
 
   EntryMap entries_;
+
+  std::string socks5_username_;
+  std::string socks5_password_;
 };
 
 // An authentication realm entry.

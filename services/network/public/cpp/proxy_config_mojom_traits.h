@@ -211,6 +211,12 @@ struct COMPONENT_EXPORT(NETWORK_CPP_PROXY_CONFIG)
       const net::ProxyConfig& r) {
     return r.dynamic_routing_config();
   }
+  static const std::string& proxy_username(const net::ProxyConfig& r) {
+    return r.proxy_username();
+  }
+  static const std::string& proxy_password(const net::ProxyConfig& r) {
+    return r.proxy_password();
+  }
   static bool Read(network::mojom::ProxyConfigDataView data,
                    net::ProxyConfig* out_proxy_config);
 };

@@ -42,15 +42,23 @@ class PROXY_CONFIG_EXPORT ProxyConfigDictionary {
   bool GetProxyServer(std::string* out) const;
   bool GetBypassList(std::string* out) const;
   bool HasBypassList() const;
+  bool GetUsername(std::string* out) const;
+  bool GetPassword(std::string* out) const;
 
   const base::DictValue& GetDictionary() const;
 
   static base::DictValue CreateDirect();
   static base::DictValue CreateAutoDetect();
-  static base::DictValue CreatePacScript(const std::string& pac_url,
-                                         bool pac_mandatory);
-  static base::DictValue CreateFixedServers(const std::string& proxy_server,
-                                            const std::string& bypass_list);
+  static base::DictValue CreatePacScript(
+      const std::string& pac_url,
+      bool pac_mandatory,
+      const std::string& username = std::string(),
+      const std::string& password = std::string());
+  static base::DictValue CreateFixedServers(
+      const std::string& proxy_server,
+      const std::string& bypass_list,
+      const std::string& username = std::string(),
+      const std::string& password = std::string());
   static base::DictValue CreateSystem();
 
   // Encodes the proxy server as "<url-scheme>=<proxy-scheme>://<proxy>".
@@ -66,7 +74,9 @@ class PROXY_CONFIG_EXPORT ProxyConfigDictionary {
                                           const std::string& pac_url,
                                           bool pac_mandatory,
                                           const std::string& proxy_server,
-                                          const std::string& bypass_list);
+                                          const std::string& bypass_list,
+                                          const std::string& username,
+                                          const std::string& password);
 
   base::DictValue dict_;
 };

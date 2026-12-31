@@ -86,6 +86,8 @@ struct ProxyConfig {
   mojo_base.mojom.BigString pac_url;
   bool pac_mandatory;
   ProxyRules proxy_rules;
+  string proxy_username;
+  string proxy_password;
 };
 
 // The policy used for bypassing requests that are eligible for IP Protection.

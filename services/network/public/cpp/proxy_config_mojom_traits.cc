@@ -190,6 +190,15 @@ bool StructTraits<network::mojom::ProxyConfigDataView, net::ProxyConfig>::Read(
   out_proxy_config->set_auto_detect(data.auto_detect());
   out_proxy_config->set_pac_mandatory(data.pac_mandatory());
   out_proxy_config->set_from_system(data.from_system());
+
+  std::string proxy_username;
+  std::string proxy_password;
+  if (!data.ReadProxyUsername(&proxy_username) ||
+      !data.ReadProxyPassword(&proxy_password)) {
+    return false;
+  }
+  out_proxy_config->set_proxy_username(std::move(proxy_username));
+  out_proxy_config->set_proxy_password(std::move(proxy_password));
   return true;
 }
 

@@ -8338,6 +8338,128 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the BernChro
       <message name="IDS_PREFS_GESTURES" desc="Title of the Gesture Settings screen.">
         Gesture settings
       </message>
+
+      <!-- Proxy settings -->
+      <message name="IDS_PREFS_PROXY" desc="Title of the Proxy settings screen.">
+        Proxy
+      </message>
+      <message name="IDS_PROXY_MODE_SYSTEM_TITLE" desc="Title for the System proxy mode option.">
+        System
+      </message>
+      <message name="IDS_PROXY_MODE_SYSTEM_DESCRIPTION" desc="Description for the System proxy mode option.">
+        Use Android system proxy settings
+      </message>
+      <message name="IDS_PROXY_MODE_DIRECT_TITLE" desc="Title for the Direct proxy mode option.">
+        Direct
+      </message>
+      <message name="IDS_PROXY_MODE_DIRECT_DESCRIPTION" desc="Description for the Direct proxy mode option.">
+        Connect directly without a proxy
+      </message>
+      <message name="IDS_PROXY_MODE_CUSTOM_TITLE" desc="Title for the Custom proxy mode option.">
+        Custom
+      </message>
+      <message name="IDS_PROXY_MODE_CUSTOM_DESCRIPTION" desc="Description for the Custom proxy mode option.">
+        Use a custom proxy server or PAC script
+      </message>
+      <message name="IDS_PROXY_TYPE_LABEL" desc="Label for the proxy protocol/type dropdown.">
+        Proxy type
+      </message>
+      <message name="IDS_PROXY_TYPE_HTTP" desc="HTTP proxy type option.">
+        HTTP
+      </message>
+      <message name="IDS_PROXY_TYPE_HTTPS" desc="HTTPS proxy type option.">
+        HTTPS
+      </message>
+      <message name="IDS_PROXY_TYPE_SOCKS4" desc="SOCKS4 proxy type option.">
+        SOCKS4
+      </message>
+      <message name="IDS_PROXY_TYPE_SOCKS5" desc="SOCKS5 proxy type option.">
+        SOCKS5
+      </message>
+      <message name="IDS_PROXY_TYPE_PAC" desc="PAC URL proxy type option.">
+        PAC script (URL)
+      </message>
+      <message name="IDS_PROXY_TYPE_PAC_SHORT" desc="Short label for PAC proxy type.">
+        PAC
+      </message>
+      <message name="IDS_PROXY_HOST_LABEL" desc="Label for the proxy host input field.">
+        Host (IP or hostname)
+      </message>
+      <message name="IDS_PROXY_PORT_LABEL" desc="Label for the proxy port input field.">
+        Port
+      </message>
+      <message name="IDS_PROXY_BYPASS_LIST_LABEL" desc="Label for the proxy bypass list input field.">
+        Bypass list (optional)
+      </message>
+      <message name="IDS_PROXY_BYPASS_LIST_HELPER" desc="Helper text for the proxy bypass list input field.">
+        Comma-separated hosts or CIDRs to bypass (e.g. localhost, 127.0.0.1, &lt;local&gt;)
+      </message>
+      <message name="IDS_PROXY_PAC_URL_LABEL" desc="Label for the PAC script URL input field.">
+        PAC URL
+      </message>
+      <message name="IDS_PROXY_PAC_URL_HELPER" desc="Helper text for the PAC URL input field.">
+        http://, https://, or data: URL to a PAC script
+      </message>
+      <message name="IDS_PROXY_PAC_MANDATORY_TITLE" desc="Title for the mandatory PAC toggle.">
+        Mandatory PAC
+      </message>
+      <message name="IDS_PROXY_PAC_MANDATORY_SUMMARY" desc="Summary for the mandatory PAC toggle.">
+        Block connections if the PAC script fails to load
+      </message>
+      <message name="IDS_PROXY_AUTH_SECTION_TITLE" desc="Section heading for optional proxy authentication fields.">
+        Authentication (optional)
+      </message>
+      <message name="IDS_PROXY_USERNAME_LABEL" desc="Label for the proxy username input field.">
+        Username
+      </message>
+      <message name="IDS_PROXY_PASSWORD_LABEL" desc="Label for the proxy password input field.">
+        Password
+      </message>
+      <message name="IDS_PROXY_APPLY_BUTTON" desc="Button label to apply custom proxy settings.">
+        Apply
+      </message>
+      <message name="IDS_PROXY_SETTINGS_APPLIED" desc="Toast confirmation when proxy settings are applied.">
+        Proxy settings applied
+      </message>
+      <message name="IDS_PROXY_STATUS_ACTIVE" desc="Status line showing the active custom proxy configuration.">
+        Active: <ph name="PROXY_SUMMARY">%1$s<ex>SOCKS5 · 127.0.0.1:1080</ex></ph>
+      </message>
+      <message name="IDS_PROXY_STATUS_UNSAVED" desc="Status line shown when custom proxy edits have not yet been applied.">
+        Unsaved changes
+      </message>
+      <message name="IDS_PROXY_STATUS_NOT_APPLIED" desc="Status line shown before a custom proxy is applied.">
+        Not applied yet
+      </message>
+      <message name="IDS_PROXY_SUMMARY_FIXED" desc="Summary text for a fixed proxy server.">
+        <ph name="PROXY_TYPE">%1$s<ex>SOCKS5</ex></ph> · <ph name="HOST">%2$s<ex>127.0.0.1</ex></ph>:<ph name="PORT">%3$d<ex>1080</ex></ph>
+      </message>
+      <message name="IDS_PROXY_SUMMARY_PAC_URL" desc="Summary text for a PAC URL proxy configuration.">
+        PAC · <ph name="PAC_URL">%1$s<ex>https://example.com/proxy.pac</ex></ph>
+      </message>
+      <message name="IDS_PROXY_ERROR_INVALID_HOST" desc="Validation error shown when proxy host is empty or invalid.">
+        Enter a valid hostname or IP address
+      </message>
+      <message name="IDS_PROXY_ERROR_INVALID_PORT" desc="Validation error shown when proxy port is out of range.">
+        Enter a port between 1 and 65535
+      </message>
+      <message name="IDS_PROXY_ERROR_INVALID_PAC_URL" desc="Validation error shown when PAC URL is invalid.">
+        Enter a valid http://, https://, or data: URL
+      </message>
+      <message name="IDS_PROXY_ERROR_CREDENTIAL_TOO_LONG" desc="Validation error when username or password exceeds 255 bytes.">
+        Must be 255 bytes or fewer
+      </message>
+      <message name="IDS_PROXY_SETTINGS_MANAGED_BY_POLICY_SUMMARY" desc="Summary when proxy is controlled by enterprise policy.">
+        Managed by your organization
+      </message>
+      <message name="IDS_PROXY_SETTINGS_CONTROLLED_BY_EXTENSION_SUMMARY" desc="Summary when proxy is controlled by an extension.">
+        Controlled by an extension
+      </message>
+      <message name="IDS_PROXY_SETTINGS_MANAGED_BY_POLICY_NOTICE" desc="Notice shown on Proxy settings screen when managed by policy.">
+        Proxy settings are managed by your organization and cannot be modified here.
+      </message>
+      <message name="IDS_PROXY_SETTINGS_CONTROLLED_BY_EXTENSION_NOTICE" desc="Notice shown on Proxy settings screen when controlled by an extension.">
+        Proxy settings are currently controlled by an extension. Disable or change the extension to configure proxy settings here.
+      </message>
     </messages>
   </release>
 </grit>

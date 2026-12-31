@@ -78,6 +78,7 @@ import org.chromium.components.browser_ui.settings.SettingsCustomTabLauncher;
 import org.chromium.components.browser_ui.settings.SettingsUtils;
 import org.chromium.components.browser_ui.settings.search.SettingsIndexData;
 import org.chromium.components.browser_ui.widget.containment.SectionIdProvider;
+import org.chromium.components.prefs.PrefChangeRegistrar;
 import org.chromium.components.search_engines.TemplateUrl;
 import org.chromium.components.search_engines.TemplateUrlService;
 import org.chromium.components.signin.AccountManagerFacade;
@@ -86,6 +87,7 @@ import org.chromium.components.signin.SigninFeatureMap;
 import org.chromium.components.signin.identitymanager.IdentityManager;
 import org.chromium.components.signin.metrics.SigninAccessPoint;
 import org.chromium.components.sync.SyncService;
+import org.chromium.components.user_prefs.UserPrefs;
 import org.chromium.ui.base.ActivityResultTracker;
 import org.chromium.ui.base.DeviceFormFactor;
 import org.chromium.ui.base.WindowAndroid;
@@ -124,6 +126,7 @@ public class MainSettings extends ChromeBaseSettingsFragment
     public static final String PREF_PRIVACY = "privacy";
     public static final String PREF_NOTIFICATIONS = "notifications";
     public static final String PREF_DOWNLOADS = "downloads";
+    public static final String PREF_PROXY = "proxy";
     public static final String PREF_DEVELOPER = "developer";
     public static final String PREF_SAFETY_HUB = "safety_hub";
     public static final String PREF_ADDRESS_BAR = "address_bar";
@@ -167,6 +170,7 @@ public class MainSettings extends ChromeBaseSettingsFragment
     private Supplier<@Nullable BottomSheetController> mBottomSheetControllerSupplier;
     private Supplier<@Nullable SnackbarManager> mSnackbarManagerSupplier;
     private @Nullable BottomSheetSigninAndHistorySyncCoordinator mSigninCoordinator;
+    private @Nullable PrefChangeRegistrar mProxyPrefChangeRegistrar;
 
     private final List<Observer> mObserverList = new ArrayList<>();
 
@@ -311,6 +315,12 @@ public class MainSettings extends ChromeBaseSettingsFragment
         // on onStart() being called again.
         HomepageManager.getInstance().addListener(this);
 
+        if (mProxyPrefChangeRegistrar == null) {
+            mProxyPrefChangeRegistrar = new PrefChangeRegistrar(UserPrefs.get(getProfile()));
+            mProxyPrefChangeRegistrar.addObserver(
+                    ProxySettingsBridge.PREF_PROXY_NATIVE_KEY, this::updateProxyPreference);
+        }
+
         if (mShouldShowSnackbar) {
             mShouldShowSnackbar = false;
             PostTask.postTask(TaskTraits.UI_DEFAULT, this::showSignoutSnackbar);
@@ -325,6 +335,11 @@ public class MainSettings extends ChromeBaseSettingsFragment
         if (sSkipPreferencesForTesting) return;
 
         HomepageManager.getInstance().removeListener(this);
+
+        if (mProxyPrefChangeRegistrar != null) {
+            mProxyPrefChangeRegistrar.destroy();
+            mProxyPrefChangeRegistrar = null;
+        }
 
         SyncService syncService = SyncServiceFactory.getForProfile(getProfile());
         if (syncService != null) {
@@ -704,6 +719,7 @@ public class MainSettings extends ChromeBaseSettingsFragment
         addPreferenceIfAbsent(PREF_TABS);
 
         updateHomepagePreference();
+        updateProxyPreference();
 
         if (shouldShowDeveloperSettings()) {
             addPreferenceIfAbsent(PREF_DEVELOPER);
@@ -841,6 +857,13 @@ public class MainSettings extends ChromeBaseSettingsFragment
 
     private static boolean shouldShowGlicPreference(Profile profile) {
         return GlicEnabling.shouldShowSettingsPage(profile);
+    }
+
+    private void updateProxyPreference() {
+        Preference proxyPref = findPreference(PREF_PROXY);
+        if (proxyPref != null) {
+            proxyPref.setSummary(ProxySettingsBridge.formatSummary(getContext(), getProfile()));
+        }
     }
 
     private void updateGlicPreference() {

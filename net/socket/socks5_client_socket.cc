@@ -26,9 +26,13 @@
 namespace net {
 
 const unsigned int SOCKS5ClientSocket::kGreetReadHeaderSize = 2;
+const unsigned int SOCKS5ClientSocket::kAuthReadHeaderSize = 2;
 const unsigned int SOCKS5ClientSocket::kWriteHeaderSize = 10;
 const unsigned int SOCKS5ClientSocket::kReadHeaderSize = 5;
 const uint8_t SOCKS5ClientSocket::kSOCKS5Version = 0x05;
+const uint8_t SOCKS5ClientSocket::kAuthMethodNoAuth = 0x00;
+const uint8_t SOCKS5ClientSocket::kAuthMethodUserPass = 0x02;
+const uint8_t SOCKS5ClientSocket::kUserPassAuthVersion = 0x01;
 const uint8_t SOCKS5ClientSocket::kTunnelCommand = 0x01;
 const uint8_t SOCKS5ClientSocket::kNullByte = 0x00;
 
@@ -38,13 +42,17 @@ static_assert(sizeof(struct in6_addr) == 16, "incorrect system size of IPv6");
 SOCKS5ClientSocket::SOCKS5ClientSocket(
     std::unique_ptr<StreamSocket> transport_socket,
     const HostPortPair& destination,
-    const NetworkTrafficAnnotationTag& traffic_annotation)
+    const NetworkTrafficAnnotationTag& traffic_annotation,
+    std::string username,
+    std::string password)
     : io_callback_(base::BindRepeating(&SOCKS5ClientSocket::OnIOComplete,
                                        base::Unretained(this))),
       transport_socket_(std::move(transport_socket)),
       destination_(destination),
       net_log_(transport_socket_->NetLog()),
-      traffic_annotation_(traffic_annotation) {}
+      traffic_annotation_(traffic_annotation),
+      username_(std::move(username)),
+      password_(std::move(password)) {}
 
 SOCKS5ClientSocket::~SOCKS5ClientSocket() {
   Disconnect();
@@ -224,6 +232,20 @@ int SOCKS5ClientSocket::DoLoop(int last_io_result) {
         net_log_.EndEventWithNetErrorCode(NetLogEventType::SOCKS5_GREET_READ,
                                           rv);
         break;
+      case STATE_AUTH_WRITE:
+        DCHECK_EQ(OK, rv);
+        rv = DoAuthWrite();
+        break;
+      case STATE_AUTH_WRITE_COMPLETE:
+        rv = DoAuthWriteComplete(rv);
+        break;
+      case STATE_AUTH_READ:
+        DCHECK_EQ(OK, rv);
+        rv = DoAuthRead();
+        break;
+      case STATE_AUTH_READ_COMPLETE:
+        rv = DoAuthReadComplete(rv);
+        break;
       case STATE_HANDSHAKE_WRITE:
         DCHECK_EQ(OK, rv);
         net_log_.BeginEvent(NetLogEventType::SOCKS5_HANDSHAKE_WRITE);
@@ -253,6 +275,12 @@ int SOCKS5ClientSocket::DoLoop(int last_io_result) {
 
 static constexpr std::array<uint8_t, 3> kSOCKS5GreetWriteData{
     0x05, 0x01, 0x00};  // no authentication
+static constexpr std::array<uint8_t, 4> kSOCKS5GreetWriteDataWithAuth{
+    0x05, 0x02, 0x00, 0x02};  // no authentication or RFC 1929 user/pass
+
+bool SOCKS5ClientSocket::HasCredentials() const {
+  return !username_.empty() || !password_.empty();
+}
 
 int SOCKS5ClientSocket::DoGreetWrite() {
   // Since we only have 1 byte to send the hostname length in, if the
@@ -262,9 +290,16 @@ int SOCKS5ClientSocket::DoGreetWrite() {
     return ERR_SOCKS_CONNECTION_FAILED;
   }
 
+  if (HasCredentials() && (username_.size() > 0xFF || password_.size() > 0xFF)) {
+    return ERR_SOCKS_CONNECTION_FAILED;
+  }
+
   if (!write_buf_) {
-    auto greet_buffer =
-        base::MakeRefCounted<WrappedIOBuffer>(kSOCKS5GreetWriteData);
+    scoped_refptr<WrappedIOBuffer> greet_buffer =
+        HasCredentials()
+            ? base::MakeRefCounted<WrappedIOBuffer>(
+                  kSOCKS5GreetWriteDataWithAuth)
+            : base::MakeRefCounted<WrappedIOBuffer>(kSOCKS5GreetWriteData);
     write_buf_ = base::MakeRefCounted<DrainableIOBuffer>(
         std::move(greet_buffer), greet_buffer->size());
   }
@@ -323,9 +358,90 @@ int SOCKS5ClientSocket::DoGreetReadComplete(int result) {
                                    "version", read_data[0]);
     return ERR_SOCKS_CONNECTION_FAILED;
   }
-  if (read_data[1] != 0x00) {
+  if (read_data[1] == kAuthMethodNoAuth) {
+    read_buf_.reset();
+    next_state_ = STATE_HANDSHAKE_WRITE;
+    return OK;
+  }
+  if (read_data[1] == kAuthMethodUserPass && HasCredentials()) {
+    read_buf_.reset();
+    next_state_ = STATE_AUTH_WRITE;
+    return OK;
+  }
+
+  net_log_.AddEventWithIntParams(NetLogEventType::SOCKS_UNEXPECTED_AUTH,
+                                 "method", read_data[1]);
+  return ERR_SOCKS_CONNECTION_FAILED;
+}
+
+scoped_refptr<DrainableIOBuffer> SOCKS5ClientSocket::BuildAuthWriteBuffer()
+    const {
+  std::vector<uint8_t> auth;
+  auth.reserve(3 + username_.size() + password_.size());
+  auth.push_back(kUserPassAuthVersion);
+  auth.push_back(base::checked_cast<uint8_t>(username_.size()));
+  auth.insert(auth.end(), username_.begin(), username_.end());
+  auth.push_back(base::checked_cast<uint8_t>(password_.size()));
+  auth.insert(auth.end(), password_.begin(), password_.end());
+
+  auto base_buffer = base::MakeRefCounted<VectorIOBuffer>(std::move(auth));
+  return base::MakeRefCounted<DrainableIOBuffer>(std::move(base_buffer),
+                                                 base_buffer->size());
+}
+
+int SOCKS5ClientSocket::DoAuthWrite() {
+  next_state_ = STATE_AUTH_WRITE_COMPLETE;
+  if (!write_buf_) {
+    write_buf_ = BuildAuthWriteBuffer();
+  }
+  return transport_socket_->Write(write_buf_.get(),
+                                  write_buf_->BytesRemaining(), io_callback_,
+                                  traffic_annotation_);
+}
+
+int SOCKS5ClientSocket::DoAuthWriteComplete(int result) {
+  if (result < 0) {
+    return result;
+  }
+  write_buf_->DidConsume(result);
+  if (write_buf_->BytesRemaining() == 0) {
+    write_buf_.reset();
+    next_state_ = STATE_AUTH_READ;
+  } else {
+    next_state_ = STATE_AUTH_WRITE;
+  }
+  return OK;
+}
+
+int SOCKS5ClientSocket::DoAuthRead() {
+  next_state_ = STATE_AUTH_READ_COMPLETE;
+  if (!read_buf_) {
+    read_buf_ = base::MakeRefCounted<GrowableIOBuffer>();
+    read_buf_->SetCapacity(kAuthReadHeaderSize);
+  }
+  return transport_socket_->Read(read_buf_.get(),
+                                 read_buf_->RemainingCapacity(), io_callback_);
+}
+
+int SOCKS5ClientSocket::DoAuthReadComplete(int result) {
+  if (result < 0) {
+    return result;
+  }
+  if (result == 0) {
+    net_log_.AddEvent(
+        NetLogEventType::SOCKS_UNEXPECTEDLY_CLOSED_DURING_GREETING);
+    return ERR_SOCKS_CONNECTION_FAILED;
+  }
+  read_buf_->set_offset(read_buf_->offset() + result);
+  if (read_buf_->RemainingCapacity() > 0) {
+    next_state_ = STATE_AUTH_READ;
+    return OK;
+  }
+
+  base::span<uint8_t> read_data = read_buf_->span_before_offset();
+  if (read_data[0] != kUserPassAuthVersion || read_data[1] != 0x00) {
     net_log_.AddEventWithIntParams(NetLogEventType::SOCKS_UNEXPECTED_AUTH,
-                                   "method", read_data[1]);
+                                   "status", read_data[1]);
     return ERR_SOCKS_CONNECTION_FAILED;
   }
 

@@ -320,6 +320,18 @@ class NET_EXPORT ProxyConfig {
 
   bool from_system() const { return from_system_; }
 
+  void set_proxy_username(std::string username) {
+    proxy_username_ = std::move(username);
+  }
+
+  const std::string& proxy_username() const { return proxy_username_; }
+
+  void set_proxy_password(std::string password) {
+    proxy_password_ = std::move(password);
+  }
+
+  const std::string& proxy_password() const { return proxy_password_; }
+
   // Helpers to construct some common proxy configurations.
 
   static ProxyConfig CreateDirect() { return ProxyConfig(); }
@@ -372,6 +384,10 @@ class NET_EXPORT ProxyConfig {
 
   // Manual proxy settings.
   ProxyRules proxy_rules_;
+
+  // Optional proxy credentials (intentionally omitted from ToValue() / NetLog).
+  std::string proxy_username_;
+  std::string proxy_password_;
 };
 
 }  // namespace net

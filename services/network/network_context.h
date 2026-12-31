@@ -922,6 +922,9 @@ class COMPONENT_EXPORT(NETWORK_SERVICE) NetworkContext
   // To be called back from CookieManager on settings change.
   void OnCookieManagerSettingsChanged();
 
+  // Invoked when ProxyConfigServiceMojo receives an updated ProxyConfig.
+  void OnProxyConfigUpdated(const net::ProxyConfig& proxy_config);
+
   URLRequestContextOwner MakeURLRequestContext(
       mojo::PendingRemote<mojom::URLLoaderFactory>
           url_loader_factory_for_cert_net_fetcher,

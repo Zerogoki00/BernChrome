@@ -8,6 +8,7 @@
 #include <optional>
 
 #include "base/component_export.h"
+#include "base/functional/callback.h"
 #include "base/observer_list.h"
 #include "base/time/time.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
@@ -61,6 +62,10 @@ class COMPONENT_EXPORT(NETWORK_SERVICE) ProxyConfigServiceMojo
   // without spinning `RunUntilIdle()`.
   void FlushPollerForTesting();
 
+  using ProxyConfigUpdatedCallback =
+      base::RepeatingCallback<void(const net::ProxyConfig&)>;
+  void SetProxyConfigUpdatedCallback(ProxyConfigUpdatedCallback callback);
+
  private:
   // mojom::ProxyConfigClient implementation:
   void OnProxyConfigUpdated(
@@ -90,6 +95,8 @@ class COMPONENT_EXPORT(NETWORK_SERVICE) ProxyConfigServiceMojo
   mojo::Receiver<mojom::ProxyConfigClient> receiver_{this};
 
   base::ObserverList<Observer>::Unchecked observers_;
+
+  ProxyConfigUpdatedCallback proxy_config_updated_callback_;
 };
 
 }  // namespace network

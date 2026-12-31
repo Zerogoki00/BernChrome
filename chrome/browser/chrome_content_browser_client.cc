@@ -37,6 +37,7 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/self_deleting.h"
+#include "base/memory/weak_ptr.h"
 #include "base/metrics/field_trial_params.h"
 #include "base/metrics/histogram_functions.h"
 #include "base/no_destructor.h"
@@ -49,6 +50,7 @@
 #include "base/strings/string_split.h"
 #include "base/strings/string_util.h"
 #include "base/strings/stringprintf.h"
+#include "base/strings/utf_string_conversions.h"
 #include "base/supports_user_data.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/types/expected.h"
@@ -329,6 +331,8 @@
 #include "components/privacy_sandbox/privacy_sandbox_features.h"
 #include "components/privacy_sandbox/privacy_sandbox_prefs.h"
 #include "components/privacy_sandbox/privacy_sandbox_settings.h"
+#include "components/proxy_config/proxy_config_dictionary.h"
+#include "components/proxy_config/proxy_config_pref_names.h"
 #include "components/safe_browsing/content/browser/interstitials/ui_manager.h"
 #include "components/safe_browsing/content/browser/password_protection/password_protection_commit_deferring_condition.h"
 #include "components/safe_browsing/content/browser/url_checker/async_check_tracker.h"
@@ -378,6 +382,7 @@
 #include "content/public/browser/internal_webui_config.h"
 #include "content/public/browser/isolated_web_apps_policy.h"
 #include "content/public/browser/legacy_tech_cookie_issue_details.h"
+#include "content/public/browser/login_delegate.h"
 #include "content/public/browser/navigation_handle.h"
 #include "content/public/browser/network_service_instance.h"
 #include "content/public/browser/permission_controller.h"
@@ -7607,6 +7612,57 @@ ChromeContentBrowserClient::CreateLoginDelegate(
                                        std::move(auth_required_callback));
   }
 #endif  // BUILDFLAG(IS_CHROMEOS)
+
+  // Auto-supply user-configured proxy credentials from BernChrome's Proxy
+  // settings on the first proxy auth challenge so HTTP/HTTPS proxies with
+  // authentication work without prompting on every session. On wrong
+  // credentials, `first_auth_attempt` is false and this falls through to the
+  // standard login prompt.
+  if (auth_info.is_proxy && first_auth_attempt && browser_context) {
+    Profile* profile = Profile::FromBrowserContext(browser_context);
+    if (profile && profile->GetPrefs()) {
+      const PrefService::Preference* proxy_pref =
+          profile->GetPrefs()->FindPreference(proxy_config::prefs::kProxy);
+      if (proxy_pref && !proxy_pref->IsDefaultValue() &&
+          !proxy_pref->IsManaged() && !proxy_pref->IsExtensionControlled() &&
+          proxy_pref->GetValue()->is_dict()) {
+        ProxyConfigDictionary dict(proxy_pref->GetValue()->GetDict().Clone());
+        std::string username;
+        std::string password;
+        dict.GetUsername(&username);
+        dict.GetPassword(&password);
+        if (!username.empty() || !password.empty()) {
+          class ProxyCredentialsLoginDelegate : public content::LoginDelegate {
+           public:
+            ProxyCredentialsLoginDelegate(
+                net::AuthCredentials credentials,
+                content::LoginDelegate::LoginAuthRequiredCallback callback) {
+              base::SequencedTaskRunner::GetCurrentDefault()->PostTask(
+                  FROM_HERE,
+                  base::BindOnce(&ProxyCredentialsLoginDelegate::ProvideAuth,
+                                 weak_factory_.GetWeakPtr(),
+                                 std::move(credentials), std::move(callback)));
+            }
+            ~ProxyCredentialsLoginDelegate() override = default;
+
+           private:
+            void ProvideAuth(
+                net::AuthCredentials credentials,
+                content::LoginDelegate::LoginAuthRequiredCallback callback) {
+              std::move(callback).Run(std::move(credentials));
+            }
+            base::WeakPtrFactory<ProxyCredentialsLoginDelegate> weak_factory_{
+                this};
+          };
+
+          return std::make_unique<ProxyCredentialsLoginDelegate>(
+              net::AuthCredentials(base::UTF8ToUTF16(username),
+                                   base::UTF8ToUTF16(password)),
+              std::move(auth_required_callback));
+        }
+      }
+    }
+  }
 
   if (!http_auth_coordinator_) {
     http_auth_coordinator_ = CreateHttpAuthCoordinator();

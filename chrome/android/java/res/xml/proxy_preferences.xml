@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The BernChrome Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <org.chromium.components.browser_ui.settings.TextMessagePreference
+        android:key="proxy_control_notice"
+        android:selectable="false" />
+
+    <org.chromium.chrome.browser.settings.RadioButtonGroupProxyModePreference
+        android:key="proxy_mode_radio_group"
+        android:selectable="false" />
+
+    <org.chromium.chrome.browser.settings.ProxyCustomConfigPreference
+        android:key="proxy_custom_config"
+        android:selectable="false" />
+
+</PreferenceScreen>

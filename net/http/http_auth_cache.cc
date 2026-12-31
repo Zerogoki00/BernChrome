@@ -332,6 +332,20 @@ bool HttpAuthCache::ClearAllEntries() {
   return true;
 }
 
+bool HttpAuthCache::ClearProxyEntries() {
+  const size_t num_entries_before = entries_.size();
+  std::erase_if(entries_, [](const EntryMap::value_type& entry_map_pair) {
+    return entry_map_pair.first.target == HttpAuth::AUTH_PROXY;
+  });
+  return entries_.size() != num_entries_before;
+}
+
+void HttpAuthCache::SetSocks5Credentials(std::string username,
+                                         std::string password) {
+  socks5_username_ = std::move(username);
+  socks5_password_ = std::move(password);
+}
+
 bool HttpAuthCache::UpdateStaleChallenge(
     const url::SchemeHostPort& scheme_host_port,
     HttpAuth::Target target,
@@ -349,6 +363,8 @@ bool HttpAuthCache::UpdateStaleChallenge(
 }
 
 void HttpAuthCache::CopyProxyEntriesFrom(const HttpAuthCache& other) {
+  socks5_username_ = other.socks5_username_;
+  socks5_password_ = other.socks5_password_;
   for (auto it = other.entries_.begin(); it != other.entries_.end(); ++it) {
     const Entry& e = it->second;
 

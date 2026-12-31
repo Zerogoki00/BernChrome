@@ -3551,10 +3551,12 @@ URLRequestContextOwner NetworkContext::MakeURLRequestContext(
     params_->initial_proxy_config =
         net::ProxyConfigWithAnnotation::CreateDirect();
   }
-  builder.set_proxy_config_service(std::make_unique<ProxyConfigServiceMojo>(
+  auto proxy_config_service = std::make_unique<ProxyConfigServiceMojo>(
       std::move(params_->proxy_config_client_receiver),
       std::move(params_->initial_proxy_config),
-      std::move(params_->proxy_config_poller_client)));
+      std::move(params_->proxy_config_poller_client));
+  ProxyConfigServiceMojo* proxy_config_service_raw = proxy_config_service.get();
+  builder.set_proxy_config_service(std::move(proxy_config_service));
   builder.set_pac_quick_check_enabled(params_->pac_quick_check_enabled);
 
   std::unique_ptr<PrefService> pref_service;
@@ -3822,6 +3824,25 @@ URLRequestContextOwner NetworkContext::MakeURLRequestContext(
   ssl_config_service_raw->SetCertVerifierForConfiguring(
       result.url_request_context->cert_verifier());
 
+  // Sync initial and future proxy credentials into HttpAuthCache.
+  {
+    net::ProxyConfigWithAnnotation initial_proxy_config;
+    if (proxy_config_service_raw->GetLatestProxyConfig(&initial_proxy_config) ==
+        net::ProxyConfigService::CONFIG_VALID) {
+      if (auto* factory =
+              result.url_request_context->http_transaction_factory();
+          factory && factory->GetSession() &&
+          factory->GetSession()->http_auth_cache()) {
+        factory->GetSession()->http_auth_cache()->SetSocks5Credentials(
+            initial_proxy_config.value().proxy_username(),
+            initial_proxy_config.value().proxy_password());
+      }
+    }
+    proxy_config_service_raw->SetProxyConfigUpdatedCallback(
+        base::BindRepeating(&NetworkContext::OnProxyConfigUpdated,
+                            weak_factory_.GetWeakPtr()));
+  }
+
   // Attach some things to the URLRequestContextBuilder's
   // TransportSecurityState.  Since no requests have been made yet, safe to do
   // this even after the call to Build().
@@ -3856,6 +3877,30 @@ URLRequestContextOwner NetworkContext::MakeURLRequestContext(
   }
 
   return result;
+}
+
+void NetworkContext::OnProxyConfigUpdated(
+    const net::ProxyConfig& proxy_config) {
+  if (is_destructing_ || !url_request_context_) {
+    return;
+  }
+  auto apply_to_session = [&](net::HttpNetworkSession* session) {
+    if (!session) {
+      return;
+    }
+    if (auto* cache = session->http_auth_cache()) {
+      cache->SetSocks5Credentials(proxy_config.proxy_username(),
+                                  proxy_config.proxy_password());
+      cache->ClearProxyEntries();
+    }
+    session->CloseIdleConnections("Proxy config updated");
+  };
+  if (auto* factory = url_request_context_->http_transaction_factory()) {
+    apply_to_session(factory->GetSession());
+  }
+  for (auto& [id, isolated] : isolated_sessions_) {
+    apply_to_session(isolated->session.get());
+  }
 }
 
 scoped_refptr<SessionCleanupCookieStore>

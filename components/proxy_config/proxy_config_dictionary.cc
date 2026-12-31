@@ -30,6 +30,9 @@ const char kProxyPacMandatory[] = "pac_mandatory";
 // String containing proxy bypass rules. For a specification of the
 // expected syntax see net::ProxyHostMatchingRules::ParseFromString().
 const char kProxyBypassList[] = "bypass_list";
+// Optional proxy authentication credentials stored locally in profile prefs.
+const char kProxyUsername[] = "username";
+const char kProxyPassword[] = "password";
 
 }  // namespace
 
@@ -76,6 +79,14 @@ bool ProxyConfigDictionary::HasBypassList() const {
   return dict_.Find(kProxyBypassList);
 }
 
+bool ProxyConfigDictionary::GetUsername(std::string* out) const {
+  return GetString(kProxyUsername, out);
+}
+
+bool ProxyConfigDictionary::GetPassword(std::string* out) const {
+  return GetString(kProxyPassword, out);
+}
+
 const base::DictValue& ProxyConfigDictionary::GetDictionary() const {
   return dict_;
 }
@@ -83,30 +94,37 @@ const base::DictValue& ProxyConfigDictionary::GetDictionary() const {
 // static
 base::DictValue ProxyConfigDictionary::CreateDirect() {
   return CreateDictionary(ProxyPrefs::MODE_DIRECT, std::string(), false,
-                          std::string(), std::string());
+                          std::string(), std::string(), std::string(),
+                          std::string());
 }
 
 // static
 base::DictValue ProxyConfigDictionary::CreateAutoDetect() {
   return CreateDictionary(ProxyPrefs::MODE_AUTO_DETECT, std::string(), false,
-                          std::string(), std::string());
+                          std::string(), std::string(), std::string(),
+                          std::string());
 }
 
 // static
 base::DictValue ProxyConfigDictionary::CreatePacScript(
     const std::string& pac_url,
-    bool pac_mandatory) {
+    bool pac_mandatory,
+    const std::string& username,
+    const std::string& password) {
   return CreateDictionary(ProxyPrefs::MODE_PAC_SCRIPT, pac_url, pac_mandatory,
-                          std::string(), std::string());
+                          std::string(), std::string(), username, password);
 }
 
 // static
 base::DictValue ProxyConfigDictionary::CreateFixedServers(
     const std::string& proxy_server,
-    const std::string& bypass_list) {
+    const std::string& bypass_list,
+    const std::string& username,
+    const std::string& password) {
   if (!proxy_server.empty()) {
     return CreateDictionary(ProxyPrefs::MODE_FIXED_SERVERS, std::string(),
-                            false, proxy_server, bypass_list);
+                            false, proxy_server, bypass_list, username,
+                            password);
   } else {
     return CreateDirect();
   }
@@ -115,7 +133,8 @@ base::DictValue ProxyConfigDictionary::CreateFixedServers(
 // static
 base::DictValue ProxyConfigDictionary::CreateSystem() {
   return CreateDictionary(ProxyPrefs::MODE_SYSTEM, std::string(), false,
-                          std::string(), std::string());
+                          std::string(), std::string(), std::string(),
+                          std::string());
 }
 
 // static
@@ -124,7 +143,9 @@ base::DictValue ProxyConfigDictionary::CreateDictionary(
     const std::string& pac_url,
     bool pac_mandatory,
     const std::string& proxy_server,
-    const std::string& bypass_list) {
+    const std::string& bypass_list,
+    const std::string& username,
+    const std::string& password) {
   base::DictValue dict;
   dict.Set(kProxyMode, base::Value(ProxyModeToString(mode)));
   if (!pac_url.empty()) {
@@ -135,6 +156,10 @@ base::DictValue ProxyConfigDictionary::CreateDictionary(
     dict.Set(kProxyServer, base::Value(proxy_server));
   if (!bypass_list.empty())
     dict.Set(kProxyBypassList, base::Value(bypass_list));
+  if (!username.empty())
+    dict.Set(kProxyUsername, base::Value(username));
+  if (!password.empty())
+    dict.Set(kProxyPassword, base::Value(password));
   return dict;
 }
 

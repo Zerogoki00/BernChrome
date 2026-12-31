@@ -1094,6 +1094,10 @@ chrome_java_sources = [
   # LINT.ThenChange(//components/browser_ui/settings/android/java/src/org/chromium/components/browser_ui/settings/search/SettingsIndexData.java:MainSettingsClassName)
   "java/src/org/chromium/chrome/browser/settings/MultiColumnSettings.java",
   "java/src/org/chromium/chrome/browser/settings/MultiColumnTitleUpdater.java",
+  "java/src/org/chromium/chrome/browser/settings/ProxyCustomConfigPreference.java",
+  "java/src/org/chromium/chrome/browser/settings/ProxySettingsBridge.java",
+  "java/src/org/chromium/chrome/browser/settings/ProxySettingsFragment.java",
+  "java/src/org/chromium/chrome/browser/settings/RadioButtonGroupProxyModePreference.java",
   "java/src/org/chromium/chrome/browser/settings/SelectionDecoration.java",
   "java/src/org/chromium/chrome/browser/settings/SettingsActivity.java",
   "java/src/org/chromium/chrome/browser/settings/SettingsBreadcrumbUtil.java",

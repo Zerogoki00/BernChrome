@@ -39,7 +39,9 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocket : public StreamSocket {
   // proxy side.
   SOCKS5ClientSocket(std::unique_ptr<StreamSocket> transport_socket,
                      const HostPortPair& destination,
-                     const NetworkTrafficAnnotationTag& traffic_annotation);
+                     const NetworkTrafficAnnotationTag& traffic_annotation,
+                     std::string username = std::string(),
+                     std::string password = std::string());
 
   SOCKS5ClientSocket(const SOCKS5ClientSocket&) = delete;
   SOCKS5ClientSocket& operator=(const SOCKS5ClientSocket&) = delete;
@@ -82,6 +84,10 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocket : public StreamSocket {
     STATE_GREET_WRITE_COMPLETE,
     STATE_GREET_READ,
     STATE_GREET_READ_COMPLETE,
+    STATE_AUTH_WRITE,
+    STATE_AUTH_WRITE_COMPLETE,
+    STATE_AUTH_READ,
+    STATE_AUTH_READ_COMPLETE,
     STATE_HANDSHAKE_WRITE,
     STATE_HANDSHAKE_WRITE_COMPLETE,
     STATE_HANDSHAKE_READ,
@@ -97,9 +103,13 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocket : public StreamSocket {
   };
 
   static const unsigned int kGreetReadHeaderSize;
+  static const unsigned int kAuthReadHeaderSize;
   static const unsigned int kWriteHeaderSize;
   static const unsigned int kReadHeaderSize;
   static const uint8_t kSOCKS5Version;
+  static const uint8_t kAuthMethodNoAuth;
+  static const uint8_t kAuthMethodUserPass;
+  static const uint8_t kUserPassAuthVersion;
   static const uint8_t kTunnelCommand;
   static const uint8_t kNullByte;
 
@@ -108,6 +118,10 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocket : public StreamSocket {
   void OnReadWriteComplete(CompletionOnceCallback callback, int result);
 
   int DoLoop(int last_io_result);
+  int DoAuthRead();
+  int DoAuthReadComplete(int result);
+  int DoAuthWrite();
+  int DoAuthWriteComplete(int result);
   int DoHandshakeRead();
   int DoHandshakeReadComplete(int result);
   int DoHandshakeWrite();
@@ -116,6 +130,11 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocket : public StreamSocket {
   int DoGreetReadComplete(int result);
   int DoGreetWrite();
   int DoGreetWriteComplete(int result);
+
+  bool HasCredentials() const;
+
+  // Creates a DrainableIOBuffer containing the RFC 1929 auth request.
+  scoped_refptr<DrainableIOBuffer> BuildAuthWriteBuffer() const;
 
   // Creates a DrainableIOBuffer containing the SOCKS handshake.
   scoped_refptr<DrainableIOBuffer> BuildHandshakeWriteBuffer() const;
@@ -149,6 +168,10 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocket : public StreamSocket {
 
   // Traffic annotation for socket control.
   NetworkTrafficAnnotationTag traffic_annotation_;
+
+  // Optional RFC 1929 username/password credentials.
+  const std::string username_;
+  const std::string password_;
 };
 
 }  // namespace net

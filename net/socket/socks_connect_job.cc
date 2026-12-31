@@ -28,12 +28,16 @@ SOCKSSocketParams::SOCKSSocketParams(
     bool socks_v5,
     const HostPortPair& host_port_pair,
     const NetworkAnonymizationKey& network_anonymization_key,
-    const NetworkTrafficAnnotationTag& traffic_annotation)
+    const NetworkTrafficAnnotationTag& traffic_annotation,
+    std::string username,
+    std::string password)
     : transport_params_(nested_params.take_transport()),
       destination_(host_port_pair),
       socks_v5_(socks_v5),
       network_anonymization_key_(network_anonymization_key),
-      traffic_annotation_(traffic_annotation) {}
+      traffic_annotation_(traffic_annotation),
+      username_(std::move(username)),
+      password_(std::move(password)) {}
 
 SOCKSSocketParams::~SOCKSSocketParams() = default;
 
@@ -178,7 +182,8 @@ int SOCKSConnectJob::DoSOCKSConnect() {
   if (socks_params_->is_socks_v5()) {
     socket_ = std::make_unique<SOCKS5ClientSocket>(
         transport_connect_job_->PassSocket(), socks_params_->destination(),
-        socks_params_->traffic_annotation());
+        socks_params_->traffic_annotation(), socks_params_->username(),
+        socks_params_->password());
   } else {
     auto socks_socket = std::make_unique<SOCKSClientSocket>(
         transport_connect_job_->PassSocket(), socks_params_->destination(),

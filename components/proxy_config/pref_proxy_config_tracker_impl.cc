@@ -817,6 +817,14 @@ bool PrefProxyConfigTrackerImpl::PrefConfigToNetConfig(
       bool pac_mandatory = false;
       proxy_dict.GetPacMandatory(&pac_mandatory);
       proxy_config.set_pac_mandatory(pac_mandatory);
+      std::string proxy_username;
+      if (proxy_dict.GetUsername(&proxy_username)) {
+        proxy_config.set_proxy_username(std::move(proxy_username));
+      }
+      std::string proxy_password;
+      if (proxy_dict.GetPassword(&proxy_password)) {
+        proxy_config.set_proxy_password(std::move(proxy_password));
+      }
       *config = net::ProxyConfigWithAnnotation(
           proxy_config, kSettingsProxyConfigTrafficAnnotation);
       return true;
@@ -845,6 +853,14 @@ bool PrefProxyConfigTrackerImpl::PrefConfigToNetConfig(
       std::string proxy_bypass;
       if (proxy_dict.GetBypassList(&proxy_bypass)) {
         proxy_config.proxy_rules().bypass_rules.ParseFromString(proxy_bypass);
+      }
+      std::string proxy_username;
+      if (proxy_dict.GetUsername(&proxy_username)) {
+        proxy_config.set_proxy_username(std::move(proxy_username));
+      }
+      std::string proxy_password;
+      if (proxy_dict.GetPassword(&proxy_password)) {
+        proxy_config.set_proxy_password(std::move(proxy_password));
       }
       *config = net::ProxyConfigWithAnnotation(
           proxy_config, kSettingsProxyConfigTrafficAnnotation);
