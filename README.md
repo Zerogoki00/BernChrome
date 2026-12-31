@@ -25,6 +25,12 @@
   - Built on Chromium's native Android extensions engine (`is_desktop_android = true`) with full phone toolbar support (`ToolbarPhone`) and the Extensions app menu.
   - **Manifest V2 support restored:** MV2 extensions (including `webRequestBlocking`, background pages/scripts, `browser_action`/`page_action`, e.g. uBlock Origin) can be installed, enabled, and used without deprecation blocking.
   - **Off-store `.crx` & `.zip` sideloading:** Direct off-store `.crx` downloads trigger the native install confirmation dialog, and Developer Mode on `chrome://extensions` includes a **Load .crx / .zip** picker alongside **Load unpacked**.
+  - **Pinned toolbar icons & mobile-friendly `chrome://extensions`:** Pinned extension icons appear right next to the address bar on phones, and `chrome://extensions` is adapted for smooth touch scrolling and narrow mobile viewports.
+- **Built-in Proxy Settings (`Settings > Proxy`):**
+  - **Live mode switching without restarting:** Choose between **System** (Android system proxy), **Direct** (bypass system proxy), and **Custom**.
+  - **Supported protocols & PAC:** **HTTP**, **HTTPS**, **SOCKS4**, **SOCKS5**, and **PAC script (URL)** (`http://`, `https://`, or `data:`), with a **Mandatory PAC** toggle and configurable **Bypass list**.
+  - **Proxy authentication:** Optional username and password support for **HTTP/HTTPS** (automatic `407` proxy auth) and **SOCKS5 (RFC 1929)** username/password authentication, stored locally in profile preferences and omitted from NetLog/extensions.
+  - **Extension coexistence:** Remembers your custom configuration across mode switches; when a `chrome.proxy` extension takes control, the Proxy menu automatically greys out with a *"Managed by an extension"* notice and restores your saved settings once the extension releases control.
 - **UI/UX Options:**
   - **Pure-black AMOLED theme** (`Settings > Appearance > Theme`)
   - **Global Tab Groups ON/OFF toggle** (`Settings > Tabs and tab groups`, **OFF by default**, takes effect immediately without restarting)
