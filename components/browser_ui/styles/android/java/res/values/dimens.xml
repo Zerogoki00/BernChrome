@@ -55,7 +55,7 @@ found in the LICENSE file.
 
     <!-- NewTabPage dimensions -->
     <dimen name="ntp_search_box_lateral_margin_narrow_window_tablet">16dp</dimen>
-    <dimen name="ntp_search_box_top_margin_if_no_logo">24dp</dimen>
+    <dimen name="ntp_search_box_top_margin_if_no_logo">166dp</dimen>
     <dimen name="signin_promo_lateral_paddings">16dp</dimen>
     <dimen name="ntp_search_box_lateral_margin_tablet">100dp</dimen>
     <!-- The min window width on tablets to apply ntp_search_box_lateral_margin_tablet. -->
