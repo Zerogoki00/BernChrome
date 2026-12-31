@@ -524,7 +524,8 @@ public class MainSettings extends ChromeBaseSettingsFragment
     }
 
     private static boolean shouldShowSafetyHubPref() {
-        return !DeviceInfo.isAutomotive();
+        // Safety Check is disabled in BernChrome.
+        return false;
     }
 
     /**

@@ -7,7 +7,6 @@ package org.chromium.chrome.browser.educational_tip;
 import org.chromium.base.ResettersForTesting;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
-import org.chromium.chrome.browser.flags.ChromeFeatureList;
 import org.chromium.chrome.browser.magic_stack.ModuleDelegate.ModuleType;
 import org.chromium.components.browser_ui.bottomsheet.BottomSheetController;
 import org.chromium.components.browser_ui.bottomsheet.BottomSheetObserver;
@@ -64,8 +63,8 @@ public class EducationalTipModuleUtils {
         if (sIsEducationalTipActiveForTesting != null) {
             return sIsEducationalTipActiveForTesting;
         }
-        return ChromeFeatureList.isEnabled(
-                ChromeFeatureList.SEGMENTATION_PLATFORM_EPHEMERAL_CARD_RANKER);
+        // Educational tip cards ("BernChrome tips") are disabled in BernChrome.
+        return false;
     }
 
     /** Sets whether the educational tip module is active for testing. */

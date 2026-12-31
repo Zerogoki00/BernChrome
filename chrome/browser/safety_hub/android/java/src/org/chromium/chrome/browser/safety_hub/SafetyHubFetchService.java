@@ -174,12 +174,8 @@ public class SafetyHubFetchService implements SigninManager.SignInStateObserver,
     }
 
     private boolean checkConditionsForAccountPasswords() {
-        boolean isSignedIn = SafetyHubUtils.isSignedIn(mProfile);
-        String accountEmail = SafetyHubUtils.getAccountEmail(mProfile);
-
-        return isSignedIn
-                && accountEmail != null
-                && mAccountPasswordsFetchService.canPerformFetch();
+        // Safety Check background fetch is disabled in BernChrome.
+        return false;
     }
 
     /**

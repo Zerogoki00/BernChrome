@@ -5,7 +5,6 @@
 package org.chromium.chrome.browser.setup_list;
 
 import static org.chromium.build.NullUtil.assertNonNull;
-import static org.chromium.chrome.browser.firstrun.FirstRunStatus.isFirstRunTriggered;
 
 import android.content.SharedPreferences;
 
@@ -273,7 +272,8 @@ public class SetupListManager
     }
 
     private static boolean isSetupListAllowed() {
-        return !isFirstRunTriggered();
+        // NTP setup list / tip cards are disabled in BernChrome.
+        return false;
     }
 
     /**
