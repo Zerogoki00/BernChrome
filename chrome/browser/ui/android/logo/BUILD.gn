@@ -84,6 +84,7 @@ android_resources("java_resources") {
     "java/res/drawable/ic_google_logo.xml",
     "java/res/layout/logo_view_layout.xml",
     "java/res/values-land/dimens.xml",
+    "java/res/values-sw600dp-land/dimens.xml",
     "java/res/values-sw600dp/dimens.xml",
     "java/res/values/dimens.xml",
     "java/res/values/ids.xml",
