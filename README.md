@@ -25,6 +25,8 @@ is_desktop_android = true
 enable_desktop_android_extensions = true
 
 is_debug = false
+is_official_build = true
+chrome_pgo_phase = 0
 dcheck_always_on = false
 is_component_build = false
 symbol_level = 0
@@ -33,6 +35,11 @@ v8_symbol_level = 0
 
 ffmpeg_branding = "Chrome"
 proprietary_codecs = true
+
+# Optional: bump for subsequent BernChrome releases on the same Chromium version
+# (tags follow v<chromium>-r<N>; versionName becomes <chromium>-r<N> and
+# Android versionCode increments by N - 1, keeping chrome/VERSION untouched).
+# bernchrome_revision = 1
 ```
 
 Generate build files and compile the APK:
@@ -43,3 +50,7 @@ autoninja -C out/Release chrome_public_apk
 ```
 
 The built APK will be output to `out/Release/apks/ChromePublic.apk` with package name `org.bernchrome.browser`.
+
+## Release Naming
+
+Releases use `v<chromium>-r<N>` tags and `BernChrome-<chromium>-r<N>-<abi>.apk` filenames (e.g., `v159.0.8154.112-r1`, `v159.0.8154.112-r2`). Set `bernchrome_revision = N` (1–26) in `args.gn` when cutting additional releases on the same upstream Chromium version so `versionName` and Android `versionCode` increment monotonically without changing `chrome/VERSION` or the User-Agent string.

@@ -41,9 +41,20 @@ if (target_os == "android") {
   import("//build/config/android/config.gni")
   import("//build/config/chrome_build.gni")
 
+  declare_args() {
+    # BernChrome fork revision number for releases based on the same upstream
+    # Chromium version (tag v<chromium>-r<N>, Android versionName
+    # "<chromium>-r<N>", Android versionCode offset +(N - 1), up to 26).
+    bernchrome_revision = 1
+  }
+  assert(bernchrome_revision >= 1 && bernchrome_revision <= 26,
+         "bernchrome_revision must be between 1 and 26")
+
   _version_dictionary_template +=
       "chrome_version_code = " + "\"@CHROME_VERSION_CODE@\" " +
+      "chrome_version_code_int = @CHROME_VERSION_CODE@ " +
       "chrome_beta_version_code = " + "\"@CHROME_MODERN_VERSION_CODE@\" " +
+      "chrome_beta_version_code_int = @CHROME_MODERN_VERSION_CODE@ " +
       "chrome_auto_version_code = " + "\"@MONOCHROME_VERSION_CODE@\" " +
       "monochrome_version_code = \"@MONOCHROME_VERSION_CODE@\" " +
       "trichrome_version_code = \"@TRICHROME_VERSION_CODE@\" " +
@@ -68,7 +79,10 @@ if (target_os == "android") {
     if (is_desktop_android) {
       _version_dictionary_template +=
           "chrome_desktop_version_code = \"@CHROME_DESKTOP_VERSION_CODE@\" "
+      _version_dictionary_template +=
+          "chrome_desktop_version_code_int = @CHROME_DESKTOP_VERSION_CODE@ "
       _version_dictionary_template += "chrome_desktop_beta_version_code = \"@CHROME_DESKTOP_BETA_VERSION_CODE@\" "
+      _version_dictionary_template += "chrome_desktop_beta_version_code_int = @CHROME_DESKTOP_BETA_VERSION_CODE@ "
     }
     _version_dictionary_template +=
         "chrome_32_version_code = \"@CHROME_32_VERSION_CODE@\" "
@@ -99,7 +113,11 @@ if (target_os == "android") {
       _version_dictionary_template +=
           "chrome_high_version_code = \"@CHROME_HIGH_VERSION_CODE@\" "
       _version_dictionary_template +=
+          "chrome_high_version_code_int = @CHROME_HIGH_VERSION_CODE@ "
+      _version_dictionary_template +=
           "chrome_high_beta_version_code = \"@CHROME_HIGH_BETA_VERSION_CODE@\" "
+      _version_dictionary_template +=
+          "chrome_high_beta_version_code_int = @CHROME_HIGH_BETA_VERSION_CODE@ "
       _version_dictionary_template += "trichrome_64_32_high_version_code = \"@TRICHROME_64_32_HIGH_VERSION_CODE@\" "
       _version_dictionary_template += "trichrome_auto_64_32_high_version_code = \"@TRICHROME_AUTO_64_32_HIGH_VERSION_CODE@\" "
     }
@@ -239,7 +257,7 @@ if (is_mac) {
                            "webview_auto_64_32_high_version_code",
                          ])
 
-  chrome_version_name = chrome_version_full
+  chrome_version_name = "${chrome_version_full}-r${bernchrome_revision}"
 
   # There is a different version code only for arm64.
   if (is_high_end_android && target_cpu != "arm64") {
@@ -360,21 +378,34 @@ if (is_android) {
 
   # Changing chrome_version_code here to prevent different output
   # in the android_chrome_versions.txt above
+  _chrome_version_code_int = _result.chrome_version_code_int
   if (_use_stable_package_name) {
     if (defined(chrome_desktop_beta_version_code)) {
       chrome_version_code = chrome_desktop_beta_version_code
+      _chrome_version_code_int = _result.chrome_desktop_beta_version_code_int
     } else if (is_high_end_android) {
       chrome_version_code = chrome_high_beta_version_code
+      _chrome_version_code_int = _result.chrome_high_beta_version_code_int
     } else {
       chrome_version_code = chrome_beta_version_code
+      _chrome_version_code_int = _result.chrome_beta_version_code_int
     }
     if (defined(chrome_32_64_beta_version_code)) {
       chrome_32_64_version_code = chrome_32_64_beta_version_code
     }
   } else if (defined(chrome_desktop_version_code)) {
     chrome_version_code = chrome_desktop_version_code
+    _chrome_version_code_int = _result.chrome_desktop_version_code_int
   } else if (is_high_end_android) {
     chrome_version_code = chrome_high_version_code
+    _chrome_version_code_int = _result.chrome_high_version_code_int
+  }
+
+  if (bernchrome_revision > 1) {
+    _adjusted_version_code = _chrome_version_code_int + bernchrome_revision - 1
+    chrome_version_code = "$_adjusted_version_code"
+  } else {
+    not_needed([ "_chrome_version_code_int" ])
   }
 
   # Lookup tables for version codes.
