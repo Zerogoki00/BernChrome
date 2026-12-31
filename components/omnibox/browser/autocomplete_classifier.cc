@@ -68,9 +68,14 @@ int AutocompleteClassifier::DefaultOmniboxProviders(bool is_low_memory_device) {
            ? AutocompleteProvider::Type::kRecentlyClosedTabs
            : AutocompleteProvider::Type::kNone) |
       AutocompleteProvider::Type::kContextualSearch |
-#elif !BUILDFLAG(IS_DESKTOP_ANDROID)
+#elif BUILDFLAG(IS_IOS)
       AutocompleteProvider::Type::kClipboard |
       AutocompleteProvider::Type::kMostVisitedSites |
+#elif BUILDFLAG(IS_ANDROID)
+      (!base::android::device_info::is_desktop()
+           ? AutocompleteProvider::Type::kClipboard |
+                 AutocompleteProvider::Type::kMostVisitedSites
+           : AutocompleteProvider::Type::kNone) |
 #endif
 #if BUILDFLAG(IS_ANDROID)
       AutocompleteProvider::Type::kVoiceSuggest |

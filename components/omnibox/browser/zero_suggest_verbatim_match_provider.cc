@@ -9,6 +9,10 @@
 #include "base/strings/escape.h"
 #include "base/strings/utf_string_conversions.h"
 #include "build/android_buildflags.h"
+#include "build/build_config.h"
+#if BUILDFLAG(IS_ANDROID)
+#include "base/android/device_info.h"
+#endif
 #include "components/history/core/browser/history_service.h"
 #include "components/history/core/browser/history_types.h"
 #include "components/history/core/browser/url_database.h"
@@ -28,7 +32,14 @@
 
 namespace {
 constexpr bool is_android = !!BUILDFLAG(IS_ANDROID);
-constexpr bool is_desktop_android = !!BUILDFLAG(IS_DESKTOP_ANDROID);
+
+bool IsDesktopAndroid() {
+#if BUILDFLAG(IS_DESKTOP_ANDROID)
+  return base::android::device_info::is_desktop();
+#else
+  return false;
+#endif
+}
 
 // Returns whether specific context is eligible for a verbatim match.
 // Offers verbatim match for:
@@ -44,7 +55,7 @@ bool IsVerbatimMatchEligible(
     return true;
   }
 
-  if (is_desktop_android) {
+  if (IsDesktopAndroid()) {
     return false;
   }
 

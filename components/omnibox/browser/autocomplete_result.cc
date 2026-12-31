@@ -32,6 +32,9 @@
 #include "base/trace_event/typed_macros.h"
 #include "build/android_buildflags.h"
 #include "build/build_config.h"
+#if BUILDFLAG(IS_ANDROID)
+#include "base/android/device_info.h"
+#endif
 #include "components/lens/lens_features.h"
 #include "components/omnibox/browser/actions/contextual_search_action.h"
 #include "components/omnibox/browser/actions/omnibox_action_concepts.h"
@@ -80,10 +83,23 @@ using AutocompleteMatchType = omnibox::AutocompleteMatchType;
 namespace {
 
 constexpr bool is_android_any = !!BUILDFLAG(IS_ANDROID);
-constexpr bool is_android_desktop = !!BUILDFLAG(IS_DESKTOP_ANDROID);
-constexpr bool is_android_mobile = is_android_any && !is_android_desktop;
 constexpr bool is_ios = !!BUILDFLAG(IS_IOS);
-constexpr bool is_desktop = !(is_android_mobile || is_ios);
+
+bool IsAndroidDesktop() {
+#if BUILDFLAG(IS_DESKTOP_ANDROID)
+  return base::android::device_info::is_desktop();
+#else
+  return false;
+#endif
+}
+
+bool IsAndroidMobile() {
+  return is_android_any && !IsAndroidDesktop();
+}
+
+bool IsDesktop() {
+  return !(IsAndroidMobile() || is_ios);
+}
 
 // Rotates |it| to be in the front of |matches|.
 // |it| must be a valid iterator of |matches| or equal to |matches->end()|.
@@ -135,24 +151,20 @@ bool ShouldRemoveActionInSuggest(const scoped_refptr<OmniboxAction>& action,
 size_t AutocompleteResult::GetMaxMatches(
     bool is_zero_suggest,
     AutocompleteInput::FeaturedKeywordMode featured_keyword_mode) {
-  constexpr size_t kDefaultMaxAutocompleteMatches =
-      is_android_mobile ? 10 : (is_ios ? 10 : 8);
-  constexpr size_t kDefaultMaxZeroSuggestMatches =
-      is_android_mobile ? 15 : (is_ios ? 20 : 8);
+  const size_t kDefaultMaxAutocompleteMatches =
+      IsAndroidMobile() ? 10 : (is_ios ? 10 : 8);
+  const size_t kDefaultMaxZeroSuggestMatches =
+      IsAndroidMobile() ? 15 : (is_ios ? 20 : 8);
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
   constexpr size_t kMaxFeaturedKeywordAutocompleteMatches = 9;
 #endif
 
   // Verify possible return values are between (0,
   // `kMaxAutocompletePositionValue`).
-  static_assert(
-      kDefaultMaxAutocompleteMatches > 0 &&
-          kDefaultMaxAutocompleteMatches < kMaxAutocompletePositionValue,
-      "Bad kDefaultMaxAutocompleteMatches.");
-  static_assert(
-      kDefaultMaxZeroSuggestMatches > 0 &&
-          kDefaultMaxZeroSuggestMatches < kMaxAutocompletePositionValue,
-      "Bad kDefaultMaxZeroSuggestMatches.");
+  DCHECK_GT(kDefaultMaxAutocompleteMatches, 0u);
+  DCHECK_LT(kDefaultMaxAutocompleteMatches, kMaxAutocompletePositionValue);
+  DCHECK_GT(kDefaultMaxZeroSuggestMatches, 0u);
+  DCHECK_LT(kDefaultMaxZeroSuggestMatches, kMaxAutocompletePositionValue);
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
   static_assert(kMaxFeaturedKeywordAutocompleteMatches > 0 &&
                     kMaxFeaturedKeywordAutocompleteMatches <
@@ -183,7 +195,7 @@ size_t AutocompleteResult::GetMaxMatches(
 
 // static
 size_t AutocompleteResult::GetDynamicMaxMatches() {
-  constexpr const int kDynamicMaxMatchesLimit = is_android_mobile ? 15 : 10;
+  const int kDynamicMaxMatchesLimit = IsAndroidMobile() ? 15 : 10;
   if (!base::FeatureList::IsEnabled(omnibox::kDynamicMaxAutocomplete))
     return AutocompleteResult::GetMaxMatches();
   return base::GetFieldTrialParamByFeatureAsInt(
@@ -193,7 +205,7 @@ size_t AutocompleteResult::GetDynamicMaxMatches() {
 }
 
 AutocompleteResult::AutocompleteResult()
-    : max_url_matches_(is_android_mobile || is_ios ? 5 : 7) {
+    : max_url_matches_(IsAndroidMobile() || is_ios ? 5 : 7) {
   static uint32_t next_sequence_id = 1;
   sequence_id_ = next_sequence_id;
   next_sequence_id++;
@@ -369,7 +381,7 @@ void AutocompleteResult::Sort(
 
   // Because tail suggestions are a "last resort", we cull the tail suggestions
   // if there are any non-default, non-tail suggestions.
-  if (!is_android_mobile && !is_ios) {
+  if (!IsAndroidMobile() && !is_ios) {
     MaybeCullTailSuggestions(&matches_, comparing_object);
   }
 
@@ -539,7 +551,7 @@ void AutocompleteResult::SortAndCull(
           max_aim_suggestions, max_contextual_suggestions,
           input.num_contextual_attachments()));
 #endif
-    } else if constexpr (is_android_mobile) {
+    } else if (IsAndroidMobile()) {
       if (omnibox::IsNTPPage(page_classification)) {
         sections.push_back(std::make_unique<AndroidNTPZpsSection>(
             suggestion_groups_map_, mia_enabled));
@@ -550,7 +562,7 @@ void AutocompleteResult::SortAndCull(
         sections.push_back(
             std::make_unique<AndroidWebZpsSection>(suggestion_groups_map_));
       }
-    } else if constexpr (is_desktop) {
+    } else if (IsDesktop()) {
       const size_t contextual_zps_limit =
           can_show_contextual_suggestions && !is_lens_active
               ? omnibox_feature_configs::ContextualSearch::Get()
@@ -781,7 +793,7 @@ void AutocompleteResult::SortAndCull(
           /* show_only_search_suggestions= */ false, suggestion_groups_map_,
           input.num_visible_matches()));
 #endif
-    } else if (is_android_mobile) {
+    } else if (IsAndroidMobile()) {
 #if BUILDFLAG(IS_ANDROID)
       bool show_only_search_suggestions =
           omnibox::IsCustomTab(page_classification);
@@ -830,7 +842,7 @@ void AutocompleteResult::SortAndCull(
     matches_.resize(num_matches);
 
     // Group search suggestions above URL suggestions.
-    if (matches_.size() > 2 && is_desktop) {
+    if (matches_.size() > 2 && IsDesktop()) {
       GroupSuggestionsBySearchVsURL(std::next(matches_.begin()),
                                     matches_.end());
     }
@@ -881,7 +893,7 @@ void AutocompleteResult::TrimOmniboxActions(bool is_zero_suggest) {
   //   On Android, the tab switch match is attached as ACTION_IN_SUGGEST.
   // - CROSS_DEVICE_TAB actions are permitted in all slots (they only appear on
   //   dedicated CROSS_DEVICE_TAB matches, of which there is at most one).
-  if constexpr (is_desktop) {
+  if (IsDesktop()) {
     return;
   }
 
