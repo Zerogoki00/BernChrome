@@ -78,10 +78,7 @@ public class DownloadDialogBridge implements DownloadLocationDialogController {
     }
 
     private boolean downloadWithEDM(
-            WindowAndroid windowAndroid,
-            long totalBytes,
-            String suggestedPath,
-            String downloadUrl) {
+            WindowAndroid windowAndroid, String suggestedPath, String downloadUrl) {
         Activity activity = windowAndroid.getActivity().get();
         if (activity == null) {
             return false;
@@ -155,7 +152,7 @@ public class DownloadDialogBridge implements DownloadLocationDialogController {
             return;
         }
 
-        if (downloadWithEDM(windowAndroid, totalBytes, suggestedPath, downloadUrl)) {
+        if (downloadWithEDM(windowAndroid, suggestedPath, downloadUrl)) {
             onCancel();
             return;
         }
