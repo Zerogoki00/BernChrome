@@ -246,6 +246,9 @@ class SigninManagerImpl implements SigninManager, AccountsChangeObserver {
 
     @Override
     public boolean isSigninSupported(boolean requireUpdatedPlayServices) {
+        if (!AccountManagerFacadeProvider.hasAccountManagerDelegate()) {
+            return false;
+        }
         if (requireUpdatedPlayServices) {
             return ExternalAuthUtils.getInstance().canUseGooglePlayServices();
         }

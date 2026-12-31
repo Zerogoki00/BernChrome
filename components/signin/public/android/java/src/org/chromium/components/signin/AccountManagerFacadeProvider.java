@@ -21,11 +21,13 @@ import org.chromium.build.annotations.Nullable;
 public class AccountManagerFacadeProvider {
     // Holder needed to avoid init on instrumentation thread in tests.
     private static class Holder {
+        private static final boolean HAS_DELEGATE;
         private static final AccountManagerFacade INSTANCE;
 
         static {
             AccountManagerDelegate delegate =
                     ServiceLoaderUtil.maybeCreate(AccountManagerDelegate.class);
+            HAS_DELEGATE = delegate != null;
             if (delegate == null) {
                 delegate = new NullAccountManagerDelegate();
             }
@@ -57,5 +59,11 @@ public class AccountManagerFacadeProvider {
             return sInstanceForTesting;
         }
         return Holder.INSTANCE;
+    }
+
+    /** Returns true if a real {@link AccountManagerDelegate} implementation is available. */
+    @AnyThread
+    public static boolean hasAccountManagerDelegate() {
+        return sInstanceForTesting != null || Holder.HAS_DELEGATE;
     }
 }
