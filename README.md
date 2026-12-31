@@ -1,21 +1,44 @@
-# ![Logo](chrome/app/theme/chromium/product_logo_64.png) Chromium
+# BernChrome
 
-Chromium is an open-source browser project that aims to build a safer, faster,
-and more stable way for all users to experience the web.
+BernChrome is a Chromium-based Android browser (currently based on Chromium **159.0.8154.112**) focused on full **WebExtensions support (including Manifest V2)** and practical mobile UI/UX enhancements.
 
-The project's web site is https://www.chromium.org.
+## Features
 
-To check out the source code locally, don't use `git clone`! Instead,
-follow [the instructions on how to get the code](docs/get_the_code.md).
+- **Android WebExtensions (Manifest V2 & V3):**
+  - Built on Chromium's native Android extensions engine (`is_desktop_android = true`) with full phone toolbar support (`ToolbarPhone`) and the Extensions app menu.
+  - **Manifest V2 support restored:** MV2 extensions (including `webRequestBlocking`, background pages/scripts, `browser_action`/`page_action`, e.g. uBlock Origin) can be installed, enabled, and used without deprecation blocking.
+  - **Off-store `.crx` & `.zip` sideloading:** Direct off-store `.crx` downloads trigger the native install confirmation dialog, and Developer Mode on `chrome://extensions` includes a **Load .crx / .zip** picker alongside **Load unpacked**.
+- **UI/UX Options:**
+  - **Close all open tabs on exit** (`Settings > Privacy and security`)
+  - **External download manager** (`Settings > Downloads`, automatically bypassing `.crx` extension downloads)
+  - **Disable pull-to-refresh toggle** (`Settings > Gesture settings`)
+  - **Skip first-run splash screen**
 
-Documentation in the source is rooted in [docs/README.md](docs/README.md).
+## Building
 
-Learn how to [Get Around the Chromium Source Code Directory
-Structure](https://www.chromium.org/developers/how-tos/getting-around-the-chrome-source-code).
+Set up Chromium `depot_tools` and sync dependencies with `target_os = ["android"]`, then configure `out/Release/args.gn`:
 
-For historical reasons, there are some small top level directories. Now the
-guidance is that new top level directories are for product (e.g. Chrome,
-Android WebView, Ash). Even if these products have multiple executables, the
-code should be in subdirectories of the product.
+```gn
+target_os = "android"
+target_cpu = "arm64"
+is_desktop_android = true
+enable_desktop_android_extensions = true
 
-If you found a bug, please file it at https://crbug.com/new.
+is_debug = false
+is_component_build = false
+symbol_level = 0
+blink_symbol_level = 0
+v8_symbol_level = 0
+
+ffmpeg_branding = "Chrome"
+proprietary_codecs = true
+```
+
+Generate build files and compile the APK:
+
+```bash
+gn gen out/Release
+autoninja -C out/Release chrome_public_apk
+```
+
+The built APK will be output to `out/Release/apks/ChromePublic.apk` with package name `org.bernchrome.browser`.
