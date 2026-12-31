@@ -29,6 +29,7 @@ import org.jni_zero.JniTypeToken;
 import org.jni_zero.JniUniquePtr;
 import org.jni_zero.NativeMethods;
 
+import org.chromium.base.Callback;
 import org.chromium.base.MathUtils;
 import org.chromium.base.ObserverList;
 import org.chromium.base.ResettersForTesting;
@@ -408,12 +409,32 @@ public class TabCollectionTabModelImpl extends TabModelJniBridge {
         mTabOpenerTrackerHelper = new TabOpenerTrackerHelper();
         mTabModelObservers.addObserver(mTabOpenerTrackerHelper);
 
+        TabGroupUtils.addTabGroupsEnabledObserver(mTabGroupsEnabledObserver);
+
         initializeNative(activityType, customTabProfileType, tabModelType);
+    }
+
+    private final Callback<Boolean> mTabGroupsEnabledObserver =
+            (enabled) -> {
+                if (!enabled) {
+                    ungroupAllTabGroups();
+                }
+            };
+
+    private void ungroupAllTabGroups() {
+        if (mNativeTabCollectionTabModelImplPtr == null || TabModel.isDormantTabModel(mTabModelType)) {
+            return;
+        }
+        for (TabGroupId groupId : new java.util.ArrayList<>(getAllTabGroupIds())) {
+            getTabUngrouper()
+                    .ungroupTabGroup(groupId, /* trailing= */ true, /* allowDialog= */ false);
+        }
     }
 
     @Override
     public @TabDestroyStatus int destroy() {
         assertOnUiThread();
+        TabGroupUtils.removeTabGroupsEnabledObserver(mTabGroupsEnabledObserver);
         commitPendingClosures(/* notifyIfEmpty= */ false);
 
         for (TabModelObserver obs : mTabModelObservers) obs.onDestroy();
@@ -954,6 +975,10 @@ public class TabCollectionTabModelImpl extends TabModelJniBridge {
             } else {
                 setCurrentTab(getTabAt(0));
             }
+        }
+
+        if (!TabGroupUtils.isTabGroupsEnabled()) {
+            ungroupAllTabGroups();
         }
 
         for (TabModelObserver observer : mTabModelObservers) observer.restoreCompleted();
@@ -2261,6 +2286,7 @@ public class TabCollectionTabModelImpl extends TabModelJniBridge {
     }
 
     private boolean shouldGroupWithParent(Tab tab, @Nullable Tab parentTab) {
+        if (!TabGroupUtils.isTabGroupsEnabled()) return false;
         if (parentTab == null) return false;
 
         @TabLaunchType int tabLaunchType = tab.getLaunchType();

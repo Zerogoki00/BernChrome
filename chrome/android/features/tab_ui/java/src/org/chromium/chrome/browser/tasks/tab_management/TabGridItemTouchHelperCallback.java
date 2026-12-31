@@ -480,7 +480,8 @@ public class TabGridItemTouchHelperCallback extends TabListItemTouchHelperCallba
 
             handleHoverForArchiveMessage(recyclerView);
 
-            if (hasTabPropertiesModel(hoveredViewHolder)
+            if (TabGroupUtils.isTabGroupsEnabled()
+                    && hasTabPropertiesModel(hoveredViewHolder)
                     && !hasCollaboration(viewHolder)
                     && !isPinnedRegularTab(viewHolder)
                     && !isPinnedRegularTab(hoveredViewHolder)) {
@@ -636,6 +637,7 @@ public class TabGridItemTouchHelperCallback extends TabListItemTouchHelperCallba
     }
 
     private boolean onTabMergeToGroup(int selectedCardIndex, int hoveredCardIndex) {
+        if (!TabGroupUtils.isTabGroupsEnabled()) return false;
         TabModel tabModel = mCurrentTabModelSupplier.get();
         List<Tab> selectedTabs = getTabsForCardIndex(tabModel, selectedCardIndex);
         List<Tab> hoveredTabs = getTabsForCardIndex(tabModel, hoveredCardIndex);

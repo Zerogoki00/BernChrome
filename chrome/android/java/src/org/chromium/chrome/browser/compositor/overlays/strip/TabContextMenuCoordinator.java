@@ -710,9 +710,11 @@ public class TabContextMenuCoordinator extends TabStripReorderingHelper<AnchorIn
     private void buildMenuActionItemsForSingleTab(
             ModelList itemList, AnchorInfo anchorInfo, List<Tab> tabs, boolean isIncognito) {
         itemList.add(createNewTabDirectionalItem(isIncognito));
-        itemList.add(createMoveToTabGroupItem(anchorInfo, tabs, isIncognito));
-        if (TabGroupUtils.isAnyTabInGroup(tabs)) {
-            itemList.add(createRemoveFromTabGroupItem(tabs, isIncognito));
+        if (TabGroupUtils.isTabGroupsEnabled()) {
+            itemList.add(createMoveToTabGroupItem(anchorInfo, tabs, isIncognito));
+            if (TabGroupUtils.isAnyTabInGroup(tabs)) {
+                itemList.add(createRemoveFromTabGroupItem(tabs, isIncognito));
+            }
         }
         if (shouldShowMoveToWindowItem(tabs, anchorInfo)) {
             itemList.add(createMoveToWindowItem(anchorInfo, isIncognito));
@@ -752,9 +754,11 @@ public class TabContextMenuCoordinator extends TabStripReorderingHelper<AnchorIn
     private void buildMenuActionItemsForMultipleTabs(
             ModelList itemList, AnchorInfo anchorInfo, List<Tab> tabs, boolean isIncognito) {
         itemList.add(createNewTabDirectionalItem(isIncognito));
-        itemList.add(createMoveToTabGroupItem(anchorInfo, tabs, isIncognito));
-        if (TabGroupUtils.isAnyTabInGroup(tabs)) {
-            itemList.add(createRemoveFromTabGroupItem(tabs, isIncognito));
+        if (TabGroupUtils.isTabGroupsEnabled()) {
+            itemList.add(createMoveToTabGroupItem(anchorInfo, tabs, isIncognito));
+            if (TabGroupUtils.isAnyTabInGroup(tabs)) {
+                itemList.add(createRemoveFromTabGroupItem(tabs, isIncognito));
+            }
         }
         if (shouldShowMoveToWindowItem(tabs, anchorInfo)) {
             itemList.add(createMoveToWindowItem(anchorInfo, isIncognito));

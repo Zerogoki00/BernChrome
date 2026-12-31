@@ -15,6 +15,7 @@ import org.chromium.base.supplier.NullableObservableSupplier;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.chrome.browser.tab.Tab;
 import org.chromium.chrome.browser.tab.TabId;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.tab_group_suggestion.SuggestionMetricsService;
 import org.chromium.chrome.browser.tab_group_suggestion.SuggestionMetricsServiceFactory;
 import org.chromium.chrome.browser.tab_ui.TabSwitcherGroupSuggestionService.SuggestionLifecycleObserver;
@@ -159,6 +160,7 @@ public class TabGroupSuggestionMessageService
     public void addGroupMessageForTabs(
             List<@TabId Integer> tabIdsSortedByIndex,
             SuggestionLifecycleObserver responseListener) {
+        if (!TabGroupUtils.isTabGroupsEnabled()) return;
         if (tabIdsSortedByIndex.isEmpty()) return;
         if (mMessageCurrentlyShown) return;
 

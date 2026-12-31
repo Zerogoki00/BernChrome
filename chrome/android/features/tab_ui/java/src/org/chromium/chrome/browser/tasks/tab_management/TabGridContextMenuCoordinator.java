@@ -243,30 +243,32 @@ public class TabGridContextMenuCoordinator extends TabOverflowMenuCoordinator<@T
 
         boolean isIncognito = tab.isIncognitoBranded();
 
-        GroupWindowChecker windowChecker =
-                new GroupWindowChecker(mActivity, mTabGroupSyncService, mTabModel);
-        boolean hasTabGroups =
-                windowChecker.hasOtherGroups(TabGroupId.toOptionalToken(tab.getTabGroupId()));
-        if (!hasTabGroups) {
-            itemList.add(
-                    new ListItemBuilder()
-                            .withTitleRes(R.string.menu_add_tab_to_new_group)
-                            .withMenuId(R.id.add_to_new_tab_group)
-                            .withStartIconRes(R.drawable.ic_widgets)
-                            .withIsIncognito(isIncognito)
-                            .build());
-        } else {
-            @StringRes
-            int title =
-                    TabGroupUiUtils.getAddToGroupMenuItemString(
-                            TabGroupId.toOptionalToken(tab.getTabGroupId()), hasTabGroups);
-            itemList.add(
-                    new ListItemBuilder()
-                            .withTitleRes(title)
-                            .withMenuId(R.id.add_to_tab_group)
-                            .withStartIconRes(R.drawable.ic_widgets)
-                            .withIsIncognito(isIncognito)
-                            .build());
+        if (TabGroupUtils.isTabGroupsEnabled()) {
+            GroupWindowChecker windowChecker =
+                    new GroupWindowChecker(mActivity, mTabGroupSyncService, mTabModel);
+            boolean hasTabGroups =
+                    windowChecker.hasOtherGroups(TabGroupId.toOptionalToken(tab.getTabGroupId()));
+            if (!hasTabGroups) {
+                itemList.add(
+                        new ListItemBuilder()
+                                .withTitleRes(R.string.menu_add_tab_to_new_group)
+                                .withMenuId(R.id.add_to_new_tab_group)
+                                .withStartIconRes(R.drawable.ic_widgets)
+                                .withIsIncognito(isIncognito)
+                                .build());
+            } else {
+                @StringRes
+                int title =
+                        TabGroupUiUtils.getAddToGroupMenuItemString(
+                                TabGroupId.toOptionalToken(tab.getTabGroupId()), hasTabGroups);
+                itemList.add(
+                        new ListItemBuilder()
+                                .withTitleRes(title)
+                                .withMenuId(R.id.add_to_tab_group)
+                                .withStartIconRes(R.drawable.ic_widgets)
+                                .withIsIncognito(isIncognito)
+                                .build());
+            }
         }
 
         if (mBookmarkModel.hasBookmarkIdForTab(tab)) {

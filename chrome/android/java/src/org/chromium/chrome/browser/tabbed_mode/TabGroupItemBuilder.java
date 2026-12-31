@@ -108,6 +108,9 @@ import java.util.function.Supplier;
      * @return true if the item should be shown, false otherwise.
      */
     /* package */ boolean shouldShowTabGroupsParentItem(@Nullable Tab currentTab) {
+        if (!TabGroupUtils.isTabGroupsEnabled()) {
+            return false;
+        }
         if (!TabbedAppMenuPropertiesDelegate.isSubmenusEnabled(mContext)) {
             return false;
         }
@@ -142,6 +145,9 @@ import java.util.function.Supplier;
      * @return true if the item should be shown, false otherwise.
      */
     /* package */ boolean shouldShowAddToGroup(@Nullable Tab currentTab) {
+        if (!TabGroupUtils.isTabGroupsEnabled()) {
+            return false;
+        }
         if (!mTabModelSelector.isTabStateInitialized()) {
             return false;
         }

@@ -26,6 +26,7 @@ import org.chromium.chrome.browser.tab.TabId;
 import org.chromium.chrome.browser.tab_group_sync.TabGroupSyncServiceFactory;
 import org.chromium.chrome.browser.tabmodel.TabClosureParams;
 import org.chromium.chrome.browser.tabmodel.TabClosureParamsUtils;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.tabmodel.TabModel;
 import org.chromium.chrome.browser.tasks.tab_management.GroupWindowChecker;
 import org.chromium.chrome.browser.tasks.tab_management.TabGroupCreationDialogManager;
@@ -125,7 +126,9 @@ public class PinnedTabStripItemContextMenuCoordinator
         if (tab == null) return;
         boolean isIncognito = tab.isIncognitoBranded();
 
-        itemList.add(buildGroupItem(tab, isIncognito));
+        if (TabGroupUtils.isTabGroupsEnabled()) {
+            itemList.add(buildGroupItem(tab, isIncognito));
+        }
         itemList.add(buildBookmarkItem(tab, isIncognito));
         itemList.add(buildTogglePinStateItem(tab));
         itemList.add(buildCloseTabItem(isIncognito));

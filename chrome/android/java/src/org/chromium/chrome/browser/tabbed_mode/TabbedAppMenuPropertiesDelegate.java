@@ -32,6 +32,7 @@ import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
 import org.chromium.chrome.browser.ActivityTabProvider;
 import org.chromium.chrome.browser.app.appmenu.AppMenuItemUtils;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.app.appmenu.AppMenuPropertiesDelegateImpl;
 import org.chromium.chrome.browser.bookmarks.BookmarkImageFetcher;
 import org.chromium.chrome.browser.bookmarks.BookmarkModel;
@@ -811,7 +812,9 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
             modelList.add(buildNewWindowItem(isIncognitoForced));
             modelList.add(buildNewIncognitoWindowItem());
         }
-        modelList.add(mTabGroupItemBuilder.buildNewTabGroupItemWithoutTab());
+        if (TabGroupUtils.isTabGroupsEnabled()) {
+            modelList.add(mTabGroupItemBuilder.buildNewTabGroupItemWithoutTab());
+        }
         modelList.add(buildCloseAllTabsItem());
         if (shouldShowSelectTabsItem()) modelList.add(buildSelectTabsItem());
         if (shouldShowQuickDeleteItem()) modelList.add(buildQuickDeleteItem());

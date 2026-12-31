@@ -36,6 +36,7 @@ import org.chromium.chrome.browser.settings.ChromeBaseSettingsFragment;
 import org.chromium.chrome.browser.settings.search.ChromeBaseSearchIndexProvider;
 import org.chromium.chrome.browser.tab.TabArchiveSettings;
 import org.chromium.chrome.browser.tab_group_sync.TabGroupSyncFeatures;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.components.browser_ui.settings.ChromeSwitchPreference;
 import org.chromium.components.browser_ui.settings.SettingsUtils;
 import org.chromium.components.browser_ui.settings.TextMessagePreference;
@@ -49,6 +50,9 @@ import org.chromium.ui.text.SpanApplier;
 @NullMarked
 public class TabsSettings extends ChromeBaseSettingsFragment {
     // Must match key in tabs_settings.xml
+    @VisibleForTesting
+    static final String PREF_TAB_GROUPS_ENABLED_SWITCH = "tab_groups_enabled_switch";
+
     @VisibleForTesting
     static final String PREF_AUTO_OPEN_SYNCED_TAB_GROUPS_SWITCH =
             "auto_open_synced_tab_groups_switch";
@@ -82,6 +86,7 @@ public class TabsSettings extends ChromeBaseSettingsFragment {
         SettingsUtils.addPreferencesFromResource(this, R.xml.tabs_settings);
         mPageTitle.set(getString(R.string.tabs_settings_title));
 
+        configureTabGroupsEnabledSwitch();
         configureAutoOpenSyncedTabGroupsSwitch();
         configureShareTitlesAndUrlsWithOsSwitch();
         configureChromeSuggestionsInOtherAppsSwitch();
@@ -99,6 +104,19 @@ public class TabsSettings extends ChromeBaseSettingsFragment {
         configureTabArchiveSettings();
     }
 
+    private void configureTabGroupsEnabledSwitch() {
+        ChromeSwitchPreference tabGroupsSwitch =
+                assertNonNull(findPreference(PREF_TAB_GROUPS_ENABLED_SWITCH));
+        tabGroupsSwitch.setChecked(TabGroupUtils.isTabGroupsEnabled());
+        tabGroupsSwitch.setOnPreferenceChangeListener(
+                (preference, newValue) -> {
+                    boolean enabled = (boolean) newValue;
+                    TabGroupUtils.setTabGroupsEnabled(enabled);
+                    configureAutoOpenSyncedTabGroupsSwitch();
+                    return true;
+                });
+    }
+
     private void configureAutoOpenSyncedTabGroupsSwitch() {
         ChromeSwitchPreference autoOpenSyncedTabGroupsSwitch =
                 assertNonNull(findPreference(PREF_AUTO_OPEN_SYNCED_TAB_GROUPS_SWITCH));
@@ -108,6 +126,8 @@ public class TabsSettings extends ChromeBaseSettingsFragment {
             return;
         }
         // LINT.ThenChange(:isTabGroupSyncAutoOpenConfigurableIndex)
+
+        autoOpenSyncedTabGroupsSwitch.setVisible(true);
 
         PrefService prefService = UserPrefs.get(getProfile());
         boolean isEnabled = prefService.getBoolean(Pref.AUTO_OPEN_SYNCED_TAB_GROUPS);
