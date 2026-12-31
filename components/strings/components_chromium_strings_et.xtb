@@ -2,30 +2,30 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="et">
 <translation id="130631256467250065">Muudatused jõustuvad järgmine kord, kui seadme taaskäivitate.</translation>
-<translation id="1965068424387304464">Chromiumi nõuanne: salvestage paroolid</translation>
-<translation id="261308610302996111">Minge
-          Chromiumi menüüsse &gt;
+<translation id="7938826079243112366">BernChromei nõuanne: salvestage paroolid</translation>
+<translation id="8655411605912872908">Minge
+          BernChromei menüüsse &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
           &gt;
           <ph name="PROXIES_TITLE" />
           ja veenduge, et konfiguratsioon on määratud valikule „Puhverserverita” või „Otse”.</translation>
-<translation id="275588974610408078">Krahhiaruandlus ei ole Chromiumis saadaval.</translation>
-<translation id="3064346599913645280">Vaatate turvalist Chromiumi lehte</translation>
-<translation id="3255926992597692024">Chromium proovib muuta makseviiside sisestamise seadeid.</translation>
-<translation id="358997566136285270">Chromiumi logo</translation>
-<translation id="3837584850181228767">Chromiumi nõuanne: täiustatud ohutu sirvimine</translation>
-<translation id="4050599136622776556">Chromium üritab muuta makseviise.</translation>
-<translation id="4365115785552740256">Chromiumi aluseks on avatud lähtekoodiga projekt <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> ja muu <ph name="BEGIN_LINK_OSS" />avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS" />.</translation>
-<translation id="4622039161600275920">Chromium blokeeris selle lehe</translation>
-<translation id="48558539577516920">Lubage Chromiumi juurdepääs võrgule tulemüüri või viirusetõrje
+<translation id="2602847586753596679">Krahhiaruandlus ei ole BernChromeis saadaval.</translation>
+<translation id="5339912125675818449">Vaatate turvalist BernChromei lehte</translation>
+<translation id="8891560579195210649">BernChrome proovib muuta makseviiside sisestamise seadeid.</translation>
+<translation id="1883976492937907438">BernChromei logo</translation>
+<translation id="1264090534841578190">BernChromei nõuanne: täiustatud ohutu sirvimine</translation>
+<translation id="1337143678415059662">BernChrome üritab muuta makseviise.</translation>
+<translation id="2245495219538402535">BernChromei aluseks on avatud lähtekoodiga projekt <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" /> ja muu <ph name="BEGIN_LINK_OSS" />avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS" />.</translation>
+<translation id="392238295508242726">BernChrome blokeeris selle lehe</translation>
+<translation id="3817908856365571757">Lubage BernChromei juurdepääs võrgule tulemüüri või viirusetõrje
          seadetes.</translation>
 <translation id="4949828774841497663">Avage Applications &gt; System Settings &gt; Network, valige
           aktiivne võrk, klõpsake nupul Details... ja tühistage mis tahes puhverserverite valikud,
           mis võisid olla valitud.</translation>
-<translation id="6480456350195404966">Avage
-          Chromiumi menüü &gt;
+<translation id="8423950778525077283">Avage
+          BernChromei menüü &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
@@ -34,13 +34,13 @@
           &gt;
           Võrk ja internet &gt; Puhverserver
           ning tühistage valik „Tuvasta seaded automaatselt“.</translation>
-<translation id="648062525172759633">Need lehed on mõeldud kasutamiseks Chromiumi arendajatele ning neid ei pruugita aktiivselt hooldada ega testida. Silumislehtede lubamiseks navigeerige lingile <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klõpsake selleks ettenähtud nupul ja seejärel navigeerige uuesti praegusele lehele.</translation>
-<translation id="6549378540556750549">Chromiumi võimaldab pakkuda ka muu <ph name="BEGIN_LINK_OSS" />avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS" />.</translation>
-<translation id="6613594504749178791">Teie muudatused jõustuvad järgmine kord, kui Chromiumi taaskäivitate.</translation>
-<translation id="691026815377248078">Chromium vajab sidumise jätkamiseks juurdepääsu Bluetoothile. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
-<translation id="7681937895330411637">Chromiumi võimaldab pakkuda <ph name="BEGIN_LINK_CHROMIUM" />Chromiumi<ph name="END_LINK_CHROMIUM" /> avatud lähtekoodi projekt.</translation>
-<translation id="7861509383340276692">Avage
-        Chromiumi menüü &gt;
+<translation id="3868446644074087009">Need lehed on mõeldud kasutamiseks BernChromei arendajatele ning neid ei pruugita aktiivselt hooldada ega testida. Silumislehtede lubamiseks navigeerige lingile <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klõpsake selleks ettenähtud nupul ja seejärel navigeerige uuesti praegusele lehele.</translation>
+<translation id="7231049398861183332">BernChromei võimaldab pakkuda ka muu <ph name="BEGIN_LINK_OSS" />avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS" />.</translation>
+<translation id="8612351551713263747">Teie muudatused jõustuvad järgmine kord, kui BernChromei taaskäivitate.</translation>
+<translation id="5788350867842213123">BernChrome vajab sidumise jätkamiseks juurdepääsu Bluetoothile. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="3139722691393834775">BernChromei võimaldab pakkuda <ph name="BEGIN_LINK_CHROMIUM" />BernChromei<ph name="END_LINK_CHROMIUM" /> avatud lähtekoodi projekt.</translation>
+<translation id="570559313646013903">Avage
+        BernChromei menüü &gt;
         <ph name="SETTINGS_TITLE" />
         &gt;
         <ph name="ADVANCED_TITLE" />
@@ -48,6 +48,6 @@
         Kui see probleemi ei lahenda, soovitame selle valiku
         toimivuse parandamiseks uuesti teha.</translation>
 <translation id="8597726643333341451">Vaatate turvalist brauseri Chrome for Testing lehte</translation>
-<translation id="8684913864886094367">Chromium ei sulgunud õigesti.</translation>
-<translation id="9183331186620388872">Chromiumi nõuanne: otsige Lensiga</translation>
+<translation id="5638520643168298934">BernChrome ei sulgunud õigesti.</translation>
+<translation id="558960727558719105">BernChromei nõuanne: otsige Lensiga</translation>
 </translationbundle>
