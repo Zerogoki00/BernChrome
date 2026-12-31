@@ -31,6 +31,9 @@
 #include "build/android_buildflags.h"
 #include "build/branding_buildflags.h"
 #include "build/build_config.h"
+#if BUILDFLAG(IS_ANDROID)
+#include "base/android/device_info.h"
+#endif
 #include "components/omnibox/browser/actions/omnibox_action.h"
 #include "components/omnibox/browser/actions/omnibox_action_concepts.h"
 #include "components/omnibox/browser/actions/omnibox_action_in_suggest.h"
@@ -66,9 +69,18 @@
 #endif
 
 constexpr bool kIsAndroid = BUILDFLAG(IS_ANDROID);
-constexpr bool kIsDesktopAndroid = BUILDFLAG(IS_DESKTOP_ANDROID);
-constexpr bool kIsDesktop =
-    (!BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)) || kIsDesktopAndroid;
+
+bool IsDesktopAndroid() {
+#if BUILDFLAG(IS_DESKTOP_ANDROID)
+  return base::android::device_info::is_desktop();
+#else
+  return false;
+#endif
+}
+
+bool IsDesktop() {
+  return (!BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)) || IsDesktopAndroid();
+}
 
 namespace {
 
@@ -113,6 +125,11 @@ int GetDeduplicationProviderPreferenceScore(
     return 0;
   }
   const AutocompleteProvider::Type type = provider->type();
+  if (type == AutocompleteProvider::Type::kBuiltin) {
+    // Don't let bookmarks override builtins on desktop, as that interferes
+    // with starter pack matches when user has bookmarked their destination.
+    return IsDesktop() ? 1 : 0;
+  }
 
   constexpr auto kProviderPrefMap =
       base::MakeFixedFlatMap<AutocompleteProvider::Type, int>({
@@ -128,9 +145,6 @@ int GetDeduplicationProviderPreferenceScore(
           // 2) They may display enhanced information such as the bookmark
           //    folders path.
           {AutocompleteProvider::Type::kBookmark, 1},
-          // Don't let bookmarks override builtins, as that interferes with
-          // starter pack matches when user has bookmarked their destination.
-          {AutocompleteProvider::Type::kBuiltin, kIsDesktop ? 1 : 0},
           // Prefer non-shorcut matches over shortcuts, the latter of which may
           // have stale or missing URL titles (the latter from what-you-typed
           // matches).
@@ -784,7 +798,7 @@ bool AutocompleteMatch::MoreRelevant(const AutocompleteMatch& match1,
 // static
 bool AutocompleteMatch::BetterDuplicate(const AutocompleteMatch& match1,
                                         const AutocompleteMatch& match2) {
-  if (kIsDesktop) {
+  if (IsDesktop()) {
     // Prefer featured Enterprise site search matches.
     if (match1.type ==
             omnibox::AutocompleteMatchType::kFeaturedEnterpriseSearch &&
@@ -1703,7 +1717,7 @@ int AutocompleteMatch::GetSortingOrder() const {
     return 1;
   }
 
-  if constexpr (kIsAndroid && !kIsDesktopAndroid) {
+  if (kIsAndroid && !IsDesktopAndroid()) {
     if (IsClipboardType(type)) {
       return 1;
     }
