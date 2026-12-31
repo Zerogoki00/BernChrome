@@ -66,9 +66,10 @@ a[href] {
   box-shadow: var(--cr-card-shadow);
   box-sizing: border-box;
   margin: auto;
+  max-width: var(--cr-toolbar-field-width);
   min-height: 100%;
   padding-bottom: 64px;
-  width: var(--cr-toolbar-field-width);
+  width: 100%;
 }
 
 .page-header {

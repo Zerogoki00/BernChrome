@@ -54,6 +54,25 @@
       var(--grid-gutter) * var(--max-columns));
 }
 
+@media (max-width: 560px) {
+  .items-container,
+  #content-wrapper {
+    --extensions-card-width: 100%;
+  }
+
+  #content-wrapper {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 16px 12px 64px;
+    width: 100%;
+  }
+
+  .items-container {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 100%;
+  }
+}
+
 .items-container.panel :first-child {
   max-width: calc(var(--extensions-card-width) * 2 + var(--grid-gutter) * 2);
   grid-column: 1 / -1;

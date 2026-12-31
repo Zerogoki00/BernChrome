@@ -22,6 +22,8 @@
 #viewManager {
   flex: 1 1 var(--cr-toolbar-field-width);
   height: 100%;
+  max-width: 100%;
+  min-width: 0;
   position: relative;
 }
 
@@ -54,6 +56,13 @@ extensions-item {
   flex: 1;
   overflow: overlay;
   position: relative;
+}
+
+@media (max-width: 720px) {
+  #container {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
 }
 
 #left {

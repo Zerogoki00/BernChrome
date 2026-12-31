@@ -191,6 +191,12 @@ extensions-toggle-row {
   padding: 0;
 }
 
+@media (max-width: 600px) {
+  #show-access-requests-toggle {
+    margin-inline-start: 0;
+  }
+}
+
 #access-toggle-and-link {
   color: var(--cr-primary-text-color);
   display: flex;
