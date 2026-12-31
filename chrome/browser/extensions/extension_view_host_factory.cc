@@ -6,7 +6,7 @@
 
 #include <string>
 
-#include "base/debug/dump_without_crashing.h"
+#include "base/memory/weak_ptr.h"
 #include "base/notimplemented.h"
 #include "chrome/browser/extensions/browser_extension_window_controller.h"
 #include "chrome/browser/extensions/extension_view_host.h"
@@ -146,7 +146,10 @@ class ExtensionViewHostTabDelegate : public ExtensionViewHost::Delegate {
 // Delegate for ExtensionViewHost on Android.
 class ExtensionViewHostDelegateAndroid : public ExtensionViewHost::Delegate {
  public:
-  ExtensionViewHostDelegateAndroid() = default;
+  explicit ExtensionViewHostDelegateAndroid(BrowserWindowInterface* browser)
+      : browser_(browser ? browser->GetWeakPtr() : nullptr) {}
+  explicit ExtensionViewHostDelegateAndroid(content::WebContents* web_contents)
+      : web_contents_(web_contents ? web_contents->GetWeakPtr() : nullptr) {}
   ExtensionViewHostDelegateAndroid(const ExtensionViewHostDelegateAndroid&) =
       delete;
   ExtensionViewHostDelegateAndroid& operator=(
@@ -157,13 +160,11 @@ class ExtensionViewHostDelegateAndroid : public ExtensionViewHost::Delegate {
       const content::OpenURLParams& params,
       base::OnceCallback<void(content::NavigationHandle&)>
           navigation_handle_callback) override {
-    // TODO(cbrug.com/430430820): Investigate and remove if truly unused.
-    //  Return nullptr for now. Initial investigations (see crrev.com/c/7214213)
-    //  suggest that OpenURL methods within ExtensionViewHost::Delegate
-    //  implementations are never actually called. This unblocks Android
-    //  extension work while further analysis is conducted.
-    base::debug::DumpWithoutCrashing();
-    return nullptr;
+    BrowserWindowInterface* browser = ResolveBrowser();
+    if (!browser) {
+      return nullptr;
+    }
+    return browser->OpenURL(params, std::move(navigation_handle_callback));
   }
 
   content::KeyboardEventProcessingResult PreHandleKeyboardEvent(
@@ -183,10 +184,27 @@ class ExtensionViewHostDelegateAndroid : public ExtensionViewHost::Delegate {
   }
 
   WindowController* GetExtensionWindowController() override {
-    // TODO(cbrug.com/385987224): Implement this method for Android.
-    NOTIMPLEMENTED();
+    BrowserWindowInterface* browser = ResolveBrowser();
+    if (!browser) {
+      return nullptr;
+    }
+    return BrowserExtensionWindowController::From(browser);
+  }
+
+ private:
+  BrowserWindowInterface* ResolveBrowser() const {
+    if (browser_) {
+      return browser_.get();
+    }
+    if (web_contents_) {
+      return GlobalBrowserCollection::GetInstance()->FindBrowserWithTab(
+          web_contents_.get());
+    }
     return nullptr;
   }
+
+  base::WeakPtr<BrowserWindowInterface> browser_;
+  base::WeakPtr<content::WebContents> web_contents_;
 };
 
 #endif  // BUILDFLAG(ENABLE_EXTENSIONS)
@@ -266,7 +284,7 @@ std::unique_ptr<ExtensionViewHost> ExtensionViewHostFactory::CreatePopupHost(
 #if !BUILDFLAG(IS_ANDROID)
   auto delegate = std::make_unique<ExtensionViewHostBrowserDelegate>(browser);
 #else
-  auto delegate = std::make_unique<ExtensionViewHostDelegateAndroid>();
+  auto delegate = std::make_unique<ExtensionViewHostDelegateAndroid>(browser);
 #endif
 
   return CreateExtensionViewHost(extension, url, browser->GetProfile(),
@@ -296,7 +314,9 @@ ExtensionViewHostFactory::CreateSidePanelHost(
                     tab_interface->GetContents());
 #else
   std::unique_ptr<ExtensionViewHost::Delegate> delegate =
-      std::make_unique<ExtensionViewHostDelegateAndroid>();
+      browser ? std::make_unique<ExtensionViewHostDelegateAndroid>(browser)
+              : std::make_unique<ExtensionViewHostDelegateAndroid>(
+                    tab_interface->GetContents());
 #endif
 
   return CreateExtensionViewHost(extension, url, profile,

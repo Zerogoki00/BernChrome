@@ -61,9 +61,11 @@ if (enable_guest_view) {
 # registration. These do not generate the strong C++ types.
 uncompiled_sources_ = [
   "action.json",
+  "browser_action.json",
   "browsing_data.json",
   "commands.json",
   "extension.json",
+  "page_action.json",
   "top_sites.json",
 ]
 
@@ -131,11 +133,6 @@ if (enable_extensions) {
   if (enable_pdf) {
     schema_sources_ += [ "pdf_viewer_private.idl" ]
   }
-
-  uncompiled_sources_ += [
-    "browser_action.json",
-    "page_action.json",
-  ]
 
   if (is_chromeos) {
     uncompiled_sources_ += [
