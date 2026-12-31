@@ -27,6 +27,9 @@ public interface NtpThemeDelegate {
             Runnable onDailyRefreshCancelledCallback,
             List<BackgroundCollection> themeCollectionsList);
 
+    /** Called when the theme collections list finishes updating asynchronously. */
+    default void onThemeCollectionsUpdated(List<BackgroundCollection> themeCollectionsList) {}
+
     /** Called when the chrome default section is clicked. */
     void onChromeDefaultClicked();
 }

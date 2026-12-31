@@ -253,6 +253,7 @@ android_resources("java_resources") {
   sources = [
     "java/res/color-night/ntp_customization_bottom_sheet_list_item_selected_inner_border_color.xml",
     "java/res/color/ntp_customization_bottom_sheet_list_item_selected_inner_border_color.xml",
+    "java/res/drawable-nodpi/ntp_theme_bernkastel.jpg",
     "java/res/drawable/blue_color_palette.xml",
     "java/res/drawable/chrome_color_icon_bottom_left.xml",
     "java/res/drawable/chrome_color_icon_bottom_right.xml",

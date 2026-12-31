@@ -69,6 +69,7 @@ public class NtpThemeMediator {
     private final NtpThemeCollectionManager mNtpThemeCollectionManager;
     private final Profile mProfile;
     private final List<BackgroundCollection> mThemeCollectionsList = new ArrayList<>();
+    private boolean mIsDestroyed;
     private @Nullable ActivityResultRegistry mActivityResultRegistry;
     private @Nullable ActivityResultLauncher<String> mActivityResultLauncher;
 
@@ -108,6 +109,7 @@ public class NtpThemeMediator {
     }
 
     void destroy() {
+        mIsDestroyed = true;
         mBottomSheetPropertyModel.set(BACK_PRESS_HANDLER, null);
         mThemePropertyModel.set(LEARN_MORE_BUTTON_CLICK_LISTENER, null);
         mThemePropertyModel.set(SECTION_ON_CLICK_LISTENER, new Pair<>(DEFAULT, null));
@@ -260,12 +262,31 @@ public class NtpThemeMediator {
      */
     @VisibleForTesting
     void fetchAndSetThemeCollectionsLeadingIcon() {
+        // Pre-populate the built-in Bernkastel theme collection so it is always first and
+        // immediately available even before or without downloading remote collections.
+        mThemeCollectionsList.clear();
+        mThemeCollectionsList.add(NtpCustomizationUtils.createBernkastelCollection());
+        NtpCustomizationUtils.loadBernkastelBitmapAsync(
+                (bitmap) -> {
+                    if (!mIsDestroyed && mThemeCollectionsList.size() == 1) {
+                        setLeadingIconFromBitmaps(bitmap, null);
+                    }
+                });
+
         mNtpThemeCollectionManager.getBackgroundCollections(
                 (collections) -> {
+                    if (mIsDestroyed) return;
+
                     mThemeCollectionsList.clear();
+                    mThemeCollectionsList.add(NtpCustomizationUtils.createBernkastelCollection());
                     if (collections != null) {
-                        mThemeCollectionsList.addAll(collections);
+                        for (BackgroundCollection collection : collections) {
+                            if (!NtpCustomizationUtils.isBernkastelCollection(collection.id)) {
+                                mThemeCollectionsList.add(collection);
+                            }
+                        }
                     }
+                    mNtpThemeDelegate.onThemeCollectionsUpdated(mThemeCollectionsList);
 
                     // TODO(crbug.com/423579377): Decide if these indices should be dynamic.
                     int firstIndex = 0;
@@ -356,6 +377,7 @@ public class NtpThemeMediator {
     /** Sets the leading icon for the theme collections section from two bitmaps. */
     @VisibleForTesting
     void setLeadingIconFromBitmaps(@Nullable Bitmap firstBitmap, @Nullable Bitmap secondBitmap) {
+        if (mIsDestroyed) return;
         Resources res = mContext.getResources();
         Drawable firstDrawable =
                 (firstBitmap != null) ? new BitmapDrawable(res, firstBitmap) : null;
