@@ -21,6 +21,8 @@ import org.chromium.chrome.browser.settings.search.ChromeBaseSearchIndexProvider
 import org.chromium.components.browser_ui.settings.SettingsFragment;
 import org.chromium.components.browser_ui.settings.SettingsUtils;
 import org.chromium.components.browser_ui.settings.TextMessagePreference;
+import org.chromium.components.prefs.PrefChangeRegistrar;
+import org.chromium.components.user_prefs.UserPrefs;
 import org.chromium.ui.widget.Toast;
 
 /** Settings fragment for configuring Direct, System, or Custom proxy settings. */
@@ -42,6 +44,8 @@ public class ProxySettingsFragment extends ChromeBaseSettingsFragment
     private @Nullable TextMessagePreference mControlNotice;
     private @Nullable RadioButtonGroupProxyModePreference mModeRadioGroup;
     private @Nullable ProxyCustomConfigPreference mCustomConfigPref;
+    private @Nullable PrefChangeRegistrar mPrefChangeRegistrar;
+    private boolean mUpdatingProxyPref;
 
     @Override
     public MonotonicObservableSupplier<String> getPageTitle() {
@@ -84,7 +88,26 @@ public class ProxySettingsFragment extends ChromeBaseSettingsFragment
     @Override
     public void onStart() {
         super.onStart();
+        if (mPrefChangeRegistrar == null) {
+            mPrefChangeRegistrar = new PrefChangeRegistrar(UserPrefs.get(getProfile()));
+            mPrefChangeRegistrar.addObserver(
+                    ProxySettingsBridge.PREF_PROXY_NATIVE_KEY,
+                    () -> {
+                        if (!mUpdatingProxyPref) {
+                            loadFromProfile();
+                        }
+                    });
+        }
         refreshControlStateAndSummary();
+    }
+
+    @Override
+    public void onStop() {
+        super.onStop();
+        if (mPrefChangeRegistrar != null) {
+            mPrefChangeRegistrar.destroy();
+            mPrefChangeRegistrar = null;
+        }
     }
 
     private void loadFromProfile() {
@@ -141,24 +164,29 @@ public class ProxySettingsFragment extends ChromeBaseSettingsFragment
             return;
         }
 
-        if (newMode == ProxyMode.SYSTEM) {
-            ProxySettingsBridge.setSystemProxy(profile);
-            if (mCustomConfigPref != null) {
-                mCustomConfigPref.setVisible(false);
+        mUpdatingProxyPref = true;
+        try {
+            if (newMode == ProxyMode.SYSTEM) {
+                ProxySettingsBridge.setSystemProxy(profile);
+                if (mCustomConfigPref != null) {
+                    mCustomConfigPref.setVisible(false);
+                }
+            } else if (newMode == ProxyMode.DIRECT) {
+                ProxySettingsBridge.setDirectProxy(profile);
+                if (mCustomConfigPref != null) {
+                    mCustomConfigPref.setVisible(false);
+                }
+            } else if (newMode == ProxyMode.CUSTOM) {
+                // Re-apply valid remembered custom settings immediately for 1-tap switching;
+                // otherwise reveal the form ready for user input.
+                tryAutoApplyRememberedCustom(profile);
+                if (mCustomConfigPref != null) {
+                    mCustomConfigPref.setVisible(true);
+                }
+                updateCustomStatusText();
             }
-        } else if (newMode == ProxyMode.DIRECT) {
-            ProxySettingsBridge.setDirectProxy(profile);
-            if (mCustomConfigPref != null) {
-                mCustomConfigPref.setVisible(false);
-            }
-        } else if (newMode == ProxyMode.CUSTOM) {
-            // Re-apply valid remembered custom settings immediately for 1-tap switching;
-            // otherwise reveal the form ready for user input.
-            tryAutoApplyRememberedCustom(profile);
-            if (mCustomConfigPref != null) {
-                mCustomConfigPref.setVisible(true);
-            }
-            updateCustomStatusText();
+        } finally {
+            mUpdatingProxyPref = false;
         }
         if (getListView() != null) {
             getListView().invalidateItemDecorations();
@@ -217,9 +245,15 @@ public class ProxySettingsFragment extends ChromeBaseSettingsFragment
             String username,
             String password) {
         Profile profile = getProfile();
-        boolean applied =
-                ProxySettingsBridge.setFixedProxy(
-                        profile, type, host, port, bypassList, username, password);
+        boolean applied;
+        mUpdatingProxyPref = true;
+        try {
+            applied =
+                    ProxySettingsBridge.setFixedProxy(
+                            profile, type, host, port, bypassList, username, password);
+        } finally {
+            mUpdatingProxyPref = false;
+        }
         if (applied) {
             if (mModeRadioGroup != null) {
                 mModeRadioGroup.setSelectedMode(ProxyMode.CUSTOM);
@@ -235,8 +269,14 @@ public class ProxySettingsFragment extends ChromeBaseSettingsFragment
     public boolean onApplyPac(
             String pacUrl, boolean mandatory, String username, String password) {
         Profile profile = getProfile();
-        boolean applied =
-                ProxySettingsBridge.setPacProxy(profile, pacUrl, mandatory, username, password);
+        boolean applied;
+        mUpdatingProxyPref = true;
+        try {
+            applied =
+                    ProxySettingsBridge.setPacProxy(profile, pacUrl, mandatory, username, password);
+        } finally {
+            mUpdatingProxyPref = false;
+        }
         if (applied) {
             if (mModeRadioGroup != null) {
                 mModeRadioGroup.setSelectedMode(ProxyMode.CUSTOM);

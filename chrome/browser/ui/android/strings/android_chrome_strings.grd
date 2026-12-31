@@ -8452,13 +8452,13 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the BernChro
         Managed by your organization
       </message>
       <message name="IDS_PROXY_SETTINGS_CONTROLLED_BY_EXTENSION_SUMMARY" desc="Summary when proxy is controlled by an extension.">
-        Controlled by an extension
+        Managed by an extension
       </message>
       <message name="IDS_PROXY_SETTINGS_MANAGED_BY_POLICY_NOTICE" desc="Notice shown on Proxy settings screen when managed by policy.">
         Proxy settings are managed by your organization and cannot be modified here.
       </message>
       <message name="IDS_PROXY_SETTINGS_CONTROLLED_BY_EXTENSION_NOTICE" desc="Notice shown on Proxy settings screen when controlled by an extension.">
-        Proxy settings are currently controlled by an extension. Disable or change the extension to configure proxy settings here.
+        Managed by an extension. Disable or change the extension to configure proxy settings here.
       </message>
     </messages>
   </release>
