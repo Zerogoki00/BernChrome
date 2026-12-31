@@ -75,6 +75,17 @@ cr-icon {
       var(--cr-section-indent-padding) - var(--cr-section-padding));
 }
 
+@media (max-width: 600px) {
+  #new-permissions-mode {
+    padding-inline-start: 0;
+  }
+
+  #host-access-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
 #new-section-heading {
   align-items: flex-start;
   display: flex;
