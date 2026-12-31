@@ -47,6 +47,7 @@ void DownloadDialogBridge::ShowDialog(
     net::NetworkChangeNotifier::ConnectionType connection_type,
     DownloadLocationDialogType dialog_type,
     const base::FilePath& suggested_path,
+    const std::string& download_url,
     Profile* profile,
     DialogCallback dialog_callback) {
   if (!native_window)
@@ -78,7 +79,7 @@ void DownloadDialogBridge::ShowDialog(
       env, java_obj_, native_window->GetJavaObject(),
       static_cast<long>(total_bytes), static_cast<int>(connection_type),
       static_cast<int>(dialog_type), suggested_path.AsUTF8Unsafe(),
-      profile->GetJavaObject());
+      download_url, profile->GetJavaObject());
 }
 
 void DownloadDialogBridge::OnComplete(JNIEnv* env,

@@ -7,7 +7,11 @@ package org.chromium.chrome.browser.download;
 import static org.chromium.build.NullUtil.assumeNonNull;
 
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
 import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.text.TextUtils;
 
 import androidx.annotation.VisibleForTesting;
 
@@ -15,7 +19,12 @@ import org.jni_zero.CalledByNative;
 import org.jni_zero.JniType;
 import org.jni_zero.NativeMethods;
 
+import org.chromium.base.ContextUtils;
+import org.chromium.base.Log;
 import org.chromium.build.annotations.NullMarked;
+
+import java.io.File;
+import java.util.Locale;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.browser.download.DownloadLocationDialogMetrics.DownloadLocationSuggestionEvent;
 import org.chromium.chrome.browser.download.dialogs.DownloadDialogUtils;
@@ -73,6 +82,68 @@ public class DownloadDialogBridge implements DownloadLocationDialogController {
         resetDialogState();
     }
 
+    private boolean downloadWithEDM(
+            WindowAndroid windowAndroid,
+            long totalBytes,
+            String suggestedPath,
+            String downloadUrl) {
+        Activity activity = windowAndroid.getActivity().get();
+        if (activity == null) {
+            return false;
+        }
+        boolean useEdm =
+                ContextUtils.getAppSharedPreferences()
+                        .getBoolean("enable_external_download_manager", false);
+        String activeActivityName =
+                ContextUtils.getAppSharedPreferences()
+                        .getString("selected_external_download_manager_activity_name", "");
+        String activePackageName =
+                ContextUtils.getAppSharedPreferences()
+                        .getString("selected_external_download_manager_package_name", "");
+
+        if (useEdm
+                && !TextUtils.isEmpty(activePackageName)
+                && !TextUtils.isEmpty(activeActivityName)
+                && !activePackageName.equals(activity.getPackageName())
+                && !TextUtils.isEmpty(downloadUrl)) {
+            String lowerUrl = downloadUrl.toLowerCase(Locale.ROOT);
+            String lowerPath = suggestedPath.toLowerCase(Locale.ROOT);
+            boolean supportedScheme =
+                    lowerUrl.startsWith("http:")
+                            || lowerUrl.startsWith("https:")
+                            || lowerUrl.startsWith("magnet:")
+                            || lowerUrl.startsWith("ftp:");
+            if (!supportedScheme
+                    || lowerUrl.contains(".googleusercontent.com/crx")
+                    || lowerUrl.endsWith(".crx")
+                    || lowerPath.endsWith(".crx")) {
+                return false;
+            }
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(downloadUrl));
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            intent.setClassName(activePackageName, activeActivityName);
+            intent.putExtra("android.intent.extra.TEXT", downloadUrl);
+            String fileName = new File(suggestedPath).getName();
+            intent.putExtra("com.android.extra.filename", fileName);
+            intent.putExtra("title", fileName);
+            intent.putExtra("filename", fileName);
+            try {
+                Log.i(
+                        "BernChrome",
+                        "[Download] Starting external downloader ["
+                                + activePackageName
+                                + "/"
+                                + activeActivityName
+                                + "]");
+                activity.startActivity(intent);
+                return true;
+            } catch (ActivityNotFoundException exception) {
+                Log.i("BernChrome", "[Download] External downloader ActivityNotFoundException");
+            }
+        }
+        return false;
+    }
+
     @CalledByNative
     private void showDialog(
             WindowAndroid windowAndroid,
@@ -80,11 +151,17 @@ public class DownloadDialogBridge implements DownloadLocationDialogController {
             @ConnectionType int connectionType,
             @DownloadLocationDialogType int dialogType,
             @JniType("std::string") String suggestedPath,
+            @JniType("std::string") String downloadUrl,
             Profile profile) {
         mWindowAndroid = windowAndroid;
         mProfile = profile;
         Activity activity = windowAndroid.getActivity().get();
         if (!(activity instanceof ModalDialogManagerHolder)) {
+            onCancel();
+            return;
+        }
+
+        if (downloadWithEDM(windowAndroid, totalBytes, suggestedPath, downloadUrl)) {
             onCancel();
             return;
         }
