@@ -354,6 +354,9 @@ public class SettingsFragmentRegistry {
         registerMapping("/tabs", TabsSettings.class);
         registerMapping("/inactiveTabs", TabArchiveSettingsFragment.class);
 
+        // Proxy
+        registerMapping("/proxy", ProxySettingsFragment.class);
+
         // Homepage
         registerMapping("/homepage", HomepageSettings.class);
 

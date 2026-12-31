@@ -2785,6 +2785,7 @@ if (_is_default_toolchain) {
       "java/src/org/chromium/chrome/browser/TabDiscardState.java",
       "java/src/org/chromium/chrome/browser/WarmupManager.java",
       "java/src/org/chromium/chrome/browser/about_settings/AboutSettingsBridge.java",
+      "java/src/org/chromium/chrome/browser/settings/ProxySettingsBridge.java",
       "java/src/org/chromium/chrome/browser/accessibility/settings/AccessibilitySettingsBridge.java",
       "java/src/org/chromium/chrome/browser/announcement/AnnouncementNotificationManager.java",
       "java/src/org/chromium/chrome/browser/app/ChromeWindowColorProviderDelegate.java",

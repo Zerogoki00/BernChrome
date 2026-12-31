@@ -21,6 +21,7 @@
 #include "net/base/proxy_server.h"
 #include "net/base/request_priority.h"
 #include "net/dns/public/secure_dns_policy.h"
+#include "net/http/http_auth_cache.h"
 #include "net/http/http_proxy_connect_job.h"
 #include "net/socket/connect_job_params.h"
 #include "net/socket/next_proto.h"
@@ -264,12 +265,23 @@ ConnectJobParams CreateProxyParams(
   } else {
     DCHECK(proxy_server.is_socks());
     DCHECK_EQ(1u, proxy_chain.length());
+    std::string socks_username;
+    std::string socks_password;
+    if (proxy_server.scheme() == ProxyServer::SCHEME_SOCKS5 &&
+        common_connect_job_params &&
+        common_connect_job_params->http_auth_cache) {
+      socks_username =
+          common_connect_job_params->http_auth_cache->socks5_username();
+      socks_password =
+          common_connect_job_params->http_auth_cache->socks5_password();
+    }
     // TODO(crbug.com/40181080): Pass `endpoint` directly (preserving scheme
     // when available)?
     params = ConnectJobParams(base::MakeRefCounted<SOCKSSocketParams>(
         std::move(params), proxy_server.scheme() == ProxyServer::SCHEME_SOCKS5,
         ToHostPortPair(endpoint), network_anonymization_key,
-        *proxy_annotation_tag));
+        *proxy_annotation_tag, std::move(socks_username),
+        std::move(socks_password)));
   }
 
   return params;

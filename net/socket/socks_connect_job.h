@@ -6,6 +6,7 @@
 #define NET_SOCKET_SOCKS_CONNECT_JOB_H_
 
 #include <memory>
+#include <string>
 
 #include "base/memory/raw_ptr.h"
 #include "base/memory/ref_counted.h"
@@ -34,7 +35,9 @@ class NET_EXPORT_PRIVATE SOCKSSocketParams
                     bool socks_v5,
                     const HostPortPair& host_port_pair,
                     const NetworkAnonymizationKey& network_anonymization_key,
-                    const NetworkTrafficAnnotationTag& traffic_annotation);
+                    const NetworkTrafficAnnotationTag& traffic_annotation,
+                    std::string username = std::string(),
+                    std::string password = std::string());
 
   SOCKSSocketParams(const SOCKSSocketParams&) = delete;
   SOCKSSocketParams& operator=(const SOCKSSocketParams&) = delete;
@@ -51,6 +54,8 @@ class NET_EXPORT_PRIVATE SOCKSSocketParams
   const NetworkTrafficAnnotationTag traffic_annotation() {
     return traffic_annotation_;
   }
+  const std::string& username() const { return username_; }
+  const std::string& password() const { return password_; }
 
  private:
   friend class base::RefCounted<SOCKSSocketParams>;
@@ -64,6 +69,8 @@ class NET_EXPORT_PRIVATE SOCKSSocketParams
   const NetworkAnonymizationKey network_anonymization_key_;
 
   NetworkTrafficAnnotationTag traffic_annotation_;
+  const std::string username_;
+  const std::string password_;
 };
 
 // SOCKSConnectJob handles establishing a connection to a SOCKS4 or SOCKS5 proxy

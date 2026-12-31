@@ -130,6 +130,9 @@ public final class SettingsIconFactory {
                             MainSettings.PREF_TTC,
                             new RowIcon(R.drawable.ic_mic_white_24dp, IconColor.NEUTRAL)),
                     Map.entry(
+                            MainSettings.PREF_PROXY,
+                            new RowIcon(R.drawable.ic_globe_24dp, IconColor.BLUE)),
+                    Map.entry(
                             MainSettings.PREF_DEVELOPER,
                             new RowIcon(
                                     R.drawable.ic_settings_applications_24dp, IconColor.NEUTRAL)));

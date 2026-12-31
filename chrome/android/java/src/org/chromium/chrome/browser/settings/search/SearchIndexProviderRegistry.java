@@ -44,6 +44,7 @@ import org.chromium.chrome.browser.safety_hub.SafetyHubFragment;
 import org.chromium.chrome.browser.search_engines.settings.SearchEngineSettings;
 import org.chromium.chrome.browser.search_engines.settings.SiteSearchSettings;
 import org.chromium.chrome.browser.settings.MainSettings;
+import org.chromium.chrome.browser.settings.ProxySettingsFragment;
 import org.chromium.chrome.browser.settings.startup.OnStartupSettingsFragment;
 import org.chromium.chrome.browser.ssl.HttpsFirstModeSettingsFragment;
 import org.chromium.chrome.browser.sync.settings.AccountManagementFragment;
@@ -143,6 +144,7 @@ public final class SearchIndexProviderRegistry {
                     ManageSyncSettings.SEARCH_INDEX_DATA_PROVIDER,
                     ThemeSettingsFragment.SEARCH_INDEX_DATA_PROVIDER,
                     DownloadSettings.SEARCH_INDEX_DATA_PROVIDER,
+                    ProxySettingsFragment.SEARCH_INDEX_DATA_PROVIDER,
                     DeveloperSettings.SEARCH_INDEX_DATA_PROVIDER,
                     TracingSettings.SEARCH_INDEX_DATA_PROVIDER,
                     TracingCategoriesSettings.SEARCH_INDEX_DATA_PROVIDER);

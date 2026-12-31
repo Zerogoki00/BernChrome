@@ -323,7 +323,9 @@ bool ProxyConfig::EqualsIgnoringDynamicRouting(const ProxyConfig& other) const {
          auto_detect_ == other.auto_detect_ && pac_url_ == other.pac_url_ &&
          pac_mandatory_ == other.pac_mandatory_ &&
          from_system_ == other.from_system_ &&
-         proxy_rules_.Equals(other.proxy_rules());
+         proxy_rules_.Equals(other.proxy_rules()) &&
+         proxy_username_ == other.proxy_username_ &&
+         proxy_password_ == other.proxy_password_;
 }
 
 bool ProxyConfig::HasAutomaticSettings() const {
