@@ -4,12 +4,22 @@
 
 package org.chromium.chrome.browser.download.settings;
 
+import android.app.Activity;
+import android.content.ComponentName;
 import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.content.pm.ResolveInfo;
+import android.net.Uri;
 import android.os.Bundle;
+import android.text.TextUtils;
 
 import androidx.preference.Preference;
 
+import org.chromium.base.ContextUtils;
 import org.chromium.base.DeviceInfo;
+
+import java.util.List;
 import org.chromium.base.supplier.MonotonicObservableSupplier;
 import org.chromium.base.supplier.ObservableSuppliers;
 import org.chromium.base.supplier.SettableMonotonicObservableSupplier;
@@ -45,6 +55,7 @@ public class DownloadSettings extends ChromeBaseSettingsFragment
     private ChromeSwitchPreference mLocationPromptEnabledPref;
     private ManagedPreferenceDelegate mLocationPromptEnabledPrefDelegate;
     private ChromeSwitchPreference mAutoOpenPdfEnabledPref;
+    private @Nullable ChromeSwitchPreference mExternalDownloadManager;
     private final SettableMonotonicObservableSupplier<String> mPageTitle =
             ObservableSuppliers.createMonotonic();
 
@@ -86,6 +97,12 @@ public class DownloadSettings extends ChromeBaseSettingsFragment
                                             MimeUtils.getDefaultPdfViewerName())
                             : getActivity().getString(R.string.auto_open_pdf_enabled_description);
             mAutoOpenPdfEnabledPref.setSummaryOn(summary);
+        }
+
+        mExternalDownloadManager =
+                (ChromeSwitchPreference) findPreference("enable_external_download_manager");
+        if (mExternalDownloadManager != null) {
+            mExternalDownloadManager.setOnPreferenceChangeListener(this);
         }
     }
 
@@ -157,6 +174,39 @@ public class DownloadSettings extends ChromeBaseSettingsFragment
                     UserPrefs.get(getProfile()).getBoolean(Pref.AUTO_OPEN_PDF_ENABLED));
             mAutoOpenPdfEnabledPref.setEnabled(true);
         }
+
+        if (mExternalDownloadManager != null) {
+            boolean enabled =
+                    ContextUtils.getAppSharedPreferences()
+                            .getBoolean("enable_external_download_manager", false);
+            mExternalDownloadManager.setChecked(enabled);
+            String pkg =
+                    ContextUtils.getAppSharedPreferences()
+                            .getString("selected_external_download_manager_package_name", "");
+            if (enabled && !TextUtils.isEmpty(pkg)) {
+                mExternalDownloadManager.setSummary(pkg);
+            }
+        }
+    }
+
+    @Override
+    @SuppressWarnings("deprecation")
+    public void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
+        if (requestCode == 4242 && resultCode == Activity.RESULT_OK && data != null) {
+            ComponentName componentName = data.getComponent();
+            if (componentName != null) {
+                final String packageName = componentName.getPackageName();
+                final String activityName = componentName.getClassName();
+                SharedPreferences.Editor sharedPreferencesEditor =
+                        ContextUtils.getAppSharedPreferences().edit();
+                sharedPreferencesEditor.putString(
+                        "selected_external_download_manager_package_name", packageName);
+                sharedPreferencesEditor.putString(
+                        "selected_external_download_manager_activity_name", activityName);
+                sharedPreferencesEditor.apply();
+                updateDownloadSettings();
+            }
+        }
     }
 
     // Preference.OnPreferenceChangeListener implementation.
@@ -178,6 +228,26 @@ public class DownloadSettings extends ChromeBaseSettingsFragment
             }
         } else if (PREF_AUTO_OPEN_PDF_ENABLED.equals(preference.getKey())) {
             UserPrefs.get(getProfile()).setBoolean(Pref.AUTO_OPEN_PDF_ENABLED, (boolean) newValue);
+        } else if ("enable_external_download_manager".equals(preference.getKey())) {
+            SharedPreferences.Editor sharedPreferencesEditor =
+                    ContextUtils.getAppSharedPreferences().edit();
+            sharedPreferencesEditor.putBoolean(
+                    "enable_external_download_manager", (boolean) newValue);
+            sharedPreferencesEditor.apply();
+            if ((boolean) newValue) {
+                Intent shareIntent =
+                        new Intent(Intent.ACTION_VIEW, Uri.parse("http://test.com/file.rar"));
+                shareIntent.putExtra(Intent.EXTRA_TEXT, "http://test.com/file.rar");
+                List<ResolveInfo> resInfo =
+                        getActivity().getPackageManager().queryIntentActivities(shareIntent, 0);
+                if (!resInfo.isEmpty()) {
+                    Intent intentPick = new Intent();
+                    intentPick.setAction(Intent.ACTION_PICK_ACTIVITY);
+                    intentPick.putExtra(Intent.EXTRA_TITLE, "Select download manager");
+                    intentPick.putExtra(Intent.EXTRA_INTENT, shareIntent);
+                    startActivityForResult(intentPick, 4242);
+                }
+            }
         }
         return true;
     }

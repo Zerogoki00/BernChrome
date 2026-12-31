@@ -8481,6 +8481,14 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the Chrome d
       <message name="IDS_CLOSE_TABS_ON_EXIT_SUMMARY" desc="Summary text for 'Close tabs on exit' settings-privacy option.">
         Don't persist tabs between browsing sessions
       </message>
+
+      <!-- External download manager -->
+      <message name="IDS_ENABLE_EXTERNAL_DOWNLOAD_MANAGER_TITLE" desc="Text for 'External download manager' option.">
+        External download manager
+      </message>
+      <message name="IDS_ENABLE_EXTERNAL_DOWNLOAD_MANAGER_SUMMARY" desc="Summary for 'External download manager' option.">
+        Use an external app to handle file downloads
+      </message>
     </messages>
   </release>
 </grit>

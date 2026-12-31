@@ -773,6 +773,7 @@ void ChromeDownloadManagerDelegate::ShowDownloadDialog(
     int64_t total_bytes,
     DownloadLocationDialogType dialog_type,
     const base::FilePath& suggested_path,
+    const std::string& download_url,
     DownloadDialogBridge::DialogCallback callback) {
   CHECK(download_dialog_bridge_, base::NotFatalUntil::M161);
   if (web_contents) {
@@ -791,8 +792,8 @@ void ChromeDownloadManagerDelegate::ShowDownloadDialog(
 
   download_dialog_bridge_->ShowDialog(
       web_contents ? web_contents->GetTopLevelNativeWindow() : nullptr,
-      total_bytes, connection_type, dialog_type, suggested_path, profile_,
-      std::move(callback));
+      total_bytes, connection_type, dialog_type, suggested_path, download_url,
+      profile_, std::move(callback));
 }
 
 void ChromeDownloadManagerDelegate::SetDownloadDialogBridgeForTesting(
@@ -1767,7 +1768,7 @@ void ChromeDownloadManagerDelegate::RequestConfirmation(
         base::BindOnce(
             &ChromeDownloadManagerDelegate::GenerateUniqueFileNameDone,
             weak_ptr_factory_.GetWeakPtr(), download->GetGuid(),
-            std::move(callback)));
+            download->GetURL().spec(), std::move(callback)));
     return;
   }
 
@@ -1798,6 +1799,7 @@ void ChromeDownloadManagerDelegate::RequestConfirmation(
 
   ShowDownloadDialog(
       web_contents, download->GetTotalBytes(), dialog_type, suggested_path,
+      download->GetURL().spec(),
       base::BindOnce(&OnDownloadDialogClosed, std::move(callback)));
   return;
 
@@ -1905,6 +1907,7 @@ void ChromeDownloadManagerDelegate::ShowFilePickerForDownload(
 #if BUILDFLAG(IS_ANDROID)
 void ChromeDownloadManagerDelegate::GenerateUniqueFileNameDone(
     const std::string& download_guid,
+    const std::string& download_url,
     DownloadTargetDeterminerDelegate::ConfirmationCallback callback,
     PathValidationResult result,
     const base::FilePath& target_path) {
@@ -1936,7 +1939,7 @@ void ChromeDownloadManagerDelegate::GenerateUniqueFileNameDone(
       // Null native window will be handled by ShowDownloadDialog().
       ShowDownloadDialog(
           web_contents, 0 /* total_bytes */,
-          DownloadLocationDialogType::NAME_CONFLICT, target_path,
+          DownloadLocationDialogType::NAME_CONFLICT, target_path, download_url,
           base::BindOnce(&OnDownloadDialogClosed, std::move(callback)));
       return;
     }
@@ -2867,7 +2870,7 @@ void ChromeDownloadManagerDelegate::RequestIncognitoSavePackageConfirmationDone(
     base::FilePath mhtml_path = suggested_path.ReplaceExtension("mhtml");
     ShowDownloadDialog(
         web_contents.get(), 0 /* total_bytes */,
-        DownloadLocationDialogType::FORCE_PROMPT, mhtml_path,
+        DownloadLocationDialogType::FORCE_PROMPT, mhtml_path, std::string(),
         base::BindOnce(&OnSavePackageDownloadDialogClosed,
                        web_contents->GetURL(), std::move(callback)));
     return;
