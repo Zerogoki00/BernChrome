@@ -585,8 +585,9 @@ void PasswordManager::RegisterProfilePrefs(
 #endif  // BUILDFLAG(IS_APPLE)
   registry->RegisterListPref(prefs::kPasswordHashDataList,
                              PrefRegistry::NO_REGISTRATION_FLAGS);
+  // Password leak detection requires Google Chrome private API credentials.
   registry->RegisterBooleanPref(
-      prefs::kPasswordLeakDetectionEnabled, true,
+      prefs::kPasswordLeakDetectionEnabled, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
   registry->RegisterBooleanPref(
       prefs::kPasswordDismissCompromisedAlertEnabled, true,
