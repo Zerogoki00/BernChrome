@@ -8314,6 +8314,14 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the Chrome d
       <message name="IDS_LOADING_MODAL_DIALOG_CONTENT_DESCRIPTION" desc="Accessibility content description for the fullscreen loading modal dialog.">
         Loading…
       </message>
+
+      <!-- Close tabs on exit -->
+      <message name="IDS_CLOSE_TABS_ON_EXIT_TITLE" desc="Text for 'Close tabs on exit' settings-privacy option.">
+        Close all open tabs on exit
+      </message>
+      <message name="IDS_CLOSE_TABS_ON_EXIT_SUMMARY" desc="Summary text for 'Close tabs on exit' settings-privacy option.">
+        Don't persist tabs between browsing sessions
+      </message>
     </messages>
   </release>
 </grit>

@@ -60,6 +60,7 @@ import org.chromium.base.Callback;
 import org.chromium.base.CallbackController;
 import org.chromium.base.CallbackUtils;
 import org.chromium.base.CommandLine;
+import org.chromium.base.ContextUtils;
 import org.chromium.base.DeviceInfo;
 import org.chromium.base.IntentUtils;
 import org.chromium.base.Log;
@@ -2622,8 +2623,12 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
                         ActivityRestoreState.NUM_ENTRIES);
             }
 
+            final String prefCloseTabsOnExit = "close_tabs_on_exit";
+            boolean closeTabsOnExit =
+                    ContextUtils.getAppSharedPreferences().getBoolean(prefCloseTabsOnExit, false);
             boolean noRestoreState =
-                    CommandLine.getInstance().hasSwitch(ChromeSwitches.NO_RESTORE_STATE);
+                    CommandLine.getInstance().hasSwitch(ChromeSwitches.NO_RESTORE_STATE)
+                            || closeTabsOnExit;
             boolean shouldShowNtpAsHomeSurfaceAtStartup = false;
             final AtomicBoolean isActiveUrlNtp = new AtomicBoolean(false);
             if (noRestoreState) {
@@ -2792,7 +2797,9 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
                 ReturnToChromeUtil.recordHomeSurfaceShown();
             }
 
-            mTabModelOrchestrator.restoreTabs(activeTabBeingRestored);
+            if (!closeTabsOnExit) {
+                mTabModelOrchestrator.restoreTabs(activeTabBeingRestored);
+            }
 
             // Only create an initial tab if no tabs were restored, no startup URLs were loaded, and
             // no intent was handled. Also, check whether the active tab was supposed to be restored

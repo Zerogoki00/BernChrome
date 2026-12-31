@@ -103,6 +103,7 @@ public class PrivacySettings extends ChromeBaseSettingsFragment
     @VisibleForTesting static final String PREF_UNIVERSAL_OPT_OUT = "universal_opt_out";
     @VisibleForTesting static final String PREF_THIRD_PARTY_COOKIES = "third_party_cookies";
     private static final String PREF_ADVANCED_PROTECTION_INFO = "advanced_protection_info";
+    private static final String PREF_CLOSE_TABS_ON_EXIT = "close_tabs_on_exit";
     private static final int SECURE_CONNECTIONS_MESSAGE_ID =
             R.string.settings_privacy_and_security_advanced_protection_secure_connections_bullet;
     private static final int JAVASCRIPT_OPTIMIZER_MESSAGE_ID =
@@ -415,6 +416,12 @@ public class PrivacySettings extends ChromeBaseSettingsFragment
             preloadPagesPreference.setSummary(
                     PreloadPagesSettingsFragment.getPreloadPagesSummaryString(
                             getContext(), getProfile()));
+        }
+
+        ChromeSwitchPreference closeTabsOnExitPref =
+                (ChromeSwitchPreference) findPreference(PREF_CLOSE_TABS_ON_EXIT);
+        if (closeTabsOnExitPref != null) {
+            closeTabsOnExitPref.setOnPreferenceChangeListener(this);
         }
 
         Preference secureDnsPref = findPreference(PREF_SECURE_DNS);
