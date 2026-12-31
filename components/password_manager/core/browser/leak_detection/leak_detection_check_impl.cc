@@ -14,6 +14,7 @@
 #include "base/metrics/histogram_functions.h"
 #include "base/timer/elapsed_timer.h"
 #include "base/types/expected.h"
+#include "build/build_config.h"
 #include "components/autofill/core/common/save_password_progress_logger.h"
 #include "components/password_manager/core/browser/features/password_features.h"
 #include "components/password_manager/core/browser/leak_detection/leak_detection_request_utils.h"
@@ -225,6 +226,11 @@ bool LeakDetectionCheck::CanStartLeakCheck(
     const PrefService& prefs,
     const GURL& form_url,
     std::unique_ptr<autofill::SavePasswordProgressLogger> logger) {
+#if BUILDFLAG(IS_ANDROID)
+  // passwordsleakcheck-pa.googleapis.com requires Google Chrome private API
+  // keys / OAuth credentials unavailable in BernChrome.
+  return false;
+#else
   const bool is_leak_protection_on =
       prefs.GetBoolean(prefs::kPasswordLeakDetectionEnabled);
   if (!is_leak_protection_on && logger) {
@@ -233,6 +239,7 @@ bool LeakDetectionCheck::CanStartLeakCheck(
   }
   return is_leak_protection_on && !LeakDetectionCheck::IsURLBlockedByPolicy(
                                       prefs, form_url, logger.get());
+#endif
 }
 
 void LeakDetectionCheckImpl::OnAccessTokenRequestCompleted(
