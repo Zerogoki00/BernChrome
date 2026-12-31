@@ -8,4 +8,5 @@ found in the LICENSE file.
 <resources>
     <!-- Polished Signin promo dimensions -->
     <dimen name="signin_promo_lateral_paddings">0dp</dimen>
+    <dimen name="ntp_search_box_top_margin_if_no_logo">24dp</dimen>
 </resources>
