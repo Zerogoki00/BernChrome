@@ -11,7 +11,6 @@ import android.view.LayoutInflater;
 import android.view.ViewGroup;
 
 import org.chromium.base.Callback;
-import org.chromium.base.DeviceInfo;
 import org.chromium.base.metrics.RecordHistogram;
 import org.chromium.base.supplier.MonotonicObservableSupplier;
 import org.chromium.build.annotations.NullMarked;
@@ -90,13 +89,8 @@ public class SafetyHubMagicStackBuilder implements ModuleProviderBuilder {
 
     @Override
     public boolean isEligible() {
-        // The Safety Hub is not fully supported on Automotive.
-        if (DeviceInfo.isAutomotive()) return false;
-
-        Profile profile = mProfileSupplier.get();
-        if (profile == null) return false;
-
-        return true;
+        // Safety Check Magic Stack card is disabled in BernChrome.
+        return false;
     }
 
     private Profile getRegularProfile() {

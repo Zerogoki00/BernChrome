@@ -24,10 +24,6 @@
 #include "components/vector_icons/vector_icons.h"
 #include "ui/base/ui_base_features.h"
 
-#if BUILDFLAG(IS_ANDROID)
-#include "base/android/device_info.h"
-#endif
-
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
 #include "chrome/app/vector_icons/vector_icons.h"
 #endif
@@ -390,6 +386,7 @@ class OmniboxPedalUpdateChrome : public OmniboxPedal {
 
 // =============================================================================
 
+#if !BUILDFLAG(IS_ANDROID)
 class OmniboxPedalRunChromeSafetyCheck : public OmniboxPedal {
  public:
   OmniboxPedalRunChromeSafetyCheck()
@@ -448,6 +445,7 @@ class OmniboxPedalRunChromeSafetyCheck : public OmniboxPedal {
     return GURL("chrome://settings/safetyCheck");
   }
 };
+#endif  // !BUILDFLAG(IS_ANDROID)
 
 // =============================================================================
 
@@ -2043,9 +2041,6 @@ GetPedalImplementations(OmniboxPedalProfileType profile_type,
   add(new OmniboxPedalManagePasswords());
   add(new OmniboxPedalUpdateCreditCard());
   add(new OmniboxPedalLaunchIncognito(otr_type));
-  if (!base::android::device_info::is_automotive()) {
-    add(new OmniboxPedalRunChromeSafetyCheck());
-  }
   add(new OmniboxPedalPlayChromeDinoGame());
   add(new OmniboxPedalManageSiteSettings());
   add(new OmniboxPedalManageChromeSettings());
