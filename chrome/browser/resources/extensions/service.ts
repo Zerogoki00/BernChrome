@@ -398,6 +398,26 @@ export class Service implements ServiceInterface {
     return this.loadUnpackedHelper_();
   }
 
+  loadCRX(): Promise<boolean> {
+    return chrome.developerPrivate
+        .loadCRX({
+          failQuietly: true,
+          populateError: true,
+        })
+        .then(loadError => {
+          if (loadError) {
+            throw loadError;
+          }
+          return true;
+        })
+        .catch(error => {
+          if (error.message !== 'File selection was canceled.') {
+            throw error;
+          }
+          return false;
+        });
+  }
+
   retryLoadUnpacked(retryGuid?: string): Promise<boolean> {
     // Attempt to load an unpacked extension, optionally as another attempt at
     // a previously-specified load.

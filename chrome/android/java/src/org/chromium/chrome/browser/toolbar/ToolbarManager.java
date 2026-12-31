@@ -2826,7 +2826,7 @@ public class ToolbarManager
                                                         mActivityTabProvider.asObservable(),
                                                         mTabCreatorManager.getTabCreator(false),
                                                         getBrowsingModeThemeColorProvider(),
-                                                        (ToolbarTablet) mToolbarLayout,
+                                                        mToolbarLayout,
                                                         contextMenuPopulatorFactory,
                                                         selectionDropdownMenuDelegate,
                                                         mTabModelSelector,

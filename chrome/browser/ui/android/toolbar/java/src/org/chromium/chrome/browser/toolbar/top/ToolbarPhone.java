@@ -90,6 +90,7 @@ import org.chromium.chrome.browser.toolbar.ToolbarTabController;
 import org.chromium.chrome.browser.toolbar.ToolbarVariationUtils;
 import org.chromium.chrome.browser.toolbar.back_button.BackButtonCoordinator;
 import org.chromium.chrome.browser.toolbar.download_button.DownloadButtonCoordinator;
+import org.chromium.chrome.browser.toolbar.extensions.ExtensionsToolbarCoordinator;
 import org.chromium.chrome.browser.toolbar.forward_button.ForwardButtonCoordinator;
 import org.chromium.chrome.browser.toolbar.home_button.HomeButtonCoordinator;
 import org.chromium.chrome.browser.toolbar.menu_button.MenuButtonCoordinator;
@@ -163,6 +164,7 @@ public class ToolbarPhone extends ToolbarLayout
     private MonotonicObservableSupplier<Tracker> mTrackerSupplier;
 
     private ViewGroup mToolbarButtonsContainer;
+    private @Nullable ExtensionsToolbarCoordinator mExtensionsToolbarCoordinator;
     private @MonotonicNonNull OptionalButtonCoordinator mOptionalButtonCoordinator;
     // Non-null after inflation occurs.
     private ImageView mHomeButton;
@@ -694,6 +696,26 @@ public class ToolbarPhone extends ToolbarLayout
     }
 
     @Override
+    public void setExtensionsToolbarCoordinator(
+            @Nullable ExtensionsToolbarCoordinator extensionsToolbarCoordinator) {
+        mExtensionsToolbarCoordinator = extensionsToolbarCoordinator;
+        updateExtensionsToolbarWidth();
+    }
+
+    private void updateExtensionsToolbarWidth() {
+        if (mExtensionsToolbarCoordinator == null) {
+            return;
+        }
+        int buttonWidth = getResources().getDimensionPixelSize(R.dimen.toolbar_button_width);
+        mExtensionsToolbarCoordinator.getRequestAccessButtonWidthConsumer().updateVisibility(0);
+        mExtensionsToolbarCoordinator
+                .getPoppedOutActionWidthConsumer()
+                .updateVisibility(buttonWidth);
+        mExtensionsToolbarCoordinator.getMenuButtonWidthConsumer().updateVisibility(buttonWidth);
+        mExtensionsToolbarCoordinator.getActionListWidthConsumer().updateVisibility(0);
+    }
+
+    @Override
     protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
         // In case the call came from the handler after we destroyed the dependencies, skip the work
         // that could touch the already destroyed objects.
@@ -701,6 +723,7 @@ public class ToolbarPhone extends ToolbarLayout
             super.onMeasure(widthMeasureSpec, heightMeasureSpec);
             return;
         }
+        updateExtensionsToolbarWidth();
         if (!mDisableLocationBarRelayout) {
             super.onMeasure(widthMeasureSpec, heightMeasureSpec);
 

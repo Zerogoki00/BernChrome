@@ -1058,6 +1058,129 @@ void DeveloperPrivateLoadUnpackedFunction::Finish(
   Release();  // Balanced in Run().
 }
 
+DeveloperPrivateLoadCRXFunction::DeveloperPrivateLoadCRXFunction() = default;
+
+DeveloperPrivateLoadCRXFunction::~DeveloperPrivateLoadCRXFunction() {
+  if (select_file_dialog_.get()) {
+    select_file_dialog_->ListenerDestroyed();
+  }
+}
+
+ExtensionFunction::ResponseAction DeveloperPrivateLoadCRXFunction::Run() {
+  std::optional<developer::LoadCRX::Params> params =
+      developer::LoadCRX::Params::Create(args());
+  EXTENSION_FUNCTION_VALIDATE(params);
+
+  content::WebContents* web_contents = GetSenderWebContents();
+  if (!web_contents) {
+    return RespondNow(Error(kCouldNotFindWebContentsError));
+  }
+
+  Profile* profile = Profile::FromBrowserContext(browser_context());
+  if (profile && supervised_user::AreExtensionsPermissionsEnabled(profile)) {
+    return RespondNow(
+        Error("Child account users cannot load .crx/.zip extensions."));
+  }
+  PrefService* prefs = profile->GetPrefs();
+  if (!prefs->GetBoolean(prefs::kExtensionsUIDeveloperMode)) {
+    return RespondNow(
+        Error("Must be in developer mode to load .crx/.zip extensions."));
+  }
+  if (ExtensionManagementFactory::GetForBrowserContext(browser_context())
+          ->BlocklistedByDefault()) {
+    return RespondNow(Error("Extension installation is blocked by policy."));
+  }
+
+  ShowSelectFileDialog();
+  AddRef();  // Balanced in Finish.
+  return RespondLater();
+}
+
+void DeveloperPrivateLoadCRXFunction::ShowSelectFileDialog() {
+  CHECK_CURRENTLY_ON(content::BrowserThread::UI);
+
+  content::WebContents* web_contents = GetSenderWebContents();
+  if (!web_contents) {
+    Finish(Error(kCouldNotFindWebContentsError));
+    return;
+  }
+
+  select_file_dialog_ = ui::SelectFileDialog::Create(
+      this, std::make_unique<ChromeSelectFilePolicy>(web_contents));
+
+  ui::SelectFileDialog::Type file_type =
+      ui::SelectFileDialog::SELECT_OPEN_FILE;
+  std::u16string title = u"Load .crx / .zip";
+  const base::FilePath last_directory =
+      DeveloperPrivateAPI::Get(browser_context())->last_unpacked_directory();
+  auto file_type_info = ui::SelectFileDialog::FileTypeInfo();
+  file_type_info.extensions = {
+      {FILE_PATH_LITERAL("crx"), FILE_PATH_LITERAL("zip")}};
+  file_type_info.include_all_files = true;
+  int file_type_index = 1;
+  gfx::NativeWindow owning_window =
+      platform_util::GetTopLevel(web_contents->GetNativeView());
+
+  select_file_dialog_->SelectFile(file_type, title, last_directory,
+                                  &file_type_info, file_type_index,
+                                  base::FilePath::StringType(), owning_window);
+}
+
+void DeveloperPrivateLoadCRXFunction::FileSelected(
+    const ui::SelectedFileInfo& file,
+    int index) {
+  select_file_dialog_.reset();
+  StartFileLoad(file);
+}
+
+void DeveloperPrivateLoadCRXFunction::FileSelectionCanceled() {
+  select_file_dialog_.reset();
+  Finish(Error(kFileSelectionCanceled));
+}
+
+void DeveloperPrivateLoadCRXFunction::StartFileLoad(
+    const ui::SelectedFileInfo& file) {
+  content::WebContents* web_contents = GetSenderWebContents();
+  if (!web_contents) {
+    Finish(Error(kCouldNotFindWebContentsError));
+    return;
+  }
+
+  const base::FilePath file_path = file.path();
+  const bool is_zip =
+      (!file.display_name.empty() &&
+       base::FilePath(file.display_name)
+           .MatchesExtension(FILE_PATH_LITERAL(".zip"))) ||
+      file_path.MatchesExtension(FILE_PATH_LITERAL(".zip"));
+
+  if (is_zip) {
+    ExtensionRegistrar* registrar = ExtensionRegistrar::Get(browser_context());
+    ZipFileInstaller::Create(
+        GetExtensionFileTaskRunner(),
+        MakeRegisterInExtensionServiceCallback(browser_context()))
+        ->InstallZipFileToUnpackedExtensionsDir(
+            file_path, registrar->unpacked_install_directory());
+  } else {
+    auto prompt = std::make_unique<ExtensionInstallPrompt>(
+        web_contents, std::make_unique<extensions::InstallPromptData>(
+                          extensions::InstallPromptData::UNSET_PROMPT_TYPE));
+    scoped_refptr<CrxInstaller> crx_installer =
+        CrxInstaller::Create(browser_context(), std::move(prompt));
+    crx_installer->set_error_on_unsupported_requirements(true);
+    crx_installer->set_off_store_install_allow_reason(
+        CrxInstaller::OffStoreInstallAllowedFromSettingsPage);
+    crx_installer->set_install_immediately(true);
+    crx_installer->InstallCrx(file_path);
+  }
+
+  Finish(NoArguments());
+}
+
+void DeveloperPrivateLoadCRXFunction::Finish(ResponseValue response_value) {
+  Respond(std::move(response_value));
+  Release();  // Balanced in Run().
+}
+
 DeveloperPrivateInstallDroppedFileFunction::
     DeveloperPrivateInstallDroppedFileFunction() = default;
 DeveloperPrivateInstallDroppedFileFunction::

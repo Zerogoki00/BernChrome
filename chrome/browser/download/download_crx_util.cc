@@ -93,9 +93,15 @@ std::unique_ptr<ExtensionInstallPrompt> CreateExtensionInstallPrompt(
 }  // namespace
 
 bool OffStoreInstallAllowedByPrefs(Profile* profile, const DownloadItem& item) {
+#if BUILDFLAG(IS_ANDROID)
+  // BernChrome: Allow off-store extension downloads (e.g. MV2 .crx files) on
+  // Android while still showing the native install confirmation dialog.
+  return true;
+#else
   return g_allow_offstore_install_for_testing ||
          extensions::ExtensionManagementFactory::GetForBrowserContext(profile)
              ->IsOffstoreInstallAllowed(item.GetURL(), item.GetReferrerUrl());
+#endif
 }
 
 // Tests can call this method to inject a mock ExtensionInstallPrompt
@@ -124,10 +130,14 @@ scoped_refptr<extensions::CrxInstaller> CreateCrxInstaller(
 }
 
 bool IsTrustedExtensionDownload(Profile* profile, const DownloadItem& item) {
+#if BUILDFLAG(IS_ANDROID)
+  return extensions::util::IsExtensionDownload(item);
+#else
   return extensions::util::IsExtensionDownload(item) &&
          (OffStoreInstallAllowedByPrefs(profile, item) ||
           extension_urls::IsWebstoreUpdateUrl(item.GetOriginalUrl()) ||
           extension_urls::IsWebstoreDomain(item.GetOriginalUrl()));
+#endif
 }
 
 std::unique_ptr<base::AutoReset<bool>> OverrideOffstoreInstallAllowedForTesting(
