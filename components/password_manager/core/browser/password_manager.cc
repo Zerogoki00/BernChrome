@@ -548,11 +548,12 @@ PasswordForm CreateFormForLeakCheck(const PasswordForm& pending_credentials,
 // static
 void PasswordManager::RegisterProfilePrefs(
     user_prefs::PrefRegistrySyncable* registry) {
+  // BernChrome disables password saving and auto sign-in autofill by default.
   registry->RegisterBooleanPref(
-      prefs::kCredentialsEnableService, true,
+      prefs::kCredentialsEnableService, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PRIORITY_PREF);
   registry->RegisterBooleanPref(
-      prefs::kCredentialsEnableAutosignin, true,
+      prefs::kCredentialsEnableAutosignin, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PRIORITY_PREF);
   registry->RegisterBooleanPref(
       prefs::kWasAutoSignInFirstRunExperienceShown, false,
@@ -574,7 +575,7 @@ void PasswordManager::RegisterProfilePrefs(
                              base::Time());
   registry->RegisterBooleanPref(prefs::kWereOldGoogleLoginsRemoved, false);
   registry->RegisterBooleanPref(prefs::kCredentialsEnablePasskeys, true);
-  registry->RegisterBooleanPref(prefs::kAutomatedPasswordChangeEnabled, true);
+  registry->RegisterBooleanPref(prefs::kAutomatedPasswordChangeEnabled, false);
   registry->RegisterBooleanPref(
       prefs::kPasswordChangeWithPrivateInferenceNoticeAgreement, false);
 
@@ -592,8 +593,8 @@ void PasswordManager::RegisterProfilePrefs(
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
   registry->RegisterBooleanPref(prefs::kPasswordsPrefWithNewLabelUsed, false);
 #if BUILDFLAG(IS_ANDROID)
-  registry->RegisterBooleanPref(prefs::kOfferToSavePasswordsEnabledGMS, true);
-  registry->RegisterBooleanPref(prefs::kAutoSignInEnabledGMS, true);
+  registry->RegisterBooleanPref(prefs::kOfferToSavePasswordsEnabledGMS, false);
+  registry->RegisterBooleanPref(prefs::kAutoSignInEnabledGMS, false);
   registry->RegisterStringPref(prefs::kUPMErrorUIShownTimestamp, "0");
   registry->RegisterIntegerPref(
       prefs::kPasswordGenerationBottomSheetDismissCount, 0);
@@ -642,7 +643,7 @@ void PasswordManager::RegisterProfilePrefs(
   registry->RegisterBooleanPref(prefs::kAccountStoreMigratedToOSCryptAsync,
                                 false);
   registry->RegisterBooleanPref(
-      prefs::kAutomaticPasskeyUpgrades, true,
+      prefs::kAutomaticPasskeyUpgrades, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PRIORITY_PREF);
   registry->RegisterTimePref(
       prefs::kAccountStoreBackupPasswordCleaningLastTimestamp, base::Time());

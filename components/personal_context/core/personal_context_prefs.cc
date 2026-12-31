@@ -26,7 +26,7 @@ void RegisterProfilePrefs(PrefRegistrySimple* registry) {
                                 0);
 
   registry->RegisterBooleanPref(kPersonalContextInAutofillSettingsToggleStatus,
-                                true);
+                                false);
 
   registry->RegisterStringPref(kPersonalContextPrivateKey, std::string());
 }
