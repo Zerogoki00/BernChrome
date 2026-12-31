@@ -16,6 +16,7 @@ import org.chromium.build.annotations.NullMarked;
 import org.chromium.chrome.browser.feature_engagement.TrackerFactory;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.tab_ui.TabSwitcherIphController;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.tasks.tab_management.MessageCardView.ServiceDismissActionProvider;
 import org.chromium.chrome.browser.tasks.tab_management.TabProperties.UiType;
 import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherMessageManager.MessageType;
@@ -127,6 +128,7 @@ public class IphMessageService extends MessageService<@MessageType Integer, @UiT
      * not shown in tests.
      */
     private boolean wouldTriggerIph() {
+        if (!TabGroupUtils.isTabGroupsEnabled()) return false;
         boolean wouldTriggerIph =
                 mTracker.wouldTriggerHelpUi(FeatureConstants.TAB_GROUPS_DRAG_AND_DROP_FEATURE);
         boolean skipForTests = BuildConfig.IS_FOR_TEST && sSkipIphInTests;

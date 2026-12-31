@@ -1063,6 +1063,9 @@ public final class ChromePreferenceKeys {
     public static final String TAB_DECLUTTER_DIALOG_IPH_DISMISS_COUNT =
             "Chrome.Tab.DialogIphDismissCount";
 
+    /** Whether Tab Groups functionality is globally enabled in BernChrome. */
+    public static final String TAB_GROUPS_ENABLED = "Chrome.Tab.TabGroupsEnabled";
+
     public static final String TAB_ID_MANAGER_NEXT_ID =
             "org.chromium.chrome.browser.tab.TabIdManager.NEXT_ID";
 
@@ -1378,6 +1381,7 @@ public final class ChromePreferenceKeys {
                 TAB_DECLUTTER_AUTO_DELETE_DECISION_MADE,
                 TAB_DECLUTTER_AUTO_DELETE_TIME_DELTA_HOURS,
                 TAB_DECLUTTER_DIALOG_IPH_DISMISS_COUNT,
+                TAB_GROUPS_ENABLED,
                 TAB_OR_GROUP_TEARING_MAX_INSTANCES_FAILURE_START_TIME_MS,
                 TAB_OR_GROUP_TEARING_MAX_INSTANCES_FAILURE_COUNT,
                 TAB_PERSISTENCE_CURRENT_AUTHORITATIVE_STORE.pattern(),

@@ -17,6 +17,7 @@ import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.browser.browser_controls.BrowserControlsStateProvider;
 import org.chromium.chrome.browser.tab_ui.TabContentManager;
 import org.chromium.chrome.browser.tab_ui.TabSwitcher;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.tabmodel.TabModel;
 import org.chromium.chrome.browser.tasks.tab_management.TabListEditorAction.ButtonType;
 import org.chromium.chrome.browser.tasks.tab_management.TabListEditorAction.IconPosition;
@@ -147,21 +148,20 @@ public class TabListEditorManager {
     /** Shows the tab list editor with the default list of actions. */
     public void showTabListEditor() {
         initTabListEditor();
-        if (mTabListEditorActions == null) {
-            mTabListEditorActions = new ArrayList<>();
-            mTabListEditorActions.add(
-                    TabListEditorSelectionAction.createAction(
-                            mActivity,
-                            ShowMode.MENU_ONLY,
-                            ButtonType.ICON_AND_TEXT,
-                            IconPosition.END));
-            mTabListEditorActions.add(
-                    TabListEditorCloseAction.createAction(
-                            mActivity,
-                            ShowMode.MENU_ONLY,
-                            ButtonType.ICON_AND_TEXT,
-                            IconPosition.START));
-
+        mTabListEditorActions = new ArrayList<>();
+        mTabListEditorActions.add(
+                TabListEditorSelectionAction.createAction(
+                        mActivity,
+                        ShowMode.MENU_ONLY,
+                        ButtonType.ICON_AND_TEXT,
+                        IconPosition.END));
+        mTabListEditorActions.add(
+                TabListEditorCloseAction.createAction(
+                        mActivity,
+                        ShowMode.MENU_ONLY,
+                        ButtonType.ICON_AND_TEXT,
+                        IconPosition.START));
+        if (TabGroupUtils.isTabGroupsEnabled()) {
             mTabListEditorActions.add(
                     TabListEditorAddToGroupAction.createAction(
                             mActivity,
@@ -170,25 +170,25 @@ public class TabListEditorManager {
                             ButtonType.ICON_AND_TEXT,
                             IconPosition.START,
                             mTabGroupUiActionHandlerSupplier));
-            mTabListEditorActions.add(
-                    TabListEditorBookmarkAction.createAction(
-                            mActivity,
-                            ShowMode.MENU_ONLY,
-                            ButtonType.ICON_AND_TEXT,
-                            IconPosition.START));
-            mTabListEditorActions.add(
-                    TabListEditorShareAction.createAction(
-                            mActivity,
-                            ShowMode.MENU_ONLY,
-                            ButtonType.ICON_AND_TEXT,
-                            IconPosition.START));
-            mTabListEditorActions.add(
-                    TabListEditorPinAction.createAction(
-                            mActivity,
-                            ShowMode.MENU_ONLY,
-                            ButtonType.ICON_AND_TEXT,
-                            IconPosition.START));
         }
+        mTabListEditorActions.add(
+                TabListEditorBookmarkAction.createAction(
+                        mActivity,
+                        ShowMode.MENU_ONLY,
+                        ButtonType.ICON_AND_TEXT,
+                        IconPosition.START));
+        mTabListEditorActions.add(
+                TabListEditorShareAction.createAction(
+                        mActivity,
+                        ShowMode.MENU_ONLY,
+                        ButtonType.ICON_AND_TEXT,
+                        IconPosition.START));
+        mTabListEditorActions.add(
+                TabListEditorPinAction.createAction(
+                        mActivity,
+                        ShowMode.MENU_ONLY,
+                        ButtonType.ICON_AND_TEXT,
+                        IconPosition.START));
 
         var controller = mControllerSupplier.get();
         assumeNonNull(controller);

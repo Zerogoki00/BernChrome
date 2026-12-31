@@ -18,6 +18,7 @@ import org.chromium.chrome.browser.download.DownloadUtils;
 import org.chromium.chrome.browser.feature_engagement.TrackerFactory;
 import org.chromium.chrome.browser.flags.ChromeFeatureList;
 import org.chromium.chrome.browser.ntp_customization.theme.NtpCustomizationPromoManager;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.offlinepages.OfflinePageBridge;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.tab.CurrentTabObserver;
@@ -211,6 +212,7 @@ public class ToolbarButtonInProductHelpController {
     }
 
     private void showAddToGroupIph() {
+        if (!TabGroupUtils.isTabGroupsEnabled()) return;
         mUserEducationHelper.requestShowIph(
                 new IphCommandBuilder(
                                 mActivity.getResources(),

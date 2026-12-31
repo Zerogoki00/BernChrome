@@ -15,6 +15,8 @@ import org.chromium.base.supplier.NonNullObservableSupplier;
 import org.chromium.base.supplier.NullableObservableSupplier;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
+import org.chromium.chrome.browser.preferences.ChromePreferenceKeys;
+import org.chromium.chrome.browser.preferences.ChromeSharedPreferences;
 import org.chromium.chrome.browser.toolbar.menu_button.MenuButton;
 import org.chromium.chrome.browser.toolbar.menu_button.MenuButtonCoordinator;
 import org.chromium.chrome.browser.ui.searchactivityutils.SearchActivityClient;
@@ -119,7 +121,9 @@ public class HubToolbarCoordinator {
     }
 
     private void tryToTriggerAddToGroupIph(boolean isAnimating) {
-        if (isAnimating) {
+        if (isAnimating
+                || !ChromeSharedPreferences.getInstance()
+                        .readBoolean(ChromePreferenceKeys.TAB_GROUPS_ENABLED, false)) {
             return;
         }
         mUserEducationHelper.requestShowIph(

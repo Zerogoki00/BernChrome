@@ -10,10 +10,14 @@ import android.content.Context;
 import android.graphics.drawable.GradientDrawable;
 import android.text.TextUtils;
 
+import org.chromium.base.Callback;
+import org.chromium.base.ObserverList;
 import org.chromium.base.Token;
 import org.chromium.base.supplier.NullableObservableSupplier;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
+import org.chromium.chrome.browser.preferences.ChromePreferenceKeys;
+import org.chromium.chrome.browser.preferences.ChromeSharedPreferences;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.tab.Tab;
 import org.chromium.chrome.browser.tab.TabId;
@@ -37,6 +41,33 @@ import java.util.Set;
 /** Helper class to handle tab groups related utilities. */
 @NullMarked
 public class TabGroupUtils {
+    private static final ObserverList<Callback<Boolean>> sTabGroupsEnabledObservers =
+            new ObserverList<>();
+
+    /** Returns whether Tab Groups functionality is globally enabled in BernChrome. */
+    public static boolean isTabGroupsEnabled() {
+        return ChromeSharedPreferences.getInstance()
+                .readBoolean(ChromePreferenceKeys.TAB_GROUPS_ENABLED, false);
+    }
+
+    /** Sets whether Tab Groups functionality is globally enabled and notifies observers. */
+    public static void setTabGroupsEnabled(boolean enabled) {
+        ChromeSharedPreferences.getInstance()
+                .writeBoolean(ChromePreferenceKeys.TAB_GROUPS_ENABLED, enabled);
+        for (Callback<Boolean> observer : sTabGroupsEnabledObservers) {
+            observer.onResult(enabled);
+        }
+    }
+
+    /** Registers an observer for changes to the global Tab Groups setting. */
+    public static void addTabGroupsEnabledObserver(Callback<Boolean> observer) {
+        sTabGroupsEnabledObservers.addObserver(observer);
+    }
+
+    /** Unregisters an observer for changes to the global Tab Groups setting. */
+    public static void removeTabGroupsEnabledObserver(Callback<Boolean> observer) {
+        sTabGroupsEnabledObservers.removeObserver(observer);
+    }
 
     /** A callback to run after a tab group is created. */
     @FunctionalInterface

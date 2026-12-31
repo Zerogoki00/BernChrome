@@ -50,6 +50,7 @@ import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
 import org.chromium.chrome.browser.KeyboardShortcuts;
 import org.chromium.chrome.browser.bookmarks.BookmarkUtils;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.contextmenu.ChromeContextMenuItem.Item;
 import org.chromium.chrome.browser.contextmenu.ContextMenuCoordinator.ContextMenuItemType;
 import org.chromium.chrome.browser.contextual_tasks.ContextualTasksUtils;
@@ -668,10 +669,13 @@ public class ChromeContextMenuPopulator implements ContextMenuPopulator {
                     boolean isIncognitoForced = IncognitoUtils.isIncognitoModeForced(getProfile());
                     ListItem openInNewTabItem =
                             createManagedListItem(Item.OPEN_IN_NEW_TAB, isIncognitoForced);
-                    ListItem openInNewTabInGroupItem =
-                            createManagedListItem(Item.OPEN_IN_NEW_TAB_IN_GROUP, isIncognitoForced);
                     linkGroup.add(openInNewTabItem);
-                    linkGroup.add(openInNewTabInGroupItem);
+                    if (TabGroupUtils.isTabGroupsEnabled()) {
+                        ListItem openInNewTabInGroupItem =
+                                createManagedListItem(
+                                        Item.OPEN_IN_NEW_TAB_IN_GROUP, isIncognitoForced);
+                        linkGroup.add(openInNewTabInGroupItem);
+                    }
                     if (!mItemDelegate.isIncognito()
                             && mItemDelegate.isIncognitoSupported()
                             && !shouldOpenIncognitoAsWindow()) {
@@ -693,7 +697,8 @@ public class ChromeContextMenuPopulator implements ContextMenuPopulator {
                     if (mItemDelegate.supportsOpenInNewTab()) {
                         linkGroup.add(createListItem(Item.OPEN_IN_NEW_TAB));
                     }
-                    if (mItemDelegate.supportsOpenInNewTabInGroup()) {
+                    if (TabGroupUtils.isTabGroupsEnabled()
+                            && mItemDelegate.supportsOpenInNewTabInGroup()) {
                         linkGroup.add(createListItem(Item.OPEN_IN_NEW_TAB_IN_GROUP));
                     }
                     if (!mItemDelegate.isIncognito()

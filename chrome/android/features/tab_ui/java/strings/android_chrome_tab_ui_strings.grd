@@ -889,6 +889,12 @@
       <message name="IDS_TABS_SETTINGS_TITLE" desc="A title to show in the top toolbar when the Tabs settings page is open.">
         Tabs and tab groups
       </message>
+      <message name="IDS_TAB_GROUPS_ENABLED_TITLE" desc="Title for the global switch in Tabs settings that enables or disables Tab Groups functionality.">
+        Tab groups
+      </message>
+      <message name="IDS_TAB_GROUPS_ENABLED_SUMMARY" desc="Summary for the global switch in Tabs settings that enables or disables Tab Groups functionality.">
+        Organize tabs into groups and show tab group controls
+      </message>
       <message name="IDS_AUTO_OPEN_SYNCED_TAB_GROUPS_SUMMARY" desc="A title to show in the top toolbar when the Tabs settings page is open.">
         Automatically open tab groups from other devices
       </message>

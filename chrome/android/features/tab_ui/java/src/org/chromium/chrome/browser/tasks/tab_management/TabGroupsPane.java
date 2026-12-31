@@ -8,6 +8,7 @@ import static org.chromium.build.NullUtil.assertNonNull;
 
 import android.content.Context;
 
+import org.chromium.base.Callback;
 import org.chromium.base.supplier.LazyOneshotSupplier;
 import org.chromium.base.supplier.MonotonicObservableSupplier;
 import org.chromium.base.supplier.NonNullObservableSupplier;
@@ -24,6 +25,7 @@ import org.chromium.chrome.browser.hub.PaneBase;
 import org.chromium.chrome.browser.hub.PaneId;
 import org.chromium.chrome.browser.hub.PaneManager;
 import org.chromium.chrome.browser.profiles.ProfileProvider;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.tabmodel.TabModel;
 import org.chromium.chrome.browser.ui.actions.button.DelegateButtonData;
 import org.chromium.chrome.browser.ui.actions.button.FullButtonData;
@@ -55,6 +57,8 @@ public class TabGroupsPane extends PaneBase {
 
     private @Nullable TabGroupListCoordinator mTabGroupListCoordinator;
     private final MonotonicObservableSupplier<EdgeToEdgeController> mEdgeToEdgeSupplier;
+    private final ResourceButtonData mReferenceButtonData;
+    private final Callback<Boolean> mTabGroupsEnabledObserver = this::updateReferenceButton;
 
     /**
      * @param context Used to inflate UI.
@@ -100,16 +104,28 @@ public class TabGroupsPane extends PaneBase {
                                         R.drawable.new_tab_icon))
                         .setOnPress(view -> flow.newTabGroupFlow())
                         .build());
-        mReferenceButtonDataSupplier.set(
+        mReferenceButtonData =
                 new ResourceButtonData(
                         R.string.accessibility_tab_groups,
                         R.string.accessibility_tab_groups,
-                        R.drawable.ic_grid_view_24dp));
+                        R.drawable.ic_grid_view_24dp);
+        TabGroupUtils.addTabGroupsEnabledObserver(mTabGroupsEnabledObserver);
+        updateReferenceButton(TabGroupUtils.isTabGroupsEnabled());
     }
 
-    @SuppressWarnings("NullAway")
-    @Override
-    public void destroy() {
+    private void updateReferenceButton(boolean enabled) {
+        if (enabled) {
+            mReferenceButtonDataSupplier.set(mReferenceButtonData);
+        } else {
+            mReferenceButtonDataSupplier.set(null);
+            PaneManager paneManager = mPaneManagerSupplier.get();
+            if (paneManager != null && paneManager.getFocusedPaneSupplier().get() == this) {
+                paneManager.focusPane(PaneId.TAB_SWITCHER);
+            }
+        }
+    }
+
+    private void destroyCoordinator() {
         if (mTabGroupListCoordinator != null) {
             mTabGroupListCoordinator.destroy();
             mTabGroupListCoordinator = null;
@@ -117,10 +133,19 @@ public class TabGroupsPane extends PaneBase {
         mRootView.removeAllViews();
     }
 
+    @SuppressWarnings("NullAway")
+    @Override
+    public void destroy() {
+        TabGroupUtils.removeTabGroupsEnabledObserver(mTabGroupsEnabledObserver);
+        destroyCoordinator();
+    }
+
     @Override
     public void notifyLoadHint(@LoadHint int loadHint) {
         // Build the list whenever the pane is on screen: focused, or sliding in during a swipe.
-        boolean shouldShowList = loadHint == LoadHint.HOT || loadHint == LoadHint.PREVIEW;
+        boolean shouldShowList =
+                TabGroupUtils.isTabGroupsEnabled()
+                        && (loadHint == LoadHint.HOT || loadHint == LoadHint.PREVIEW);
         if (shouldShowList && mTabGroupListCoordinator == null) {
             mTabGroupListCoordinator =
                     new TabGroupListCoordinator(
@@ -135,7 +160,7 @@ public class TabGroupsPane extends PaneBase {
                             mDataSharingTabManager);
             mRootView.addView(mTabGroupListCoordinator.getView());
         } else if (loadHint == LoadHint.COLD && mTabGroupListCoordinator != null) {
-            destroy();
+            destroyCoordinator();
         }
     }
 

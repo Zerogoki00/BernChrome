@@ -49,6 +49,7 @@ import org.chromium.chrome.browser.tab_group_sync.TabGroupSyncServiceFactory;
 import org.chromium.chrome.browser.tab_ui.TabContentManager;
 import org.chromium.chrome.browser.tabmodel.TabCreatorManager;
 import org.chromium.chrome.browser.tabmodel.TabGroupObserver;
+import org.chromium.chrome.browser.tabmodel.TabGroupUtils;
 import org.chromium.chrome.browser.tabmodel.TabModel;
 import org.chromium.chrome.browser.tabmodel.TabModelObserver;
 import org.chromium.chrome.browser.tabmodel.TabModelSelector;
@@ -164,6 +165,7 @@ public class TabGroupUiMediator implements BackPressHandler {
     private final TabGroupObserver mTabGroupObserver;
     private final Callback<Boolean> mOmniboxFocusObserver;
     private final Callback<Boolean> mDialogBackPressObserver;
+    private final Callback<Boolean> mTabGroupsEnabledObserver = (ignored) -> resetTabStrip();
 
     private CallbackController mCallbackController = new CallbackController();
     private @Nullable NonNullObservableSupplier<Boolean> mDialogBackPressSupplier;
@@ -203,6 +205,7 @@ public class TabGroupUiMediator implements BackPressHandler {
 
         mThemeColorProvider.addThemeColorObserver(mThemeColorObserver);
         mThemeColorProvider.addTintObserver(mTintObserver);
+        TabGroupUtils.addTabGroupsEnabledObserver(mTabGroupsEnabledObserver);
         mOnSnapshotTokenChange = onSnapshotTokenChange;
         mChildTokenSupplier = childTokenSupplier;
         mChildTokenSupplier.addSyncObserverAndPostIfNonNull(mOnChildTokenChange);
@@ -505,7 +508,10 @@ public class TabGroupUiMediator implements BackPressHandler {
     private void resetTabStrip() {
         if (!mTabModelSelector.isTabStateInitialized()) return;
 
-        if (mIsShowingHub || mIsToolbarSwipeActive || mOmniboxFocusStateSupplier.get()) {
+        if (!TabGroupUtils.isTabGroupsEnabled()
+                || mIsShowingHub
+                || mIsToolbarSwipeActive
+                || mOmniboxFocusStateSupplier.get()) {
             hideTabStrip();
             return;
         }
@@ -586,6 +592,7 @@ public class TabGroupUiMediator implements BackPressHandler {
 
     @SuppressWarnings("NullAway")
     public void destroy() {
+        TabGroupUtils.removeTabGroupsEnabledObserver(mTabGroupsEnabledObserver);
         if (mTabModelSelector != null) {
             mTabModelSelector.removeObserverFromAllModels(mTabModelObserver);
             mTabModelSelector.getCurrentTabModelSupplier().removeObserver(mCurrentTabModelObserver);

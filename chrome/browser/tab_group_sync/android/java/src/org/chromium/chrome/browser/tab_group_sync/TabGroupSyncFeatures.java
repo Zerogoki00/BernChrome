@@ -9,6 +9,8 @@ import org.jni_zero.JniType;
 import org.jni_zero.NativeMethods;
 
 import org.chromium.build.annotations.NullMarked;
+import org.chromium.chrome.browser.preferences.ChromePreferenceKeys;
+import org.chromium.chrome.browser.preferences.ChromeSharedPreferences;
 import org.chromium.chrome.browser.profiles.Profile;
 
 /** Utility class for defining features and params related to tab group sync. */
@@ -18,6 +20,10 @@ public final class TabGroupSyncFeatures {
     /** Whether tab group sync is enabled. */
     public static boolean isTabGroupSyncEnabled(Profile profile) {
         if (profile.isOffTheRecord()) return false;
+        if (!ChromeSharedPreferences.getInstance()
+                .readBoolean(ChromePreferenceKeys.TAB_GROUPS_ENABLED, false)) {
+            return false;
+        }
         return TabGroupSyncFeaturesJni.get().isTabGroupSyncEnabled(profile);
     }
 

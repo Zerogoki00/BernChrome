@@ -9,6 +9,12 @@ found in the LICENSE file.
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
+    <org.chromium.components.browser_ui.settings.ChromeSwitchPreference
+        android:key="tab_groups_enabled_switch"
+        android:title="@string/tab_groups_enabled_title"
+        android:summary="@string/tab_groups_enabled_summary"
+        android:persistent="false"
+        app:allowDividerBelow="true" />
     <org.chromium.components.browser_ui.settings.ChromeBasePreference
         android:key="archive_settings_entrypoint"
         android:title="@string/archive_settings_section_title"
