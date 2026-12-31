@@ -4,567 +4,567 @@
 <translation id="1006344083777662909">Bu varaqni Qidiruvga ulashyapsiz</translation>
 <translation id="1026101648481255140">Oʻrnatishda davom etish</translation>
 <translation id="1029669172902658969">ChromiumOS tizimini yangilash uchun qayta ishga tushiring</translation>
-<translation id="1040916596585577953">Chromium bu kengaytmani tekshirishni tavsiya qiladi</translation>
-<translation id="1042552502243217427">Birorta sayt havolalarni maxfiy tarzda sahifalarida oldindan yuklashni soʻrasa, Chromium Google xizmatlaridan foydalanadi. Bunda, oldindan yuklangan saytda shaxsingiz berkitiladi, lekin Google qaysi saytlar oldindan yuklanishini oʻrganadi.</translation>
+<translation id="7751252561424872806">BernChrome bu kengaytmani tekshirishni tavsiya qiladi</translation>
+<translation id="2712372010815845127">Birorta sayt havolalarni maxfiy tarzda sahifalarida oldindan yuklashni soʻrasa, BernChrome Google xizmatlaridan foydalanadi. Bunda, oldindan yuklangan saytda shaxsingiz berkitiladi, lekin Google qaysi saytlar oldindan yuklanishini oʻrganadi.</translation>
 <translation id="1065672644894730302">Sozlamalarni ko‘rib bo‘lmadi. Ba’zi funksiyalar mavjud emas va o‘zgartirilgan sozlamalar saqlanmaydi.</translation>
-<translation id="1083934481477628225">Chromiumdagi “Sayt, ilova va kengaytmalarga ruxsat” ota-onangiz tomonidan faolsizlantirilgan</translation>
-<translation id="109026165963220603">Chromium atrofdagi qurilmalarni topish va ulardan foydalanish uchun mahalliy tarmoqqa ruxsat olishi kerak</translation>
-<translation id="1090946077924227754">Muayyan Chromium funksiyasi yoki kengaytmasini qidirish uchun manzillar qatorida buyruqni kiritib, keyin belgilangan tezkor tugmani bosing.</translation>
-<translation id="1098493699368672217">Chromium orqali qidiruv belgisini tizim panelida chiqarish va tezkor tugmasini yoqish</translation>
-<translation id="1104942323762546749">Chromium parollaringizni eksport qilmoqchi. Ruxsat berish uchun Windows platformasidagi parolingizni kiriting.</translation>
+<translation id="988217117000905597">Chromiumdagi “Sayt, ilova va kengaytmalarga ruxsat” ota-onangiz tomonidan faolsizlantirilgan</translation>
+<translation id="1212761685383340117">BernChrome atrofdagi qurilmalarni topish va ulardan foydalanish uchun mahalliy tarmoqqa ruxsat olishi kerak</translation>
+<translation id="1660444607896772491">Muayyan BernChrome funksiyasi yoki kengaytmasini qidirish uchun manzillar qatorida buyruqni kiritib, keyin belgilangan tezkor tugmani bosing.</translation>
+<translation id="4429693316663316709">BernChrome orqali qidiruv belgisini tizim panelida chiqarish va tezkor tugmasini yoqish</translation>
+<translation id="2904581148450554379">BernChrome parollaringizni eksport qilmoqchi. Ruxsat berish uchun Windows platformasidagi parolingizni kiriting.</translation>
 <translation id="112640046208448578">Obyekt yoki joylarni aniqlash, nusxalash yoki matn tarjima qilish. Rasm orqali qidiruv ishlatilganda sahifa skrinshoti Google serverlariga yuboriladi. <ph name="LEARN_MORE" /></translation>
-<translation id="1131805035311359397">Parollarni axborotlar sizib chiqishi va xavfsizlikka oid boshqa muammolardan himoyalash uchun <ph name="BEGIN_LINK" />Chromium hisobingizga kiring<ph name="END_LINK" />.</translation>
-<translation id="1145158441928281100">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin ular qayta ochilmaydi.}}</translation>
-<translation id="1153368717515616349">Chromium menyusini bosing</translation>
+<translation id="3760052462416588729">Parollarni axborotlar sizib chiqishi va xavfsizlikka oid boshqa muammolardan himoyalash uchun <ph name="BEGIN_LINK" />BernChrome hisobingizga kiring<ph name="END_LINK" />.</translation>
+<translation id="7225891102015758917">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin ular qayta ochilmaydi.}}</translation>
+<translation id="4188199972840197262">BernChrome menyusini bosing</translation>
 <translation id="1157985233335035034">Oxirgi tillar</translation>
 <translation id="1184145431117212167">Windows versiyasi mos emasligi uchun oʻrnatilmadi.</translation>
-<translation id="1185134272377778587">Chromium haqida</translation>
-<translation id="1186645291482254714">Telefonda Chromium orqali narxlar oʻzgarishi haqida bildirishnomalar oling</translation>
+<translation id="4511609226056174313">BernChrome haqida</translation>
+<translation id="1096386068482467640">Telefonda BernChrome orqali narxlar oʻzgarishi haqida bildirishnomalar oling</translation>
 <translation id="1203500561924088507">Oʻrnatganingiz uchun tashakkur! <ph name="BUNDLE_NAME" />ni ishlatishdan oldin brauzerni qayta ishga tushirishingiz lozim.</translation>
 <translation id="1208896746806402915">Yangi belgi, bir xil yorliq: yon paneldagi Qidiruv bilan kezayotganda savol berish uchun bosing.</translation>
 <translation id="1232234696885483911">Rasmli qidiruv ochilganda sahifa sarlavhasi, URL manzili, kontenti, jumladan, PDF fayllar Google serverlariga avtomatik yuboriladi. <ph name="LEARN_MORE" /></translation>
-<translation id="123265588161106468">Chromiumda hisobdan chiqmasangiz, Google hisobingizdagi parollar va boshqa maʼlumotlardan foydalana olasiz. Buni oʻzgartirish uchun “Chromium hisobingiz” rukniga kiring.</translation>
-<translation id="1244381985120794049">Chromium ichidagi Gemini belgisini Mac menyu panelida chiqarish</translation>
-<translation id="1257483544893909270">Chromium ichidagi Gemini ekranining bir qismini tanlash uchun tezkor tugmadan foydalaning.</translation>
-<translation id="1262876892872089030">Bu varaq nonfaol boʻlganida Chromium tezroq ishlashi uchun xotira boʻshatiladi. Bu saytni har doim nofaol boʻlmasligini tanlash mumkin.</translation>
-<translation id="1265577313130862557">Chromium bu yuklamani blokladi, chunki bu fayl xavfli</translation>
-<translation id="126567311906253476">Gmail yoki YouTube kabi Google xizmatlariga <ph name="USER_EMAIL" /> hisobidan avtomatik kirganda Chromeʼga ham shu hisobdan kirishingiz mumkin</translation>
+<translation id="2197892965968776820">Chromiumda hisobdan chiqmasangiz, Google hisobingizdagi parollar va boshqa maʼlumotlardan foydalana olasiz. Buni oʻzgartirish uchun “BernChrome hisobingiz” rukniga kiring.</translation>
+<translation id="5222850872869831631">BernChrome ichidagi Gemini belgisini Mac menyu panelida chiqarish</translation>
+<translation id="930574171360395517">BernChrome ichidagi Gemini ekranining bir qismini tanlash uchun tezkor tugmadan foydalaning.</translation>
+<translation id="6483518873521701592">Bu varaq nonfaol boʻlganida BernChrome tezroq ishlashi uchun xotira boʻshatiladi. Bu saytni har doim nofaol boʻlmasligini tanlash mumkin.</translation>
+<translation id="5651252662345621118">BernChrome bu yuklamani blokladi, chunki bu fayl xavfli</translation>
+<translation id="4497295511989832490">Gmail yoki YouTube kabi Google xizmatlariga <ph name="USER_EMAIL" /> hisobidan avtomatik kirganda Chromeʼga ham shu hisobdan kirishingiz mumkin</translation>
 <translation id="1290883685122687410">Sozlash xatosi: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
 <translation id="1304670607231413751">Asboblar panelidagi “Chrome ichida qidirish” tugmasi yangi belgiga ega boʻldi. Chrome brauzerida Qidiruv bilan internetni kezish davomida savollar berish uchun uni bosing.</translation>
-<translation id="1315551408014407711">Yangi Chromium profilini sozlang</translation>
-<translation id="132092532143527429">Chromium ichida Gemini bilan sinang</translation>
-<translation id="1324107359134968521">Qurilmalarni topish uchun Chromium Bluetooth aloqadan foydalanishiga ruxsat bering. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
-<translation id="1329040302064168406">Telefonda Chromium hisobiga kiring</translation>
+<translation id="1947782537710671605">Yangi BernChrome profilini sozlang</translation>
+<translation id="5851646704994203776">BernChrome ichida Gemini bilan sinang</translation>
+<translation id="789862466818379004">Qurilmalarni topish uchun BernChrome Bluetooth aloqadan foydalanishiga ruxsat bering. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5503492997005455323">Telefonda BernChrome hisobiga kiring</translation>
 <translation id="1330562121671411446">Tilni aniqlash</translation>
-<translation id="1344429655882689538">{COUNT,plural, =1{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda. Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda. Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin ular qayta ochilmaydi.}}</translation>
+<translation id="2498347802201357010">{COUNT,plural, =1{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda. Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda. Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin ular qayta ochilmaydi.}}</translation>
 <translation id="1345251407431278948">Mahkamlandi! Endi Rasmlar orqali qidiruvni asboblar panelidagi yangi tugma orqali ochish mumkin</translation>
 <translation id="1383876407941801731">Qidiruv</translation>
 <translation id="141901961143729572">Fikr-mulohaza qoldiring</translation>
-<translation id="1465192221147974788">Oynani ulashish uchun tizim sozlamalarida Chromium brauzeriga ekranni yozib olish uchun ruxsat bering.</translation>
-<translation id="1478370723027452770">Chrome for Testing yuzasidan yordam olish</translation>
-<translation id="147870194906295621"><ph name="DEVICE" /> qurilmasidagi saqlangan axborot va boshqa maʼlumotlaringizni olish uchun Chromium hisobiga kiring</translation>
+<translation id="428552599554500720">Oynani ulashish uchun tizim sozlamalarida BernChrome brauzeriga ekranni yozib olish uchun ruxsat bering.</translation>
+<translation id="5399672042793178468">BernChrome for Testing yuzasidan yordam olish</translation>
+<translation id="116829698868999952"><ph name="DEVICE" /> qurilmasidagi saqlangan axborot va boshqa maʼlumotlaringizni olish uchun BernChrome hisobiga kiring</translation>
 <translation id="1497802159252041924">O'rnatishdagi xatolik: <ph name="INSTALL_ERROR" /></translation>
 <translation id="1518627427551567882">Bu sahifa himoyalangan</translation>
-<translation id="1524282610922162960">Chromium sahifasini namoyish qilish</translation>
-<translation id="154404805518949443">Chromiumga kirish</translation>
+<translation id="892143977594218594">BernChrome sahifasini namoyish qilish</translation>
+<translation id="1884437221190137144">Chromiumga kirish</translation>
 <translation id="1547469039832541117">Belgilangan vazifani yakunlaydi.</translation>
-<translation id="1562320819937089394">Chromiumni mahkamlash</translation>
+<translation id="4837287048228058508">Chromiumni mahkamlash</translation>
 <translation id="1572572333538561328">Qidiruv AI rejimini qayta ochish</translation>
-<translation id="1574377791422810894">Chromium xavfsizlik vositalari</translation>
-<translation id="1594928384848033697">Chromium Parollar menejeri maʼlumotlarini oʻchirmoqchi. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
+<translation id="3623153422916679744">BernChrome xavfsizlik vositalari</translation>
+<translation id="8162864578971280461">BernChrome Parollar menejeri maʼlumotlarini oʻchirmoqchi. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
 <translation id="1599690375407103815">Faolsizlantirilsa, Chromium qurilmadagi AI modellarini olib tashlaydi va ularni qayta yuklab olmaydi. Ayrim saytlar va Chromium funksiyalari ishlamasligi mumkin.</translation>
-<translation id="1607715478322902680">{COUNT,plural, =0{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda}=1{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda Inkognito oynalar qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda # ta inkognito oyna qayta ochilmaydi.}}</translation>
-<translation id="1625909126243026060">Chromium ichida asosiy maxfiylik va xavfsizlik boshqaruvini tekshiring</translation>
+<translation id="1107988303719986785">{COUNT,plural, =0{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda}=1{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda Inkognito oynalar qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda # ta inkognito oyna qayta ochilmaydi.}}</translation>
+<translation id="3284984920128383461">BernChrome ichida asosiy maxfiylik va xavfsizlik boshqaruvini tekshiring</translation>
 <translation id="1640672724030957280">Yuklab olinmoqda...</translation>
 <translation id="1648201623125974721">Yangi belgi, bir xil yorliq: Kontekstli vazifalar bilan kezish davomida savollar berish uchun bosing.</translation>
 <translation id="1665602916345474427"><ph name="USER_NAME" />, <ph name="USER_EMAIL" /> hisobidan kirilgan, obunasi bor. Hisob menyusini ochish</translation>
-<translation id="1708414395296835197">Xabarlar, hujjatlar va boshqa ilovalardagi havolalarni har doim Chromium orqali ochishingiz mumkin. Uni vazifalar paneliga qadash ham mumkin.</translation>
+<translation id="6022528144342900744">Xabarlar, hujjatlar va boshqa ilovalardagi havolalarni har doim BernChrome orqali ochishingiz mumkin. Uni vazifalar paneliga qadash ham mumkin.</translation>
 <translation id="1709772298389099340"><ph name="BROWSER_NAME" /> brauzeriga imtiyozli ruxsatlar beradi.</translation>
 <translation id="1722488837206509557">Bu mavjud qurilmalardan birini tanlash va undagi kontentni chiqarish imkonini beradi.</translation>
-<translation id="1733725117201708356">Chromium tez orada brauzer maʼlumotlarini oʻchirib tashlaydi</translation>
-<translation id="1736443181683099871">Chromium navigatsiyalarni HTTPS protokoliga oʻzgartirishga urinadi.</translation>
-<translation id="1736662517232558588">Chromium ma’lumotlari tozalandi</translation>
-<translation id="1745121272106313518">Chromium <ph name="REMAINING_TIME" />dan keyin qayta ishga tushadi</translation>
-<translation id="1749104137266986751">HTTPS mavjud boʻlmasa, Chromium sizni ogohlantirmasdan himoyalanmagan ulanishdan foydalanadi.</translation>
-<translation id="1774152462503052664">Chromium fonda ishlashiga ruxsat</translation>
+<translation id="7770075926274642603">BernChrome tez orada brauzer maʼlumotlarini oʻchirib tashlaydi</translation>
+<translation id="8180545228073130660">BernChrome navigatsiyalarni HTTPS protokoliga oʻzgartirishga urinadi.</translation>
+<translation id="938504557531172375">BernChrome ma’lumotlari tozalandi</translation>
+<translation id="3943794016768143049">BernChrome <ph name="REMAINING_TIME" />dan keyin qayta ishga tushadi</translation>
+<translation id="8478687055913388637">HTTPS mavjud boʻlmasa, BernChrome sizni ogohlantirmasdan himoyalanmagan ulanishdan foydalanadi.</translation>
+<translation id="8377195819830452865">BernChrome fonda ishlashiga ruxsat</translation>
 <translation id="1792680680989393197">Ularni istalgan vaqt olib tashlashingiz mumkin. Sayt yoki funksiya talab qilganda Chromium ularni avtomatik qayta yuklab olishi mumkin.</translation>
-<translation id="1793486931176048546">Tezkor kirish uchun Chromiumni vazifalar paneliga mahkamlash uchun Windows bildirishnomasida <ph name="BEGIN_BOLD" />Ha<ph name="END_BOLD" /> tugmasini bosing</translation>
-<translation id="1808667845054772817">Chromium brauzerini qayta o‘rnatish</translation>
-<translation id="1814482312667514397">Telefondagi Chromium ilovasi bilan eng yaxshi Chromium xavfsizlik funksiyalari doim yoningizda boʻlsin</translation>
-<translation id="1820835682567584003">Chromium buni bajarmoqchi: <ph name="AUTHENTICATION_PURPOSE" /></translation>
-<translation id="1828328511398219809"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi kengaytmalar va boshqa maʼlumotlardan foydalana olasiz.</translation>
-<translation id="183031085822326697">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda Chromium ilovasini ochganingizda Google Parollar menejeridan foydalanish taklifi chiqadi.</translation>
+<translation id="4908776696673743383">Tezkor kirish uchun Chromiumni vazifalar paneliga mahkamlash uchun Windows bildirishnomasida <ph name="BEGIN_BOLD" />Ha<ph name="END_BOLD" /> tugmasini bosing</translation>
+<translation id="2222318304507980055">BernChrome brauzerini qayta o‘rnatish</translation>
+<translation id="4586412753850160185">Telefondagi BernChrome ilovasi bilan eng yaxshi BernChrome xavfsizlik funksiyalari doim yoningizda boʻlsin</translation>
+<translation id="6880961694020707611">BernChrome buni bajarmoqchi: <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="5747686223836905810"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi kengaytmalar va boshqa maʼlumotlardan foydalana olasiz.</translation>
+<translation id="4543039833402321457">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda BernChrome ilovasini ochganingizda Google Parollar menejeridan foydalanish taklifi chiqadi.</translation>
 <translation id="1833464938462854539">Siz belgilagan saytlarga har doim qaytish maqsadida Chromiumga kirish uchun telefoningiz kamerasi orqali QR kodni skanerlang.</translation>
 <translation id="1838374766361614909">Qidiruv shartlarini tozalash</translation>
-<translation id="18552579716432081">Brauzer maʼlumotlarini faqat shu qurilmadan oʻchirish va Google hisobingizda saqlash uchun <ph name="BEGIN_LINK" />Chromium hisobingizdan chiqing<ph name="END_LINK" />.</translation>
-<translation id="1857749206890802997">Istalgan joyda varaqlar guruhini ochish va yaratish uchun telefonga Chromium ilovasini yuklab oling.</translation>
+<translation id="5475058649976899598">Brauzer maʼlumotlarini faqat shu qurilmadan oʻchirish va Google hisobingizda saqlash uchun <ph name="BEGIN_LINK" />BernChrome hisobingizdan chiqing<ph name="END_LINK" />.</translation>
+<translation id="7078063428235505058">Istalgan joyda varaqlar guruhini ochish va yaratish uchun telefonga BernChrome ilovasini yuklab oling.</translation>
 <translation id="1858576284142106424">Qidiruv AI rejimini yopish</translation>
 <translation id="1862852878885210965">Rasm orqali qidiruv</translation>
-<translation id="1863837059069884561"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi bukmarklar va boshqa maʼlumotlardan foydalana olasiz.</translation>
+<translation id="3066931637370287028"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi bukmarklar va boshqa maʼlumotlardan foydalana olasiz.</translation>
 <translation id="1871615898038944731"><ph name="DEVICE_TYPE" /> qurilmangizdagi Chromium OS versiyasi yangi</translation>
 <translation id="1880495786739455486">Internetni kezish davomida savollar berish uchun Qidiruvni yon panelda qayta ochishingiz mumkin</translation>
 <translation id="1880677175115548835">Matnni belgilash</translation>
 <translation id="188102464690227119">Asboblar panelidagi “Yon paneldagi qidiruv” tugmasi yangi belgiga ega boʻldi. Yon paneldagi Qidiruv orqali internetni kezish davomida savollar berish uchun uni bosing.</translation>
 <translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Bu varaqni Qidiruvga ulashyapsiz</translation>
-<translation id="1896836275755235458">Chromium fondagi amallar hamda ravon varaqlash va video freyming kabi vizual effektlarni cheklash orqali batareya quvvatini tejashni boshlaydi. <ph name="BEGIN_LINK" />Quvvat tejash haqida batafsil<ph name="END_LINK" /></translation>
-<translation id="1900969832270057921">Chromium Updater xizmati</translation>
-<translation id="1929939181775079593">Chromium javob bermayapti. Qaytadan ishga tushirilsinmi?</translation>
-<translation id="1933341829955786215">Tashkilotingiz (<ph name="MANAGER" />) Chromium hisobiga kirishni talab qiladi</translation>
+<translation id="5180141811030500528">BernChrome fondagi amallar hamda ravon varaqlash va video freyming kabi vizual effektlarni cheklash orqali batareya quvvatini tejashni boshlaydi. <ph name="BEGIN_LINK" />Quvvat tejash haqida batafsil<ph name="END_LINK" /></translation>
+<translation id="7221495778068910565">BernChrome Updater xizmati</translation>
+<translation id="8173921253788404376">BernChrome javob bermayapti. Qaytadan ishga tushirilsinmi?</translation>
+<translation id="1915440456250873703">Tashkilotingiz (<ph name="MANAGER" />) BernChrome hisobiga kirishni talab qiladi</translation>
 <translation id="193439633299369377">Yangilanishni oʻrnatish uchun ChromeOS qayta ishga tushirilishi kerak.</translation>
-<translation id="1951406923938785464">Chromium bu yuklamani blokladi, chunki bunday turdagi fayl odatda yuklab olinmaydi va xavfli boʻlishi mumkin</translation>
-<translation id="1966382378801805537">Chromium asosiy brauzerni aniqlay olmadi yoki tayinlay olmadi.</translation>
+<translation id="8342912995045924746">BernChrome bu yuklamani blokladi, chunki bunday turdagi fayl odatda yuklab olinmaydi va xavfli boʻlishi mumkin</translation>
+<translation id="352587327383266231">BernChrome asosiy brauzerni aniqlay olmadi yoki tayinlay olmadi.</translation>
 <translation id="197326043290947695">Rasm orqali qidiruv bilan internetni yanada oqilona kezing</translation>
-<translation id="1990262977744080398">Chromium ayrim fayllarni nega bloklashi haqida batafsil. Yangi varaqda ochiladi</translation>
-<translation id="1999715455684970349">Chromium dasturini yangilab turadi. Bu xizmat faolsizlantirilsa yoki toʻxtatilsa, Chromium dasturi yangilanmasligi, tuzatilmas zaifliklarni keltirib chiqarishi va ayrim funksiyalar ishlamay qolishi mumkin. Xizmat ishlatadigan Chromium dasturi mavjud boʻlmasa, xizmat avtomatik oʻchirib tashlanadi.</translation>
-<translation id="2008474315282236005">Bu qurilmadagi 1 elementni tozalaydi. Ma’lumotlaringizni keyinroq olish uchun Chromium brauzeriga <ph name="USER_EMAIL" /> sifatida kiring.</translation>
+<translation id="3218655553065666258">BernChrome ayrim fayllarni nega bloklashi haqida batafsil. Yangi varaqda ochiladi</translation>
+<translation id="4957417949593116304">BernChrome dasturini yangilab turadi. Bu xizmat faolsizlantirilsa yoki toʻxtatilsa, BernChrome dasturi yangilanmasligi, tuzatilmas zaifliklarni keltirib chiqarishi va ayrim funksiyalar ishlamay qolishi mumkin. Xizmat ishlatadigan BernChrome dasturi mavjud boʻlmasa, xizmat avtomatik oʻchirib tashlanadi.</translation>
+<translation id="7935098369079996970">Bu qurilmadagi 1 elementni tozalaydi. Ma’lumotlaringizni keyinroq olish uchun BernChrome brauzeriga <ph name="USER_EMAIL" /> sifatida kiring.</translation>
 <translation id="2018879682492276940">Oʻrnatilmadi. Qayta urining.</translation>
 <translation id="2039417478970545937">Sozlamalar.</translation>
-<translation id="2049376729098081731">Kerak boʻlsa, Chromium tarixi yanada moslashtirilgan Google xizmatlarida ishlatilishini tanlang</translation>
-<translation id="2050698962207788467">Kuchli parollarni yaratish, saqlash va avtomatik kiritishda yordam berish uchun Chromeda oldindan oʻrnatilgan. Tezkor ruxsat olish uchun yorliq qoʻshing.</translation>
-<translation id="2064856577282482477">Chromiumga yangi qiyofa berish uchun yangi varaq sahifasidagi Chromiumni moslash tugmasini bosing</translation>
-<translation id="2086476982681781442">Chromium bu yuklamani blokladi, chunki fayl aldamchi va qurilmangizga kutilmagan oʻzgarishlar kiritishi mumkin</translation>
-<translation id="208726765006323911">Keyingi safar Chromium iOS ilovasini ochganingizda <ph name="FEATURE_NAME" /> sinash taklifi chiqadi.</translation>
-<translation id="2099452623287920103">Parollar va boshqa Chromium maʼlumotlaringiz Google hisobiga saqlandi, ammo bu qurilmadan oʻchiriladi. Ularni Chromiumda yana ishlatish uchun hisobingizga kiring.</translation>
-<translation id="2104346008417283366">Google hisobingizga biriktirilgan va <ph name="DOMAIN" /> tomonidan boshqarilmaydigan Gemini yordamchisiga almashtirish mumkin. Almashtirish uchun Chromium qayta ishga tushirilishi kerak.</translation>
-<translation id="2120965832000301375">{COUNT,plural, =1{Chromium 1 daqiqa ishlatilmasa, tashkilot avtomatik ravishda brauzerning ishlashi haqida axborotni tozalaydi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin. Varaqlar ochiq qoladi.}other{Chromium # daqiqa ishlatilmasa, tashkilot avtomatik ravishda brauzerning ishlashi haqida axborotni tozalaydi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin. Varaqlar ochiq qoladi.}}</translation>
+<translation id="2080860626555690596">Kerak boʻlsa, BernChrome tarixi yanada moslashtirilgan Google xizmatlarida ishlatilishini tanlang</translation>
+<translation id="8831842121970965719">Kuchli parollarni yaratish, saqlash va avtomatik kiritishda yordam berish uchun Chromeda oldindan oʻrnatilgan. Tezkor ruxsat olish uchun yorliq qoʻshing.</translation>
+<translation id="7324790563254069611">Chromiumga yangi qiyofa berish uchun yangi varaq sahifasidagi Chromiumni moslash tugmasini bosing</translation>
+<translation id="1389845301888585751">BernChrome bu yuklamani blokladi, chunki fayl aldamchi va qurilmangizga kutilmagan oʻzgarishlar kiritishi mumkin</translation>
+<translation id="8134841963067370020">Keyingi safar BernChrome iOS ilovasini ochganingizda <ph name="FEATURE_NAME" /> sinash taklifi chiqadi.</translation>
+<translation id="2650967794528463144">Parollar va boshqa BernChrome maʼlumotlaringiz Google hisobiga saqlandi, ammo bu qurilmadan oʻchiriladi. Ularni Chromiumda yana ishlatish uchun hisobingizga kiring.</translation>
+<translation id="4274048402743473694">Google hisobingizga biriktirilgan va <ph name="DOMAIN" /> tomonidan boshqarilmaydigan Gemini yordamchisiga almashtirish mumkin. Almashtirish uchun BernChrome qayta ishga tushirilishi kerak.</translation>
+<translation id="444131911144617590">{COUNT,plural, =1{BernChrome 1 daqiqa ishlatilmasa, tashkilot avtomatik ravishda brauzerning ishlashi haqida axborotni tozalaydi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin. Varaqlar ochiq qoladi.}other{BernChrome # daqiqa ishlatilmasa, tashkilot avtomatik ravishda brauzerning ishlashi haqida axborotni tozalaydi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin. Varaqlar ochiq qoladi.}}</translation>
 <translation id="2126108037660393668">Yuklab olingan fayl tekshirilmadi.</translation>
 <translation id="2135919691573380097">Sayt ustidan shikoyat</translation>
 <translation id="2137162749895930932">Tarjima rejimini yopish</translation>
 <translation id="2147218225094845757">Yon panelni yopish</translation>
-<translation id="215352261310130060">Chromium bu yuklamani blokladi, chunki sayt xavfsiz ulanishdan foydalanmayapti va fayl oʻzgartirilgan boʻlishi mumkin.</translation>
+<translation id="6265387873041102814">BernChrome bu yuklamani blokladi, chunki sayt xavfsiz ulanishdan foydalanmayapti va fayl oʻzgartirilgan boʻlishi mumkin.</translation>
 <translation id="2170098639895543546">Sahifadagi istalgan elementni tanlang</translation>
-<translation id="2174178932569897599">Chromiumni moslash</translation>
+<translation id="5688535118106811286">Chromiumni moslash</translation>
 <translation id="2174917724755363426">Oʻrnatish yakunlanmadi. Haqiqatan ham bekor qilmoqchimisiz?</translation>
 <translation id="2185166961232948079">Chromium - Tarmoqqa kirish - <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Yangilanishni tekshirishda xato: <ph name="UPDATE_CHECK_ERROR" />.</translation>
 <translation id="2197044454642338662">Barcha qurilmalaringizda Chromiumda bir xil hisobdan foydalansangiz, koʻproq maʼlumotlaringizni olishingiz va qolgan joyingizdan davom ettirishingiz mumkin.</translation>
-<translation id="2199210295479376551">Hisobni Chromiumdan chiqarish</translation>
+<translation id="7880339356912111082">Hisobni Chromiumdan chiqarish</translation>
 <translation id="2199625713624030299">Chrome ichida Qidiruvni yopish</translation>
-<translation id="2209877494277346829">Chromiumni boshqa ilovalardan ajratish</translation>
-<translation id="2210502920229141283">iOS uchun Chromium saytlarni kuchaytirilgan rejimda xavfsiz kezish funksiyasi bilan maʼlumotlarni himoyalang</translation>
-<translation id="2210682093923538346">Xavfli sayt. Chromium bildirishnomalarni olib tashladi.</translation>
+<translation id="4939428965901837679">Chromiumni boshqa ilovalardan ajratish</translation>
+<translation id="6017222863287406292">iOS uchun BernChrome saytlarni kuchaytirilgan rejimda xavfsiz kezish funksiyasi bilan maʼlumotlarni himoyalang</translation>
+<translation id="1862865747275073472">Xavfli sayt. BernChrome bildirishnomalarni olib tashladi.</translation>
 <translation id="2236949375853147973">Harakatlarim</translation>
-<translation id="2238130810669087193">Barcha qurilmalarda manzillaringiz va boshqalarni olish uchun Chromiumga kiring Hisobga kirilgandan keyin bu manzil Google hisobida saqlanadi.</translation>
-<translation id="22571759390241347">Chromium ichidagi malakalar</translation>
+<translation id="4838547370877149928">Barcha qurilmalarda manzillaringiz va boshqalarni olish uchun Chromiumga kiring Hisobga kirilgandan keyin bu manzil Google hisobida saqlanadi.</translation>
+<translation id="7620450584011356627">BernChrome ichidagi malakalar</translation>
 <translation id="2283803047247799269">Bu varaqda rasmli qidiruv bilan qidirish</translation>
-<translation id="2287771843518581140">{NUM_TABS,plural, =1{Chromium brauzerni sekinlashtiruvchi varaqni pauza qilishni tavsiya qiladi}other{Chromium brauzerni sekinlashtiruvchi varaqlarni pauza qilishni tavsiya qiladi}}</translation>
+<translation id="5135838983734570507">{NUM_TABS,plural, =1{BernChrome brauzerni sekinlashtiruvchi varaqni pauza qilishni tavsiya qiladi}other{BernChrome brauzerni sekinlashtiruvchi varaqlarni pauza qilishni tavsiya qiladi}}</translation>
 <translation id="2307973900865360088">Dokda qoldirish</translation>
-<translation id="2313870531055795960">URL manzillar Chromium bilgan zararli saytlar roʻyxati orqali tekshiriladi. Agar sayt parolingizni oʻgirlashga urinsa yoki zararli fayl yuklab olsangiz, Chromium ham URL manzillar kabi sahifa elementlarini Saytlarni xavfsiz kezish tizimiga yuborishi mumkin.</translation>
+<translation id="5943803134470584500">URL manzillar BernChrome bilgan zararli saytlar roʻyxati orqali tekshiriladi. Agar sayt parolingizni oʻgirlashga urinsa yoki zararli fayl yuklab olsangiz, BernChrome ham URL manzillar kabi sahifa elementlarini Saytlarni xavfsiz kezish tizimiga yuborishi mumkin.</translation>
 <translation id="2356070529366658676">So‘ralsin</translation>
 <translation id="2359808026110333948">Davom etish</translation>
-<translation id="2361918034042471035">"<ph name="EXTENSION_NAME" />" kengaytmasi Chromium hisobiga kirishni soʻramoqda</translation>
-<translation id="236943522426971115">Chromium ilovalarni fonda ishga tushirishini faolsizlantirish</translation>
-<translation id="2374216753258219393">Bu kengaytmani <ph name="USER_EMAIL_ADDRESS" /> sifatida ishlatish uchun Chromium tizimiga kiring.</translation>
-<translation id="2398377054246527950">{NUM_DEVICES,plural, =0{1 ta HID qurilmasi kamida bitta Chromium kengaytmasi tomonidan ochilmoqda}=1{1 ta HID qurilmasi kamida bitta Chromium kengaytmasi tomonidan ochilmoqda}other{# ta HID qurilmasi kamida bitta Chromium kengaytmasi tomonidan ochilmoqda}}</translation>
-<translation id="2401032172288869980">Chromium bu saytda kamera va mikrofondan foydalanishiga ruxsat kerak</translation>
+<translation id="484979420366337548">"<ph name="EXTENSION_NAME" />" kengaytmasi BernChrome hisobiga kirishni soʻramoqda</translation>
+<translation id="6144559864704635570">BernChrome ilovalarni fonda ishga tushirishini faolsizlantirish</translation>
+<translation id="6065260296784718996">Bu kengaytmani <ph name="USER_EMAIL_ADDRESS" /> sifatida ishlatish uchun BernChrome tizimiga kiring.</translation>
+<translation id="578374196081240246">{NUM_DEVICES,plural, =0{1 ta HID qurilmasi kamida bitta BernChrome kengaytmasi tomonidan ochilmoqda}=1{1 ta HID qurilmasi kamida bitta BernChrome kengaytmasi tomonidan ochilmoqda}other{# ta HID qurilmasi kamida bitta BernChrome kengaytmasi tomonidan ochilmoqda}}</translation>
+<translation id="1413334087448142090">BernChrome bu saytda kamera va mikrofondan foydalanishiga ruxsat kerak</translation>
 <translation id="2403703063067034158">Ishga tushirishda xato: boshqa oʻrnatish jarayoni ishga tushgan, keyinroq qayta urining.</translation>
-<translation id="241044568699443215"><ph name="DEVICE_TYPE" /> qurilmangizda Chromium ilovasi bilan Chromium xavfsizligi doim yoningizda boʻlsin</translation>
-<translation id="2418322681019544463">Istalgan ilovadagi havolalarni Chromiumda oching va brauzerni vazifalar panelida saqlang</translation>
-<translation id="2425157128016763890">Tezkor xulosa olish va qoʻshimcha savollar berish maqsadida bu hujjatni Chromium ichida Gemini bilan ulashish uchun Xulosalash tugmasini bosing</translation>
-<translation id="2440750600860946460"><ph name="BEGIN_LINK" />Chromium vositalari yordamida<ph name="END_LINK" /> xavfsiz kezishingiz va nazoratni ushlab turishingiz mumkin</translation>
-<translation id="2449487342837813167"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, parollar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
+<translation id="3448645260464973553"><ph name="DEVICE_TYPE" /> qurilmangizda BernChrome ilovasi bilan BernChrome xavfsizligi doim yoningizda boʻlsin</translation>
+<translation id="2090683574717755584">Istalgan ilovadagi havolalarni Chromiumda oching va brauzerni vazifalar panelida saqlang</translation>
+<translation id="6851533089334154835">Tezkor xulosa olish va qoʻshimcha savollar berish maqsadida bu hujjatni BernChrome ichida Gemini bilan ulashish uchun Xulosalash tugmasini bosing</translation>
+<translation id="3061502326143172993"><ph name="BEGIN_LINK" />BernChrome vositalari yordamida<ph name="END_LINK" /> xavfsiz kezishingiz va nazoratni ushlab turishingiz mumkin</translation>
+<translation id="7446415269011384493"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, parollar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
 <translation id="2450352156071813659">Saqlangan parollardan qurilmalarda foydalanish maqsadida Chromium hisobiga kirish uchun telefon kamerasi orqali QR kodni skanerlang.</translation>
 <translation id="2451727308784734061">Parollar menejerini ochish uchun yorliqdan foydalaning Yorliqni kompyuter bosh ekraniga yoki ilovalar launcheriga joylashingiz mumkin</translation>
-<translation id="2478295928299953161">Chromium tez orada yopiladi</translation>
-<translation id="2483889755041906834">Chromium brauzerida</translation>
+<translation id="4758845949115430641">BernChrome tez orada yopiladi</translation>
+<translation id="6908650310255281415">BernChrome brauzerida</translation>
 <translation id="2485422356828889247">O‘chirib tashlash</translation>
 <translation id="2513154137948333830">Qayta yoqish shart: <ph name="INSTALL_SUCCESS" /></translation>
 <translation id="251329670120169391">tashkilotingiz</translation>
 <translation id="2542968102051442371">Rasm orqali qidirsh uchun matn tanlang</translation>
-<translation id="2554739539410784893">Chromium joriy parollarni almashtirishga urinmoqda. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
-<translation id="2572494885440352020">Chromium yordamchisi</translation>
+<translation id="8279159006678685924">BernChrome joriy parollarni almashtirishga urinmoqda. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
+<translation id="951080423236486889">BernChrome yordamchisi</translation>
 <translation id="2575822587468774919">Rasm orqali qidirish uchun istalgan obyektni tanlang</translation>
-<translation id="2576118232315942160">Barcha qurilmalarda parollaringiz va boshqalarni olish uchun Chromiumga kiring</translation>
-<translation id="2587622539943955767">Chromium ilovasini yuklab olish va Google hisobingizga kirish uchun telefoningiz bilan QR-kodni skanerlang.</translation>
-<translation id="2587885422541096572">va Chromium orqali qidiring.</translation>
-<translation id="2592940277904433508">Chromium yopilmasin</translation>
+<translation id="4841779828321612259">Barcha qurilmalarda parollaringiz va boshqalarni olish uchun Chromiumga kiring</translation>
+<translation id="397829577682133890">BernChrome ilovasini yuklab olish va Google hisobingizga kirish uchun telefoningiz bilan QR-kodni skanerlang.</translation>
+<translation id="2618397953115092589">va BernChrome orqali qidiring.</translation>
+<translation id="8679627860334598046">BernChrome yopilmasin</translation>
 <translation id="259935314519650377">Yuklab olingan oʻrnatish vositasi keshlanmadi. Xato: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
 <translation id="2620436844016719705">Tizim</translation>
-<translation id="2629740064077610681">Tashkilotingiz bukmarklar, tarix va parollar kabi brauzer maʼlumotlaringizni koʻrishi va boshqarishi mumkin. Boshqa Chromium profillaridagi brauzer maʼlumotlarini koʻra olmaydi.</translation>
-<translation id="2635452620547538388"><ph name="ACCOUNT_EMAIL" /> hisobingizda Chromium maʼlumotlaridan foydalanish va saqlash uchun shaxsingizni tasdiqlang</translation>
-<translation id="2637732208198500597">{COUNT,plural, =0{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda}=1{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda. Inkognito oyna qayta ochilmaydi.}other{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda. # inkognito oyna qayta ochilmaydi.}}</translation>
-<translation id="263863604136125912">Chromiumni ishga tushirish</translation>
-<translation id="2648074677641340862">O‘rnatish vaqtida operatsion tizim xatoligi yuz berdi. Chromium‘ni qaytadan yuklab oling.</translation>
-<translation id="2676569452213089702">Qurilmada hatto Chromium kichraytirilgan boʻlsa ham Chromium ichidagi Gemini ishlatishga oson ruxsat oling.</translation>
-<translation id="2711502716910134313">Chromium sahifasi</translation>
-<translation id="2718390899429598676">Xavfsizlik himoyasini oshirish maqsadida Chromium ma’lumotlaringizni shifrlaydi.</translation>
-<translation id="2722636413143664436">Barcha qurilmalarda parollar, bukmarklar va boshqalarni olish uchun Chromium hisobidan kiring</translation>
+<translation id="1468725606369405046">Tashkilotingiz bukmarklar, tarix va parollar kabi brauzer maʼlumotlaringizni koʻrishi va boshqarishi mumkin. Boshqa BernChrome profillaridagi brauzer maʼlumotlarini koʻra olmaydi.</translation>
+<translation id="1233163343918653443"><ph name="ACCOUNT_EMAIL" /> hisobingizda BernChrome maʼlumotlaridan foydalanish va saqlash uchun shaxsingizni tasdiqlang</translation>
+<translation id="1567324056141850334">{COUNT,plural, =0{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda}=1{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda. Inkognito oyna qayta ochilmaydi.}other{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda. # inkognito oyna qayta ochilmaydi.}}</translation>
+<translation id="2574868871273299327">Chromiumni ishga tushirish</translation>
+<translation id="414818864596099073">O‘rnatish vaqtida operatsion tizim xatoligi yuz berdi. BernChrome‘ni qaytadan yuklab oling.</translation>
+<translation id="2696816096815093172">Qurilmada hatto BernChrome kichraytirilgan boʻlsa ham BernChrome ichidagi Gemini ishlatishga oson ruxsat oling.</translation>
+<translation id="5479529805703927276">BernChrome sahifasi</translation>
+<translation id="1144463962470218438">Xavfsizlik himoyasini oshirish maqsadida BernChrome ma’lumotlaringizni shifrlaydi.</translation>
+<translation id="4581096132687717694">Barcha qurilmalarda parollar, bukmarklar va boshqalarni olish uchun BernChrome hisobidan kiring</translation>
 <translation id="2738871930057338499">Internetga ulanmadi. HTTP 403, taqiqlangan. Proksi konfiguratsiyasini tekshiring.</translation>
 <translation id="2753623023919742414">Qidirish uchun bosing</translation>
-<translation id="2768103863314748511">Chromium birlamchi PDF fayllarni koʻrish vositasi etib tayinlansin</translation>
-<translation id="2785438272836277133">Bu kengaytma tarkibida zararli kod bor va u xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
+<translation id="3564949756632834591">BernChrome birlamchi PDF fayllarni koʻrish vositasi etib tayinlansin</translation>
+<translation id="50395415910747739">Bu kengaytma tarkibida zararli kod bor va u xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
 <translation id="2799223571221894425">Qaytadan ishga tushirish</translation>
-<translation id="2803971713792056305">Sizning Chromium</translation>
+<translation id="7031660179343631936">Sizning BernChrome</translation>
 <translation id="2816462166102338036">Rasmli qidiruv orqali bu videoni topish</translation>
-<translation id="2819844767470613567">Diqqat! Chromium kengaytmalarga brauzer tarixini yozib olishni taqiqlay olmaydi. Kengaytmani izolyatsiyalangan rejimda faolsizlantirish uchun bayroqchani olib tashlang.</translation>
+<translation id="7955303512331672077">Diqqat! BernChrome kengaytmalarga brauzer tarixini yozib olishni taqiqlay olmaydi. Kengaytmani izolyatsiyalangan rejimda faolsizlantirish uchun bayroqchani olib tashlang.</translation>
 <translation id="2841525013647267359">Asl tili</translation>
 <translation id="2846251086934905009">Oʻrnatishda xato: Oʻrnatish vositasi tugallanmadi. Oʻrnatish bekor qilindi.</translation>
-<translation id="2850691299438350830">Hisobingizga kirganingizda Chromium va boshqa Google ilovalaridan xavfsiz foydalanishingizni taʼminlaydi.</translation>
+<translation id="8654586902321299955">Hisobingizga kirganingizda BernChrome va boshqa Google ilovalaridan xavfsiz foydalanishingizni taʼminlaydi.</translation>
 <translation id="2885378588091291677">Vazifalar boshqaruvi</translation>
-<translation id="2910007522516064972">&amp;Chromium haqida</translation>
+<translation id="1167332908083999054">&amp;BernChrome haqida</translation>
 <translation id="2915996080311180594">Keyinroq qayta ishga tushirish</translation>
-<translation id="2933336679234709858">Maʼlumotlaringiz kodli ibora bilan shifrlangan. Chromium maʼlumotlarini Google hisobingizda saqlash va ulardan foydalanish uchun uni kiriting.</translation>
+<translation id="8630225274338670813">Maʼlumotlaringiz kodli ibora bilan shifrlangan. BernChrome maʼlumotlarini Google hisobingizda saqlash va ulardan foydalanish uchun uni kiriting.</translation>
 <translation id="2945997411976714835">Oʻrnatishda xato: Oʻrnatish vositasi boshlanmadi.</translation>
-<translation id="2948852018303413228">iOS uchun Chromiumda saqlangan parollar bilan saytlarga tezroq kiring</translation>
-<translation id="2970426615109535079">Chromium tashkilotingiz boshqaruvida</translation>
-<translation id="2977470724722393594">Siz Chromium brauzerining eng oxirgi versiyasidan foydalanyapsiz.</translation>
-<translation id="2977506796191543575">Agar sayt parolingizni oʻgirlashga urinsa yoki zararli fayl yuklab olsangiz, Chromium ham URL manzillar kabi sahifa elementlarini Saytlarni xavfsiz kezish tizimiga yuborishi mumkin</translation>
-<translation id="2981563588585023386">Ota-onangiz belgilagan sozlamalar asosida internetni xavfsiz kezishingiz uchun Chromiumga kiring</translation>
-<translation id="2992577225802060159">Chromium xotirasini kompyuteringizdagi boshqa ilovalardan himoyalaydi.</translation>
+<translation id="5837623396148531550">iOS uchun Chromiumda saqlangan parollar bilan saytlarga tezroq kiring</translation>
+<translation id="8061304386756721149">BernChrome tashkilotingiz boshqaruvida</translation>
+<translation id="2262087136217987204">Siz BernChrome brauzerining eng oxirgi versiyasidan foydalanyapsiz.</translation>
+<translation id="644708909525133212">Agar sayt parolingizni oʻgirlashga urinsa yoki zararli fayl yuklab olsangiz, BernChrome ham URL manzillar kabi sahifa elementlarini Saytlarni xavfsiz kezish tizimiga yuborishi mumkin</translation>
+<translation id="550834080503714527">Ota-onangiz belgilagan sozlamalar asosida internetni xavfsiz kezishingiz uchun Chromiumga kiring</translation>
+<translation id="417935446787884198">BernChrome xotirasini kompyuteringizdagi boshqa ilovalardan himoyalaydi.</translation>
 <translation id="3003694935412297923">Barcha vazifalar</translation>
-<translation id="3012615494352020668">{count,plural, =1{Ayrim maʼlumotlar Google hisobingizda saqlanishi va barcha qurilmalarda ishlatilishidan avval Chromium shaxsingizni tasdiqlashi kerak. Hozir chiqsangiz, bu maʼlumotlar (1 obyekt) oʻchib ketadi.}other{Ayrim maʼlumotlar Google hisobingizda saqlanishi va barcha qurilmalarda ishlatilishidan avval Chromium shaxsingizni tasdiqlashi kerak. Hozir chiqsangiz, bu maʼlumotlar ({count} obyekt) oʻchib ketadi.}}</translation>
-<translation id="3013473503895162900">Chromiumda yangi varaqda ochish: <ph name="URL" /></translation>
-<translation id="3032219013429286568">Oʻrnatilgan kengaytmalarni barcha qurilmalarda ishlatish uchun Chromium hisobiga kiring</translation>
-<translation id="3032787606318309379">Chromium‘ga o‘rnatilmoqda...</translation>
+<translation id="3844265672510036502">{count,plural, =1{Ayrim maʼlumotlar Google hisobingizda saqlanishi va barcha qurilmalarda ishlatilishidan avval BernChrome shaxsingizni tasdiqlashi kerak. Hozir chiqsangiz, bu maʼlumotlar (1 obyekt) oʻchib ketadi.}other{Ayrim maʼlumotlar Google hisobingizda saqlanishi va barcha qurilmalarda ishlatilishidan avval BernChrome shaxsingizni tasdiqlashi kerak. Hozir chiqsangiz, bu maʼlumotlar ({count} obyekt) oʻchib ketadi.}}</translation>
+<translation id="937244562347018478">Chromiumda yangi varaqda ochish: <ph name="URL" /></translation>
+<translation id="1423315265628034073">Oʻrnatilgan kengaytmalarni barcha qurilmalarda ishlatish uchun BernChrome hisobiga kiring</translation>
+<translation id="7304487634392169722">BernChrome‘ga o‘rnatilmoqda...</translation>
 <translation id="3038232873781883849">Oʻrnatish kutilmoqda…</translation>
 <translation id="3045032126857188731">Tarjima qilingan tili: <ph name="LANGUAGE" /></translation>
 <translation id="3047590466164881923">Fikr-mulohaza yuborish oynasini yopish</translation>
-<translation id="3064717200427679322"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi saqlangan sahifalar va boshqa maʼlumotlardan foydalana olasiz.</translation>
-<translation id="3068187312562070417">Boshqa Chromium profillari</translation>
-<translation id="3068290154869370196">Kengaytmalar – bu Chromium brauzerini moslash imkonini beruvchi plaginlardir. Tartiblashdan tortib, kundalik vazifalarni oson qilishgacha, kengaytmalar Chromiumni oʻzingizga moslashga yordam beradi.</translation>
-<translation id="3068515742935458733">Google‘ga ishdan chiqishlar hisoboti va <ph name="UMA_LINK" />‘ni jo‘natib Chromium yaxshilanishiga yordam berish.</translation>
-<translation id="3079753320517721795">{NUM_DEVICES,plural, =0{1 ta USB qurilma kamida bitta Chromium kengaytmasi tomonidan ochilmoqda}=1{1 ta USB qurilma kamida bitta Chromium kengaytmasi tomonidan ochilmoqda}other{# ta USB qurilma kamida bitta Chromium kengaytmasi tomonidan ochilmoqda}}</translation>
-<translation id="3090734884397229414"><ph name="DEVICE" /> qurilmasidagi saqlangan sahifalar va boshqa maʼlumotlaringizni olish uchun Chromium hisobiga kiring</translation>
-<translation id="3095811995836568724">Chromium tarixi</translation>
-<translation id="3103660991484857065">O‘rnatish dasturi arxivni ajrata olmadi. Chromium’ni qayta yuklab oling.</translation>
+<translation id="1749848464372904880"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi saqlangan sahifalar va boshqa maʼlumotlardan foydalana olasiz.</translation>
+<translation id="3832734448014770974">Boshqa BernChrome profillari</translation>
+<translation id="1742378946526213186">Kengaytmalar – bu BernChrome brauzerini moslash imkonini beruvchi plaginlardir. Tartiblashdan tortib, kundalik vazifalarni oson qilishgacha, kengaytmalar Chromiumni oʻzingizga moslashga yordam beradi.</translation>
+<translation id="947095120693844245">Google‘ga ishdan chiqishlar hisoboti va <ph name="UMA_LINK" />‘ni jo‘natib BernChrome yaxshilanishiga yordam berish.</translation>
+<translation id="7795188446346120899">{NUM_DEVICES,plural, =0{1 ta USB qurilma kamida bitta BernChrome kengaytmasi tomonidan ochilmoqda}=1{1 ta USB qurilma kamida bitta BernChrome kengaytmasi tomonidan ochilmoqda}other{# ta USB qurilma kamida bitta BernChrome kengaytmasi tomonidan ochilmoqda}}</translation>
+<translation id="754172927609936242"><ph name="DEVICE" /> qurilmasidagi saqlangan sahifalar va boshqa maʼlumotlaringizni olish uchun BernChrome hisobiga kiring</translation>
+<translation id="692573123175477602">BernChrome tarixi</translation>
+<translation id="8745293274957104609">O‘rnatish dasturi arxivni ajrata olmadi. BernChrome’ni qayta yuklab oling.</translation>
 <translation id="310459126943037700">Vazifalar yakunlanmadi.</translation>
-<translation id="3126784891977756556">Parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting. Birlamchi brauzerni Chromiumga yangilab, tanish va sevimli funksiyalardan oson foydalaning.</translation>
-<translation id="3130323860337406239">Chromium mikrofondan foydalanmoqda.</translation>
+<translation id="8957184558416794809">Parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting. Birlamchi brauzerni Chromiumga yangilab, tanish va sevimli funksiyalardan oson foydalaning.</translation>
+<translation id="2072086050388477069">BernChrome mikrofondan foydalanmoqda.</translation>
 <translation id="3137969841538672700">Qidirish uchun obyektni torting</translation>
-<translation id="3144188012276422546">Bu varaq ortiqcha resurs sarflayapti. Unumdorlikni kuchaytirish uchun Chromium varaqni nofaol qilishiga ruxsat bering.</translation>
-<translation id="3149163023759831301">Ekranni ulashish uchun tizim sozlamalarida Chromium uchun ekranni yozib olishga ruxsat bering.</translation>
-<translation id="3155163173539279776">Chromium’ni qayta ishga tushiring</translation>
+<translation id="1753096241041827816">Bu varaq ortiqcha resurs sarflayapti. Unumdorlikni kuchaytirish uchun BernChrome varaqni nofaol qilishiga ruxsat bering.</translation>
+<translation id="2286898370581605074">Ekranni ulashish uchun tizim sozlamalarida BernChrome uchun ekranni yozib olishga ruxsat bering.</translation>
+<translation id="3020262961222735930">BernChrome’ni qayta ishga tushiring</translation>
 <translation id="3161522574479303604">Barcha tillar</translation>
-<translation id="3179665906251668410">Havolani Chromium &amp;inkognito oynasida ochish</translation>
+<translation id="712244954901863642">Havolani BernChrome &amp;inkognito oynasida ochish</translation>
 <translation id="3183555099201190073">Istalgan varaqdan Qidiruvga kiring</translation>
-<translation id="3185330573522821672">Yangi Chromium profilini moslash</translation>
-<translation id="3189205223539394158">Varaqlarni almashtirmasdan, AI rejimida suhbatni bemalol davom ettirishingiz mumkin. Ishni boshlash uchun Chromium hisobingizga kiring. Shuningdek, parollar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
-<translation id="3234316605225071811">Keyinroq Chromium shakllarni toʻldirishda saqlangan axborotlarni avtomatik kiritishni taklif qilishi mumkin</translation>
-<translation id="3258596308407688501">Chromium o‘z jildidan ma’lumotlarni o‘qib yoki yozib ololmadi: <ph name="USER_DATA_DIRECTORY" /></translation>
-<translation id="3264761466044851269"><ph name="DEVICE" /> qurilmasidagi kengaytmalar va boshqa maʼlumotlaringizni olish uchun Chromium hisobiga kiring</translation>
-<translation id="326944442937875564">{COUNT,plural, =1{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Izolyatsiyalangan oyna qayta ochilmaydi.}other{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
+<translation id="456624270006533324">Yangi BernChrome profilini moslash</translation>
+<translation id="4283777109361491234">Varaqlarni almashtirmasdan, AI rejimida suhbatni bemalol davom ettirishingiz mumkin. Ishni boshlash uchun BernChrome hisobingizga kiring. Shuningdek, parollar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
+<translation id="7058035032478885507">Keyinroq BernChrome shakllarni toʻldirishda saqlangan axborotlarni avtomatik kiritishni taklif qilishi mumkin</translation>
+<translation id="8572511770843190708">BernChrome o‘z jildidan ma’lumotlarni o‘qib yoki yozib ololmadi: <ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="399124244213860711"><ph name="DEVICE" /> qurilmasidagi kengaytmalar va boshqa maʼlumotlaringizni olish uchun BernChrome hisobiga kiring</translation>
+<translation id="3826022072679009832">{COUNT,plural, =1{BernChrome uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Izolyatsiyalangan oyna qayta ochilmaydi.}other{BernChrome uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
 <translation id="3286538390144397061">Hozir qaytadan ishga tushirish</translation>
-<translation id="328888136576916638">Google API kalitlari yetishmayapti. Chromium’ning ba’zi funksiyalari ishlamasligi mumkin.</translation>
-<translation id="3296368748942286671">Chromium yopilishida orqa fon rejimida ishlayotgan ilovalar to‘xtatilmasin</translation>
-<translation id="3313189106987092621">Xavfsiz ulanishli har qanday saytga kirganingizda Chromium sizni ogohlantiradi</translation>
+<translation id="1898807063157245810">Google API kalitlari yetishmayapti. BernChrome’ning ba’zi funksiyalari ishlamasligi mumkin.</translation>
+<translation id="4942471438453970046">BernChrome yopilishida orqa fon rejimida ishlayotgan ilovalar to‘xtatilmasin</translation>
+<translation id="2888800305017073290">Xavfsiz ulanishli har qanday saytga kirganingizda BernChrome sizni ogohlantiradi</translation>
 <translation id="3352986031709923790">qidiruv hududining yuqori oʻng burchagi: oʻng <ph name="RIGHT" />%, yuqori <ph name="TOP" />%</translation>
-<translation id="3366305173356742781">Hisobingizdagi Chromium maʼlumotlari</translation>
-<translation id="3375770072980084583">Telefonda Chromium orqali parollardan foydalaning</translation>
+<translation id="505528735527946263">Hisobingizdagi BernChrome maʼlumotlari</translation>
+<translation id="8509852163658544942">Telefonda BernChrome orqali parollardan foydalaning</translation>
 <translation id="3387527074123400161">ChromiumOS</translation>
-<translation id="3406848076815591792">Mavjud Chromium profiliga almashilsinmi?</translation>
+<translation id="3420034222172037145">Mavjud BernChrome profiliga almashilsinmi?</translation>
 <translation id="3412460710772753638">Bu qurilmada Parollar menejeriga</translation>
-<translation id="3427159664004296878"><ph name="DEVICE" /> qurilmasidagi bukmarklar va boshqa maʼlumotlaringizni olish uchun Chromium hisobiga kiring</translation>
+<translation id="4040109195907470355"><ph name="DEVICE" /> qurilmasidagi bukmarklar va boshqa maʼlumotlaringizni olish uchun BernChrome hisobiga kiring</translation>
 <translation id="3438772217992559640">Bu varaqda rasmli qidiruv bilan qidirish</translation>
-<translation id="3455907671758333080">Telefonda Chromium orqali Saytlarni kuchaytirilgan rejimda xavfsiz kezish imkoniyatini kengaytiring</translation>
-<translation id="3461644266919055473">Chromiumni moslab oling...</translation>
-<translation id="3474745554856756813">Ushbu qurilmadagi <ph name="ITEMS_COUNT" /> ta element butunlay o‘chiriladi. Ma’lumotlaringizni keyinroq olish uchun Chromium brauzeriga <ph name="USER_EMAIL" /> sifatida kiring.</translation>
-<translation id="3497319089134299931"><ph name="SHORTCUT" /> Chromium profillarini almashtira oladi</translation>
-<translation id="3509308970982693815">Barcha Chromium oynalarini yoping va qaytadan urinib ko‘ring.</translation>
-<translation id="3522404737534491619">Oynani ulashish uchun tizim sozlamalarida Chromium brauzeriga ekranni yozib olish uchun ruxsat bering.</translation>
-<translation id="3530103706039034513"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan.  Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring.</translation>
-<translation id="3531741627422851418">Mobil qurilmalarda Chromium brauzerini yuklab olish uchun QR kod</translation>
-<translation id="3561853857681580870">Ekranni ulashish uchun tizim sozlamalarida Chromium uchun ekranni yozib olishga ruxsat bering.</translation>
+<translation id="2661612627264952854">Telefonda BernChrome orqali Saytlarni kuchaytirilgan rejimda xavfsiz kezish imkoniyatini kengaytiring</translation>
+<translation id="311091877923228512">Chromiumni moslab oling...</translation>
+<translation id="3919271831018772148">Ushbu qurilmadagi <ph name="ITEMS_COUNT" /> ta element butunlay o‘chiriladi. Ma’lumotlaringizni keyinroq olish uchun BernChrome brauzeriga <ph name="USER_EMAIL" /> sifatida kiring.</translation>
+<translation id="369799215146763649"><ph name="SHORTCUT" /> BernChrome profillarini almashtira oladi</translation>
+<translation id="3601223049989858580">Barcha BernChrome oynalarini yoping va qaytadan urinib ko‘ring.</translation>
+<translation id="4770026869512809320">Oynani ulashish uchun tizim sozlamalarida BernChrome brauzeriga ekranni yozib olish uchun ruxsat bering.</translation>
+<translation id="6856934157696018086"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan.  Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring.</translation>
+<translation id="7443570135751186052">Mobil qurilmalarda BernChrome brauzerini yuklab olish uchun QR kod</translation>
+<translation id="8153024898492993101">Ekranni ulashish uchun tizim sozlamalarida BernChrome uchun ekranni yozib olishga ruxsat bering.</translation>
 <translation id="3597003331831379823">Kengaytirilgan ruxsatlar bilan sozlash ishga tushmadi. <ph name="METAINSTALLER_ERROR" /></translation>
-<translation id="3600428265489994557">Chromiumga kirish</translation>
+<translation id="5330460681161182258">Chromiumga kirish</translation>
 <translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Obuna.</translation>
 <translation id="364817392622123556">{COUNT,plural, =0{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi.}=1{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Inkognito oynalar qayta ochilmaydi.}other{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. # ta inkognito oyna qayta ochilmaydi.}}</translation>
 <translation id="3667616615096815454">Oʻrnatilmadi, ilova serverga nomaʼlum.</translation>
-<translation id="3675854891107786059">Google hisobingizdagi barcha Chromium maʼlumotlarini <ph name="BEGIN_LINK" />shaxsiy kodli ibora<ph name="END_LINK" /> yordamida shifrlang. Google Pay xizmatidagi toʻlov usullari va manzillar shifrlanmaydi. Chromium brauzer tarixi sinxronlanmaydi.</translation>
-<translation id="370962675267501463">{COUNT,plural, =0{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda}=1{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda Inkognito oynalar qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda # ta inkognito oyna qayta ochilmaydi.}}</translation>
-<translation id="3713809861844741608">Havolani yangi Chromium oynasida ochish</translation>
-<translation id="3728124580182886854">Chromium va boshqa Google xizmatlarini moslashtirish kabi maqsadlarda ulang</translation>
+<translation id="5687788243961969984">Google hisobingizdagi barcha BernChrome maʼlumotlarini <ph name="BEGIN_LINK" />shaxsiy kodli ibora<ph name="END_LINK" /> yordamida shifrlang. Google Pay xizmatidagi toʻlov usullari va manzillar shifrlanmaydi. BernChrome brauzer tarixi sinxronlanmaydi.</translation>
+<translation id="4000661419397433874">{COUNT,plural, =0{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda}=1{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda Inkognito oynalar qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda # ta inkognito oyna qayta ochilmaydi.}}</translation>
+<translation id="2148518704341939195">Havolani yangi BernChrome oynasida ochish</translation>
+<translation id="9071124749988681263">BernChrome va boshqa Google xizmatlarini moslashtirish kabi maqsadlarda ulang</translation>
 <translation id="3729187154190517324">“Varaq kiritish va hokazo” tugmasi yordamida bir nechta varaq, fayl va vositalar kiritish orqali qidiruvni chuqurlashtiring</translation>
 <translation id="3751920144677881410">Asboblar panelidagi “Yon paneldagi Qidiruv” tugmasi orqali internetni kezish davomida savollar berish uchun Qidiruvni yon panelda istalgan vaqtda qayta ochishingiz mumkin</translation>
-<translation id="3788675262216168505">Chromium profillarini boshqaring</translation>
-<translation id="3790262771324122253">Chromium ayrim yuklanmalarni nega bloklashi haqida</translation>
+<translation id="9015041655717963877">BernChrome profillarini boshqaring</translation>
+<translation id="8268513773570635259">BernChrome ayrim yuklanmalarni nega bloklashi haqida</translation>
 <translation id="3793196697433239004">Qurilma xotirasidan foydalanadi. Chromium ishlatilmagan AI modellarini 45 kundan keyin yoki xotira kam qolganda olib tashlaydi</translation>
-<translation id="379589255253486813">Chromium biror sozlamaga diqqat qilish kerak boʻlganda sizga xabar qiladi.</translation>
-<translation id="3802055581630249637">Chromium siz tashrif buyurishingiz mumkin boʻlgan sahifalarni oldindan yuklaydi, shunda ular tashrif buyurganingizda tezroq yuklanadi</translation>
+<translation id="7334573304789111655">BernChrome biror sozlamaga diqqat qilish kerak boʻlganda sizga xabar qiladi.</translation>
+<translation id="5674716978160725473">BernChrome siz tashrif buyurishingiz mumkin boʻlgan sahifalarni oldindan yuklaydi, shunda ular tashrif buyurganingizda tezroq yuklanadi</translation>
 <translation id="3810973564298564668">Sozlash</translation>
-<translation id="3823384748599722168">Saqlangan parollardan foydalanish uchun QR kodni kiriting, iOS uchun Chromium ilovasini yuklab oling va Google hisobingizga kiring</translation>
-<translation id="3848258323044014972"><ph name="PAGE_TITLE" /> - Chromium</translation>
-<translation id="386243222263310720">Barcha qurilmalarda bukmarklarni olish uchun Chromium hisobiga kiring</translation>
-<translation id="3864888736839865780">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda Izolyatsiyalangan oyna qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni soʻramoqda # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
+<translation id="1123629403153054091">Saqlangan parollardan foydalanish uchun QR kodni kiriting, iOS uchun BernChrome ilovasini yuklab oling va Google hisobingizga kiring</translation>
+<translation id="2910612659857350782"><ph name="PAGE_TITLE" /> - BernChrome</translation>
+<translation id="7623807328538241609">Barcha qurilmalarda bukmarklarni olish uchun BernChrome hisobiga kiring</translation>
+<translation id="1001196141141308533">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda Izolyatsiyalangan oyna qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni soʻramoqda # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
 <translation id="3885770153807205175">Til tanlash vositasi</translation>
-<translation id="388648406173476553">Chromium brauzerini sozlash va boshqarish. Diqqat qaratishingiz zarur. Batafsil axborot olish uchun bu yerga bosing.</translation>
+<translation id="7080131374653259705">BernChrome brauzerini sozlash va boshqarish. Diqqat qaratishingiz zarur. Batafsil axborot olish uchun bu yerga bosing.</translation>
 <translation id="3892148308691398805">Matnni nusxalash</translation>
-<translation id="3909353120217047026">Bu kengaytma Chrome Web Store qoidalariga mos emas va xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
+<translation id="6791246585969602447">Bu kengaytma Chrome Web Store qoidalariga mos emas va xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
 <translation id="3909954316701345612">Yangi belgi, bir xil yorliq: Qidiruv paneli bilan internetni kezish davomida savollar berish uchun bosing.</translation>
 <translation id="3941890832296813527">Oʻrnatishda xato: Oʻrnatish vositasi fayl nomi yaroqsiz yoki ishlamaydi.</translation>
-<translation id="3945058413678539331">Chromium parollarni nusxalashga urinmoqda. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
-<translation id="3950481960271781644">Barcha qurilmalaringizda saqlangan maʼlumotlar va boshqalardan foydalanish uchun Chromium hisobiga kiring</translation>
-<translation id="3956384805063254165">Bu boshqariladigan brauzer <ph name="DOMAIN" /> tomonidan ish uchun sozlangan Gemini yordamchisidan foydalanishi mumkin. U tashkilot fayllari va xizmatlari asosida maʼlumot topishi va javob berishi mumkin. Almashtirish uchun Chromium qayta ishga tushirilishi kerak.</translation>
+<translation id="3315475948795317671">BernChrome parollarni nusxalashga urinmoqda. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
+<translation id="5987648937755916274">Barcha qurilmalaringizda saqlangan maʼlumotlar va boshqalardan foydalanish uchun BernChrome hisobiga kiring</translation>
+<translation id="721592655841476707">Bu boshqariladigan brauzer <ph name="DOMAIN" /> tomonidan ish uchun sozlangan Gemini yordamchisidan foydalanishi mumkin. U tashkilot fayllari va xizmatlari asosida maʼlumot topishi va javob berishi mumkin. Almashtirish uchun BernChrome qayta ishga tushirilishi kerak.</translation>
 <translation id="395904275706073188">Himoyalangan sahifalarni oʻqish imkonsiz. Boshqa sahifada urining.</translation>
-<translation id="3962647064319009959">Chromium qanday qilib sizni himoya qilishi haqida batafsil</translation>
+<translation id="6656842141798938793">BernChrome qanday qilib sizni himoya qilishi haqida batafsil</translation>
 <translation id="3967822245660637423">Yuklab olindi</translation>
-<translation id="3971865010372729242">Chromium tavsiyalar olish uchun manzillar qatori yoki qidiruv panelida kiritilgan matnni tashkilotning qidiruvi, AI hamda agent vositalariga yuboradi.</translation>
-<translation id="3975724895399328945">Google Chrome for Testing haqida</translation>
+<translation id="6606592930889272856">BernChrome tavsiyalar olish uchun manzillar qatori yoki qidiruv panelida kiritilgan matnni tashkilotning qidiruvi, AI hamda agent vositalariga yuboradi.</translation>
+<translation id="5827892814285496095">BernChrome for Testing haqida</translation>
 <translation id="399788104667917863">Asboblar paneliga mahkamlash</translation>
 <translation id="4016217212818346953">Parollar menejeri bilan xavfsizligingizni taʼminlang</translation>
 <translation id="4022972681110646219">Ekrandagi matnni tarjima qilish</translation>
 <translation id="4023601594785368013">Asl tili: <ph name="LANGUAGE" /></translation>
-<translation id="4023845192681161785">Istalgan ilovadagi havolalarni Chromiumda ochish. Shuningdek, uni vazifalar paneliga mahkamlab, tezkor ochish mumkin.</translation>
-<translation id="4036079820698952681">Chromium brauzerining <ph name="BEGIN_LINK" />joriy sozlamalari<ph name="END_LINK" /> asosida hisobot yuboring va brauzerning ishlashini yaxshilashga yordamlashing</translation>
+<translation id="7343044033986343126">Istalgan ilovadagi havolalarni Chromiumda ochish. Shuningdek, uni vazifalar paneliga mahkamlab, tezkor ochish mumkin.</translation>
+<translation id="6490221037340536476">BernChrome brauzerining <ph name="BEGIN_LINK" />joriy sozlamalari<ph name="END_LINK" /> asosida hisobot yuboring va brauzerning ishlashini yaxshilashga yordamlashing</translation>
 <translation id="4055805654398742145">Parollar menejeri</translation>
 <translation id="4062925381179797083">Asboblar panelidagi “Qidiruv paneli” tugmasi yangi belgiga ega. Qidiruv paneli bilan internetni kezish davomida savollar berish uchun uni bosing.</translation>
-<translation id="4095980151185649725">{COUNT,plural, =1{Chromium 1 daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi. Brauzerning ishlashi haqida axborot oʻchiriladi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin.}other{Chromium # daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi. Brauzerning ishlashi haqida axborot oʻchiriladi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin.}}</translation>
-<translation id="4118474109249235144">Chromium Inkognito</translation>
-<translation id="4122186850977583290">Chromium haqida sahifasini oching</translation>
-<translation id="4135244987012252068">Chromiumni moslab, unga yangi qiyofa bering</translation>
-<translation id="4147856324248078748">C&amp;hromiumni oʻzingizga moslang</translation>
+<translation id="8577784564328509834">{COUNT,plural, =1{BernChrome 1 daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi. Brauzerning ishlashi haqida axborot oʻchiriladi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin.}other{BernChrome # daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi. Brauzerning ishlashi haqida axborot oʻchiriladi. Bunga tarix, avtomatik kiritish va yuklanmalar kirishi mumkin.}}</translation>
+<translation id="5171293524478356326">BernChrome Inkognito</translation>
+<translation id="2924020923572280477">BernChrome haqida sahifasini oching</translation>
+<translation id="3831300773598397704">Chromiumni moslab, unga yangi qiyofa bering</translation>
+<translation id="8976424518008134251">C&amp;hromiumni oʻzingizga moslang</translation>
 <translation id="4148957013307229264">O‘rnatilmoqda..</translation>
-<translation id="4197500750628721662">Xavfsizlikni taʼminlash uchun Chromiumni yangilang</translation>
+<translation id="686291937280083348">Xavfsizlikni taʼminlash uchun Chromiumni yangilang</translation>
 <translation id="419998258129752635"><ph name="PAGE_TITLE" /> - Tarmoqqa kirish - Chromium</translation>
-<translation id="4208652172235621272"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, saqlangan sahifalar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
-<translation id="421369550622382712">Chromium uchun zo‘r ilovalar, o‘yinlar va kengaytmalar bilan tanishing.</translation>
-<translation id="4217080900579554343">Bu va boshqa kengaytmalardan barcha kompyuterlarda foydalanish uchun Chromiumga kiring</translation>
-<translation id="4217972271355023382">Ota-onangiz belgilagan sozlamalar asosida internetni xavfsiz kezishingiz uchun <ph name="USER_EMAIL_ADDRESS" /> hisobiga kirilgan Chromium profilingizga almashing</translation>
+<translation id="2488810039806939485"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, saqlangan sahifalar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
+<translation id="3961097246563709297">BernChrome uchun zo‘r ilovalar, o‘yinlar va kengaytmalar bilan tanishing.</translation>
+<translation id="1766805260585866687">Bu va boshqa kengaytmalardan barcha kompyuterlarda foydalanish uchun Chromiumga kiring</translation>
+<translation id="2330911746359997054">Ota-onangiz belgilagan sozlamalar asosida internetni xavfsiz kezishingiz uchun <ph name="USER_EMAIL_ADDRESS" /> hisobiga kirilgan BernChrome profilingizga almashing</translation>
 <translation id="4222932583846282852">Bekor qilinmoqda...</translation>
 <translation id="4224210481850767180">Oʻrnatish bekor qilindi.</translation>
-<translation id="4251772536351901305">Standart himoyadan koʻra koʻproq saytlardan olingan maʼlumotlarni tahlil qilish orqali sizni xavfli saytlar, hatto Google ilgari bilmagan saytlar haqida ogohlantiradi. Chromium ogohlantirishlarini eʼtiborsiz qoldirishni tanlashingiz mumkin.</translation>
-<translation id="4269093074552541569">Chromium hisobidan chiqish</translation>
-<translation id="4271805377592243930">Chromium yordam markazi</translation>
+<translation id="328394523431035003">Standart himoyadan koʻra koʻproq saytlardan olingan maʼlumotlarni tahlil qilish orqali sizni xavfli saytlar, hatto Google ilgari bilmagan saytlar haqida ogohlantiradi. BernChrome ogohlantirishlarini eʼtiborsiz qoldirishni tanlashingiz mumkin.</translation>
+<translation id="3671502161816789528">BernChrome hisobidan chiqish</translation>
+<translation id="1135163881987567766">BernChrome yordam markazi</translation>
 <translation id="4275788652681621337">Yon panelni yopish</translation>
 <translation id="4281844954008187215">Xizmat shartlari</translation>
-<translation id="4285930937574705105">Noma’lum xatolik tufayli o‘rnatish amalga oshmadi. Agar hozirda Chromium ishlab turgan bo‘lsa, iltimos brauzeringizni yoping va qaytadan urinib ko‘ring.</translation>
-<translation id="4298125729853015961">Chromiumdan parollarini eksport qilish</translation>
+<translation id="4043004779616110644">Noma’lum xatolik tufayli o‘rnatish amalga oshmadi. Agar hozirda BernChrome ishlab turgan bo‘lsa, iltimos brauzeringizni yoping va qaytadan urinib ko‘ring.</translation>
+<translation id="498686639873614029">Chromiumdan parollarini eksport qilish</translation>
 <translation id="4304713468139749426">Parollar menejeri</translation>
 <translation id="4334241893986177674">Bu skrinshotni qidirish</translation>
-<translation id="4384331407722351213">Windows ishga tushirilganda Chromiumni ishga tushirish</translation>
+<translation id="1833120839282540646">Windows ishga tushirilganda Chromiumni ishga tushirish</translation>
 <translation id="4400772909124543403">Hech qanday yangilanish mavjud emas</translation>
-<translation id="4407044323746248786">Chromium baribir yopilsinmi?</translation>
+<translation id="3028477150469542592">BernChrome baribir yopilsinmi?</translation>
 <translation id="4413205837991854510">Rasm orqali qidiruv tezkor tugmasi doim chiqsin</translation>
-<translation id="4415566066719264597">Chromium fonda ishlashiga ruxsat</translation>
-<translation id="4419831163359812184">{NUM_EXTENSIONS,plural, =1{Chromium uni olib tashlashni tavsiya qiladi. <ph name="BEGIN_LINK" />Dastaklanadigan kengaytmalar haqida batafsil<ph name="END_LINK" />}other{Chromium ularni olib tashlashni tavsiya qiladi. <ph name="BEGIN_LINK" />Dastaklanadigan kengaytmalar haqida batafsil<ph name="END_LINK" />}}</translation>
-<translation id="4423735387467980091">Chromium’ni sozlash va boshqarish</translation>
+<translation id="8059518409189241556">BernChrome fonda ishlashiga ruxsat</translation>
+<translation id="1914024421126460443">{NUM_EXTENSIONS,plural, =1{BernChrome uni olib tashlashni tavsiya qiladi. <ph name="BEGIN_LINK" />Dastaklanadigan kengaytmalar haqida batafsil<ph name="END_LINK" />}other{BernChrome ularni olib tashlashni tavsiya qiladi. <ph name="BEGIN_LINK" />Dastaklanadigan kengaytmalar haqida batafsil<ph name="END_LINK" />}}</translation>
+<translation id="8609871907207851886">BernChrome’ni sozlash va boshqarish</translation>
 <translation id="4427306783828095590">Kengaytirilgan himoya fishing va zararli dasturlarni bloklaydi</translation>
 <translation id="4434353761996769206">Oʻrnatish vositasi xatosi: <ph name="INSTALLER_ERROR" /></translation>
-<translation id="4438870983368648614">Chromium <ph name="MANAGER" /> boshqaruvida</translation>
-<translation id="444069871276811466">Chromium profilini qoʻshish</translation>
-<translation id="4447409407328223819">Chrome for Testing haqida</translation>
-<translation id="4470974262661801543">Chromium maʼlumotlarini Google hisobida saqlash va ulardan foydalanish uchun kodli iborani kiriting</translation>
+<translation id="1869615371383936832">BernChrome <ph name="MANAGER" /> boshqaruvida</translation>
+<translation id="4351929017654262569">BernChrome profilini qoʻshish</translation>
+<translation id="8489771257056980563">BernChrome for Testing haqida</translation>
+<translation id="876341098098247601">BernChrome maʼlumotlarini Google hisobida saqlash va ulardan foydalanish uchun kodli iborani kiriting</translation>
 <translation id="4493028449971051158">Ishga tushirishda xato: oʻrnatish faylini administrator nomidan ishga tushiring.</translation>
 <translation id="4501471624619070934">Oʻrnatilmadi, chunki bu mamlakatda kirish cheklangan.</translation>
-<translation id="4510853178268397146">Bu kengaytma axborot jamlashi va ishlatishi kabi maxfiylikka oid ochiqlama joylamagan. Chromium uni olib tashlashni tavsiya qiladi.</translation>
-<translation id="452711251841752011">Chromium brauzeriga xush kelibsiz, yangi oyna ochildi</translation>
-<translation id="4531137820806573936">Chromium atrofingiz xaritasini yaratish va qoʻllaringiz holatini kuzatishga ruxsat olmoqchi</translation>
-<translation id="4536805923587466102">Siz allaqachon boshqa Chromium profilidan (<ph name="USER_EMAIL_ADDRESS" />) kirgansiz</translation>
-<translation id="4548534452171747496">Chromium kezish va qidiruvni tezlashtirish uchun sahifalarni oldindan yuklaydi. <ph name="BEGIN_LINK" />Sahifalarni oldindan yuklash haqida batafsil<ph name="END_LINK" /></translation>
+<translation id="7539024346689051730">Bu kengaytma axborot jamlashi va ishlatishi kabi maxfiylikka oid ochiqlama joylamagan. BernChrome uni olib tashlashni tavsiya qiladi.</translation>
+<translation id="5033720059077382158">BernChrome brauzeriga xush kelibsiz, yangi oyna ochildi</translation>
+<translation id="9108733472236477737">BernChrome atrofingiz xaritasini yaratish va qoʻllaringiz holatini kuzatishga ruxsat olmoqchi</translation>
+<translation id="7952341629867730821">Siz allaqachon boshqa BernChrome profilidan (<ph name="USER_EMAIL_ADDRESS" />) kirgansiz</translation>
+<translation id="7884320182035721101">BernChrome kezish va qidiruvni tezlashtirish uchun sahifalarni oldindan yuklaydi. <ph name="BEGIN_LINK" />Sahifalarni oldindan yuklash haqida batafsil<ph name="END_LINK" /></translation>
 <translation id="4549180975214802957">Siz zararli deb hisoblagan sayt haqida xabar berish orqali hamma uchun internet xavfszligini taʼminlang.</translation>
-<translation id="4570813286784708942">Chromium bu yuklamani blokladi, chunki Saytlarni xavfsiz kezish funksiyasini faolsizlantirgansiz, shuning uchun bu fayl tekshirilmaydi</translation>
-<translation id="4583692638088316420">Telefonda Chromium orqali Google Lens sinang</translation>
+<translation id="6684791356275338445">BernChrome bu yuklamani blokladi, chunki Saytlarni xavfsiz kezish funksiyasini faolsizlantirgansiz, shuning uchun bu fayl tekshirilmaydi</translation>
+<translation id="3257023166672268624">Telefonda BernChrome orqali Google Lens sinang</translation>
 <translation id="4594305310729380060">Bu qurilmada Parollar menejeriga</translation>
-<translation id="459535195905078186">Chromium ilovalari</translation>
+<translation id="411145359710631738">BernChrome ilovalari</translation>
 <translation id="4598116752460667024">Roʻyxatdagi istalgan jarayonni qidirish</translation>
 <translation id="4602691126289526388">Qidiruv bilan kezishda oson savol bering</translation>
-<translation id="4621240073146040695">Yangilashni yakunlash uchun Chromium brauzerini qayta ishga tushiring.</translation>
-<translation id="4625064703209785397">Chromium V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo Chromium brauzerining hujumlardan himoyasini biroz pasaytiradi</translation>
-<translation id="4626321472657185181">Chromium orqali qidiruvni ochish</translation>
-<translation id="4639628733881319833">Boshqa ilovalar yoki fayllar kabi Chromiumdan tashqaridagi kontent skrinshotini ulashing</translation>
-<translation id="4654639495249754755">Chromium profili</translation>
-<translation id="4665829708273112819">Diqqat! Chromium kengaytmalarga brauzer tarixini yozib olishni taqiqlay olmaydi. Kengaytmani inkognito rejimida faolsizlantirish uchun bayroqchani olib tashlang.</translation>
-<translation id="4673151026126227699">Shuningdek, Chromium foydalanish statistikasini ham ulashsangiz, bu hisobotlarga siz tashrif qilgan URL manzillar ham kiradi</translation>
+<translation id="601593740259926">Yangilashni yakunlash uchun BernChrome brauzerini qayta ishga tushiring.</translation>
+<translation id="8189451079908113795">BernChrome V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo BernChrome brauzerining hujumlardan himoyasini biroz pasaytiradi</translation>
+<translation id="5596014737277956853">BernChrome orqali qidiruvni ochish</translation>
+<translation id="7284689616321944457">Boshqa ilovalar yoki fayllar kabi Chromiumdan tashqaridagi kontent skrinshotini ulashing</translation>
+<translation id="5906066148390371630">BernChrome profili</translation>
+<translation id="733521902242835264">Diqqat! BernChrome kengaytmalarga brauzer tarixini yozib olishni taqiqlay olmaydi. Kengaytmani inkognito rejimida faolsizlantirish uchun bayroqchani olib tashlang.</translation>
+<translation id="5724304022612770447">Shuningdek, BernChrome foydalanish statistikasini ham ulashsangiz, bu hisobotlarga siz tashrif qilgan URL manzillar ham kiradi</translation>
 <translation id="4673710618874938871"><ph name="USER_NAME" /> hisobidan kirilgan, obunasi bor. Hisob menyusini ochish</translation>
-<translation id="4677944499843243528">Profil boshqa kompyuterdagi (<ph name="HOST_NAME" />) boshqa Chromium jarayonida (<ph name="PROCESS_ID" />) foydalanilayotgan ko‘rinadi. Ishdan chiqishlarni oldini olish maqsadida profil qulflandi. Agar aniq o‘zingiz foydalanayotgan bo‘lsangiz, qulfdan yeching va Chromium‘ni qaytadan ishga tushiring.</translation>
+<translation id="1284857863868894369">Profil boshqa kompyuterdagi (<ph name="HOST_NAME" />) boshqa BernChrome jarayonida (<ph name="PROCESS_ID" />) foydalanilayotgan ko‘rinadi. Ishdan chiqishlarni oldini olish maqsadida profil qulflandi. Agar aniq o‘zingiz foydalanayotgan bo‘lsangiz, qulfdan yeching va BernChrome‘ni qaytadan ishga tushiring.</translation>
 <translation id="4680828127924988555">Oʻrnatishni bekor qilish</translation>
-<translation id="469259825538636168">Ayrim Chromium maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar oʻchib ketadi.</translation>
-<translation id="4708193446201257833">Chromiumda hisobdan chiqmasangiz, Google hisobingizdagi parollar va boshqa maʼlumotlardan foydalana olasiz. <ph name="SHORTCUT" /> Google xizmatlari sozlamalarini oʻzgartirishi mumkin.</translation>
-<translation id="4708774505295300557">Oldinroq Chrome profiliga kimdir bu kompyuterdan <ph name="ACCOUNT_EMAIL_LAST" /> sifatida kirgan. Ma’lumotlaringizni alohida saqlash uchun yangi Chromium profilini yarating.</translation>
+<translation id="5154168356973372917">Ayrim BernChrome maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar oʻchib ketadi.</translation>
+<translation id="7280303840674838572">Chromiumda hisobdan chiqmasangiz, Google hisobingizdagi parollar va boshqa maʼlumotlardan foydalana olasiz. <ph name="SHORTCUT" /> Google xizmatlari sozlamalarini oʻzgartirishi mumkin.</translation>
+<translation id="162534054592081705">Oldinroq BernChrome profiliga kimdir bu kompyuterdan <ph name="ACCOUNT_EMAIL_LAST" /> sifatida kirgan. Ma’lumotlaringizni alohida saqlash uchun yangi BernChrome profilini yarating.</translation>
 <translation id="4724676981607797757">Notanish protokol xatosi sababli oʻrnatilmadi.</translation>
-<translation id="4746050847053251315">Chromium baribir yopilsinmi?</translation>
-<translation id="4748217263233248895">Chromium xavfsizlik tizimiga maxsus yangilanish oʻrnatildi. Qayta ishga tushiring va ochiq sahifalarni tiklang.</translation>
-<translation id="4771701986670315895">Yaqinda ochmagansiz. Chromium olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> va yana <ph name="COUNT" /> ta.</translation>
+<translation id="501449990051088088">BernChrome baribir yopilsinmi?</translation>
+<translation id="936862117359021931">BernChrome xavfsizlik tizimiga maxsus yangilanish oʻrnatildi. Qayta ishga tushiring va ochiq sahifalarni tiklang.</translation>
+<translation id="8713243909975715513">Yaqinda ochmagansiz. BernChrome olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> va yana <ph name="COUNT" /> ta.</translation>
 <translation id="4780594963498128279">Saqlangan Chromium axborotidan koʻproq foydalaning</translation>
-<translation id="4786083865378785874">Chromium ichida Gemini ochiq boʻlsa, yangi varaq yaratishda yon panel ochiq qoladi</translation>
+<translation id="2085515842190538780">BernChrome ichida Gemini ochiq boʻlsa, yangi varaq yaratishda yon panel ochiq qoladi</translation>
 <translation id="479167709087336770">Google qidiruvida ishlatiladigan imlo tekshiruvi vositasidan foydalanadi. Brauzerda kiritiladigan matn Google serverlariga yuboriladi. Buni istalgan vaqtda sozlamalar orqali oʻzgartirish mumkin.</translation>
-<translation id="4814736265800133385">Chromium brauzeridan hisobsiz foydalanish</translation>
-<translation id="4888717733111232871">Chromium‘ga kiruvchi trafikni mDNS protokoli orqali uzatishga ruxsat berish</translation>
+<translation id="945574405865174910">BernChrome brauzeridan hisobsiz foydalanish</translation>
+<translation id="1582050540118074533">BernChrome‘ga kiruvchi trafikni mDNS protokoli orqali uzatishga ruxsat berish</translation>
 <translation id="4893347770495441059">&amp;Chromium brauzerini yangilash uchun qayta ishga tushiring</translation>
 <translation id="4918086044614829423">Qabul qilish</translation>
 <translation id="4918844574251943176">Rasmdan nusxa olindi</translation>
-<translation id="4919431996536326528">Barcha qurilmalaringizda saqlangan sahifalar va boshqa maʼlumotlardan foydalanish uchun Chromium hisobiga kiring</translation>
-<translation id="4943838377383847465">Chromium orqa fon rejimida ishlamoqda.</translation>
-<translation id="494490797786467921">Chromium tizimiga kirish oynasini yopish uchun bosing</translation>
-<translation id="4950660488495335294">Chromium profillari brauzerdan alohida foydalanish uchun kerak. Doʻstlar va oila uchun profillar yarating yoki ish va hordiqni ajrating.</translation>
-<translation id="4992938037305302429">Chromiumdagi hisobingiz</translation>
+<translation id="4079867152344222674">Barcha qurilmalaringizda saqlangan sahifalar va boshqa maʼlumotlardan foydalanish uchun BernChrome hisobiga kiring</translation>
+<translation id="6154392259004840409">BernChrome orqa fon rejimida ishlamoqda.</translation>
+<translation id="6277837675142294294">BernChrome tizimiga kirish oynasini yopish uchun bosing</translation>
+<translation id="7196248895861499868">BernChrome profillari brauzerdan alohida foydalanish uchun kerak. Doʻstlar va oila uchun profillar yarating yoki ish va hordiqni ajrating.</translation>
+<translation id="7111277937890682446">Chromiumdagi hisobingiz</translation>
 <translation id="5088350632679445418">Qidiruv bilan yangi mavzu boshlash</translation>
-<translation id="5123973130450702873">Chromium qoʻllaringiz holatini kuzatishi uchun ruxsat olmagan</translation>
-<translation id="5141988424377517949">Yaqinda ochmagansiz. Chromium olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /></translation>
-<translation id="5171868502429358653">Chromium hisobiga kirish</translation>
+<translation id="508094872769967908">BernChrome qoʻllaringiz holatini kuzatishi uchun ruxsat olmagan</translation>
+<translation id="1891716817104274630">Yaqinda ochmagansiz. BernChrome olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /></translation>
+<translation id="4572167873891948666">BernChrome hisobiga kirish</translation>
 <translation id="5174969993834422967">Odatda bildirishnomalarni bloklaysiz. Ularni olish uchun manzillar qatoridan yuqori oʻng burchakdagi bildirishnoma belgisini bosing.</translation>
 <translation id="5174983315706567306">Diskdagi joy yetarli emas.</translation>
 <translation id="5184662919967270437">Qurilmangiz tizimi yangilanmoqda</translation>
-<translation id="5187123684706427865">Chromium hisobi uchun qayta autentifikatsiya kerak</translation>
-<translation id="5231355151045086930">Chromium hisobidan chiqish</translation>
+<translation id="5161908086959988164">BernChrome hisobi uchun qayta autentifikatsiya kerak</translation>
+<translation id="6328626385602177175">BernChrome hisobidan chiqish</translation>
 <translation id="5234764350956374838">Yopish</translation>
 <translation id="5248765037108226189">Internetni kezish davomida savollar berish uchun Qidiruvni Chrome ichida qayta ochishingiz mumkin</translation>
-<translation id="5249261924633168472">Havolani Chromium inko&amp;gnito oynasida ochish</translation>
+<translation id="4670048285181828957">Havolani BernChrome inko&amp;gnito oynasida ochish</translation>
 <translation id="5251599664870628153">Asboblar panelidagi “Yon paneldagi qidiruv” tugmasi yangi belgiga ega boʻldi. Yon paneldagi Qidiruv orqali internetni kezish davomida savollar berish uchun uni bosing.</translation>
 <translation id="5254294706894496832">Internetni kezish davomida savollar berish uchun Qidiruv panelini qadashingiz mumkin</translation>
-<translation id="5277894862589591112">O‘zgarishlarni tatbi qilish uchun Chromium qayta ishga tushirilishi zarur</translation>
-<translation id="5289287148052354622">Chromium ilovasini yuklab olish</translation>
-<translation id="5294316920224716406">Inkognito rejimida ishlayotganingizda, xavfsiz ulanishli saytga kirganingizda Chromium sizni ogohlantiradi.</translation>
-<translation id="5296581118566748922">Chromium orqali qidirish</translation>
-<translation id="5313228254328109263">Chromium Updater ichki xizmati</translation>
-<translation id="5324450571874973775">Ularni Chromiumda boshqa Gemini funksiyalari bilan birga ishlating</translation>
+<translation id="1557443788116714576">O‘zgarishlarni tatbi qilish uchun BernChrome qayta ishga tushirilishi zarur</translation>
+<translation id="3987009049116131400">BernChrome ilovasini yuklab olish</translation>
+<translation id="7070647733416484686">Inkognito rejimida ishlayotganingizda, xavfsiz ulanishli saytga kirganingizda BernChrome sizni ogohlantiradi.</translation>
+<translation id="7568594459793369493">BernChrome orqali qidirish</translation>
+<translation id="1084820598637671679">BernChrome Updater ichki xizmati</translation>
+<translation id="3296968945239391201">Ularni Chromiumda boshqa Gemini funksiyalari bilan birga ishlating</translation>
 <translation id="5346389065299425353">Bir nechta varaq, fayl va vositalar kiritish orqali qidiruvni chuqurlashtiring</translation>
-<translation id="5352264705793813212">Sizda Chromium bilan ishlashda xavfsizlikka oid bir nechta tavsiya bor</translation>
-<translation id="5352361688875342522">Boshqa Chromium profillari</translation>
+<translation id="6560380748497889092">Sizda BernChrome bilan ishlashda xavfsizlikka oid bir nechta tavsiya bor</translation>
+<translation id="65910282567946061">Boshqa BernChrome profillari</translation>
 <translation id="5368118228313795342">Qoʻshimcha kod: <ph name="EXTRA_CODE" />.</translation>
-<translation id="5377622451696208284">Moslashtirish uchun Veb va ilovalardagi faoliyat tarixiga Chromiumni kiriting</translation>
-<translation id="5382964351116519680">Chromium orqali qidiruvni ochish</translation>
-<translation id="5383439451358640070">Chromium ayrim fayllarni nega bloklashi haqida</translation>
-<translation id="5386450000063123300">Chromium yangilanmoqda (<ph name="PROGRESS_PERCENT" />)</translation>
-<translation id="5387586787134731891"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, kengaytmalar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
-<translation id="538767207339317086">Chromium hisobiga kirishga ruxsat berish</translation>
-<translation id="5405650547142096840">Chromiumdan oʻchirish</translation>
-<translation id="5424544524441439284">Unumdorlik pasayadi, ammo Chrimium hujumlarga yaxshiroq qarshilik qiladi</translation>
-<translation id="5427571867875391349">Chromium‘ni standart brauzer sifatida tayinlash.</translation>
-<translation id="5435079900593041559">Chromium orqali qidiruv belgisini Windows vazifalar panelida chiqarish va tezkor tugmasini yoqish</translation>
-<translation id="5438241569118040789"><ph name="PAGE_TITLE" /> - Chromium Beta</translation>
-<translation id="5460618461609401056">{NUM_TABS,plural, =1{Chromium brauzerni sekinlashtiruvchi varaqni pauza qilishni tavsiya qiladi}other{Chromium brauzerni sekinlashtiruvchi varaqlarni pauza qilishni tavsiya qiladi}}</translation>
-<translation id="5473971139929175403">Chromium brauzeri endi ishlamay qolishi mumkin, chunki uning yangi versiyalarida ushbu Linux distributivi taʼminoti toʻxtatiladi.</translation>
-<translation id="5475924890392386523">Chromium bu yuklanmani blokladi, chunki bu fayl shaxsiy va ijtimoiy tarmoqlardagi hisoblarga zarar keltirishi mumkin</translation>
-<translation id="5496810170689441661">Chromium parollarni tahrirlashga urinmoqda. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
+<translation id="1012497423633958518">Moslashtirish uchun Veb va ilovalardagi faoliyat tarixiga Chromiumni kiriting</translation>
+<translation id="2129654895182642614">BernChrome orqali qidiruvni ochish</translation>
+<translation id="4337240723452029238">BernChrome ayrim fayllarni nega bloklashi haqida</translation>
+<translation id="923885613175099800">BernChrome yangilanmoqda (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="8361716106219064620"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, kengaytmalar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
+<translation id="8442977480247546320">BernChrome hisobiga kirishga ruxsat berish</translation>
+<translation id="3550399335293660618">Chromiumdan oʻchirish</translation>
+<translation id="2783739493459897058">Unumdorlik pasayadi, ammo Chrimium hujumlarga yaxshiroq qarshilik qiladi</translation>
+<translation id="6367871919010337841">BernChrome‘ni standart brauzer sifatida tayinlash.</translation>
+<translation id="3876908495990517782">BernChrome orqali qidiruv belgisini Windows vazifalar panelida chiqarish va tezkor tugmasini yoqish</translation>
+<translation id="643093528940793839"><ph name="PAGE_TITLE" /> - BernChrome Beta</translation>
+<translation id="3762994847119023138">{NUM_TABS,plural, =1{BernChrome brauzerni sekinlashtiruvchi varaqni pauza qilishni tavsiya qiladi}other{BernChrome brauzerni sekinlashtiruvchi varaqlarni pauza qilishni tavsiya qiladi}}</translation>
+<translation id="3710131039799688880">BernChrome brauzeri endi ishlamay qolishi mumkin, chunki uning yangi versiyalarida ushbu Linux distributivi taʼminoti toʻxtatiladi.</translation>
+<translation id="6407871507902397224">BernChrome bu yuklanmani blokladi, chunki bu fayl shaxsiy va ijtimoiy tarmoqlardagi hisoblarga zarar keltirishi mumkin</translation>
+<translation id="8857051116180481808">BernChrome parollarni tahrirlashga urinmoqda. Ruxsat berish uchun Windows parolingizni kiriting.</translation>
 <translation id="550687958592841318">{NUM_TABS,plural, =1{Varaqning Qidiruvga ulashuvini bekor qilish}other{# ta varaqning Qidiruvga ulashuvini bekor qilish}}</translation>
 <translation id="5524890928877629608">qidiruv hududining yuqori chap burchagi: chap <ph name="LEFT" />%, yuqori <ph name="TOP" />%</translation>
-<translation id="5527463683072221100">PDF fayllarni Chromium bilan ochish</translation>
+<translation id="3924004593813554339">PDF fayllarni BernChrome bilan ochish</translation>
 <translation id="5557035028197464376">Chrome ichida Qidiruv asboblar paneliga qadaldi!</translation>
-<translation id="555970465369471303">Xavfsizlik maqsadida Chromium saytga birinchi marta kirganingizda JavaScript optimizatsiyasini faolsizlantiradi.
+<translation id="7827672380682909918">Xavfsizlik maqsadida BernChrome saytga birinchi marta kirganingizda JavaScript optimizatsiyasini faolsizlantiradi.
 
 Bu sahifa kutilganidek ishlamasa, optimallashga ruxsat bering.</translation>
-<translation id="5575874067957905201">Chromium ichidagi Gemini belgisini Mac menyu panelida chiqarish va tezkor tugmasini yoqish</translation>
-<translation id="5576587363991567745"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi saqlangan maʼlumotlardan foydalana olasiz.</translation>
+<translation id="179423300529826726">BernChrome ichidagi Gemini belgisini Mac menyu panelida chiqarish va tezkor tugmasini yoqish</translation>
+<translation id="8845122569167226127"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi saqlangan maʼlumotlardan foydalana olasiz.</translation>
 <translation id="5579324208890605088">Ishga tushirishda xato: oʻrnatish faylini oddiy foydalanuvchi (administrator emas) nomidan ishga tushiring.</translation>
-<translation id="5580770360767802657">Chromiumdan birlamchi holatda foydalanish va uni mahkamlash</translation>
+<translation id="7494192046164279526">Chromiumdan birlamchi holatda foydalanish va uni mahkamlash</translation>
 <translation id="5595526984151073167">{NUM_TABS,plural, =1{Varaqni Qidiruvga ulashish}other{# ta varaqni Qidiruvga ulashish}}</translation>
-<translation id="5596063723521813107">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda Izolyatsiyalangan oyna qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
+<translation id="1635271010674242606">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda Izolyatsiyalangan oyna qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
 <translation id="5596627076506792578">Boshqa sozlamalar</translation>
-<translation id="5602727230429365683">Yangi funksiyalar va xavfsizlik tuzatishlaridan foydalana olmayapsiz. Chromiumni yangilash uchun paket menejeridan foydalaning.</translation>
+<translation id="976898409001481051">Yangi funksiyalar va xavfsizlik tuzatishlaridan foydalana olmayapsiz. Chromiumni yangilash uchun paket menejeridan foydalaning.</translation>
 <translation id="5608863008645990586"><ph name="DOMAIN" /> tomonidan boshqariladigan Gemini Enterprise yordamchisiga almashtirish</translation>
-<translation id="5614149501995591823"><ph name="IMPORTANT_UPDATE" /> tayyor. Hozir qayta ishga tushirish yoki Chromium keyingi safar ekran yoniq va <ph name="IDLE_DURATION" /> ishlatilmaganda yangilanishini sozlash mumkin.</translation>
-<translation id="5623402015214259806">{0,plural, =0{Chromium uchun yangilanish mavjud}=1{Chromium uchun yangilanish mavjud}other{Chromium uchun yangilanish mavjud (# kun)}}</translation>
-<translation id="5643865575100044307">Chromium yopilganda har doim qurilmadan sayt maʼlumotlarini oʻchirib tashlash</translation>
-<translation id="5653831366781983928">Chromiumni hozir qayta ishga tushiring</translation>
-<translation id="565409517765894456">Chromium yangilanishlarini kelgusida ham olish uchun sizga Windows 10 tizimining 1809 yoki undan keyingi versiyasi kerak boʻladi. Ushbu kompyuterda Windows 10 tizimining eski versiyasi oʻrnatilgan.</translation>
+<translation id="9075458187149892247"><ph name="IMPORTANT_UPDATE" /> tayyor. Hozir qayta ishga tushirish yoki BernChrome keyingi safar ekran yoniq va <ph name="IDLE_DURATION" /> ishlatilmaganda yangilanishini sozlash mumkin.</translation>
+<translation id="8711355049757160682">{0,plural, =0{BernChrome uchun yangilanish mavjud}=1{BernChrome uchun yangilanish mavjud}other{BernChrome uchun yangilanish mavjud (# kun)}}</translation>
+<translation id="4847618630215618002">BernChrome yopilganda har doim qurilmadan sayt maʼlumotlarini oʻchirib tashlash</translation>
+<translation id="3419544483446549305">Chromiumni hozir qayta ishga tushiring</translation>
+<translation id="8794295129281419178">BernChrome yangilanishlarini kelgusida ham olish uchun sizga Windows 10 tizimining 1809 yoki undan keyingi versiyasi kerak boʻladi. Ushbu kompyuterda Windows 10 tizimining eski versiyasi oʻrnatilgan.</translation>
 <translation id="5669863904928111203">ChromeOS eskirdi</translation>
 <translation id="5690427481109656848">Google LLC</translation>
-<translation id="5698481217667032250">Chromium shu tilda ko‘rsatilsin</translation>
+<translation id="2926419446807288342">BernChrome shu tilda ko‘rsatilsin</translation>
 <translation id="569897634095159764">Internetga ulanmadi. Proksi server autentifikatsiyani talab qiladi.</translation>
 <translation id="5755377560105094542">Saytlar va Chromium xulosalar, tuzatishlar, taglavhalar va boshqalar kabi funksiyalar uchun bevosita qurilmangizda ishlaydigan AI ishlatishi mumkin. Bu Chromium ichidagi Geminidan alohida ishlaydi. <ph name="BEGIN_LINK" />Qurilmadagi AI haqida batafsil<ph name="END_LINK" /></translation>
 <translation id="5762954990778294910">Asboblar panelidagi “Qidiruv paneli” tugmasi orqali internetni kezish davomida savollar berish uchun Qidiruv panelini istalgan vaqtda qayta ochishingiz mumkin</translation>
-<translation id="5768371961535086509">Chromium nofaol varaqlar orqali xotirani boʻshatadi. Bunda faol varaqlar va boshqa ilovalar kompyuter resurslarini oshiradi va Chromium ishlashi tezlashadi. Nofaol varaqlar ularga qaytilganda avtomatik faollashadi. <ph name="BEGIN_LINK" />Operativ xotirani tejash haqida batafsil<ph name="END_LINK" /></translation>
-<translation id="5775198138441669627">Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, hisobingizda Chromium maʼlumotlarini <ph name="SETTINGS_LINK" /></translation>
-<translation id="5802618941556161431">Chromiumni birlamchi brauzer qilib belgilash orqali parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting.</translation>
+<translation id="293962825580246668">BernChrome nofaol varaqlar orqali xotirani boʻshatadi. Bunda faol varaqlar va boshqa ilovalar kompyuter resurslarini oshiradi va BernChrome ishlashi tezlashadi. Nofaol varaqlar ularga qaytilganda avtomatik faollashadi. <ph name="BEGIN_LINK" />Operativ xotirani tejash haqida batafsil<ph name="END_LINK" /></translation>
+<translation id="1387746193407134951">Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, hisobingizda BernChrome maʼlumotlarini <ph name="SETTINGS_LINK" /></translation>
+<translation id="2383424288193438417">Chromiumni birlamchi brauzer qilib belgilash orqali parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting.</translation>
 <translation id="5809516625706423866">Internetga ulanmadi. HTTP 401, ruxsat berilmagan. Proksi konfiguratsiyasini tekshiring.</translation>
-<translation id="5817952762723416573">Chromium V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo Chromium brauzerining hujumlardan himoyasini biroz pasaytiradi. Bu sozlama oʻchiq.</translation>
-<translation id="5821520528363214608">Chromium maʼlumotlarini ishlatish va Google hisobingizda saqlash uchun Chromiumni yangilang</translation>
+<translation id="1566290282232800573">BernChrome V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo BernChrome brauzerining hujumlardan himoyasini biroz pasaytiradi. Bu sozlama oʻchiq.</translation>
+<translation id="8259055703769188844">BernChrome maʼlumotlarini ishlatish va Google hisobingizda saqlash uchun Chromiumni yangilang</translation>
 <translation id="5824893331272123205">Bu panel yuklanmadi, qaytadan urining</translation>
 <translation id="5840880340010374616">Qidiruv panelini yopish</translation>
-<translation id="5862307444128926510">Chromium brauzeriga xush kelibsiz</translation>
+<translation id="8856549603957417892">BernChrome brauzeriga xush kelibsiz</translation>
 <translation id="5871205389137001634">Rasm orqali qidiruvni yopish</translation>
-<translation id="5883558403894052917">Chromium tarkibida zararli dasturi bor quyidagi fayllarni aniqladi:</translation>
-<translation id="5889361821821684993">Chromium brauzer sozlamalari xavfsiz ekanini muntazam tekshiradi. Biror sozlamaga diqqat qilish kerak boʻlganda sizga xabar qilamiz.</translation>
+<translation id="5397321633566682022">BernChrome tarkibida zararli dasturi bor quyidagi fayllarni aniqladi:</translation>
+<translation id="4672425709901410536">BernChrome brauzer sozlamalari xavfsiz ekanini muntazam tekshiradi. Biror sozlamaga diqqat qilish kerak boʻlganda sizga xabar qilamiz.</translation>
 <translation id="5895138241574237353">Qayta ishga tushirish</translation>
-<translation id="5896077214220653386">Chromium ichida Gemini Enterprise</translation>
-<translation id="5900507321340749588">Firibgarlikni aniqlash kabi funksiyalarni ishga tushirish uchun Chromium bevosita qurilmangizda ishga tushadigan AI modellaridan foydalanishi mumkin. Bu sozlama faolsizlantirilsa, bu funksiyalar ishlamasligi mumkin. <ph name="BEGIN_LINK" />Qurilmadagi AI haqida batafsil<ph name="END_LINK" /></translation>
+<translation id="2307434477560759589">BernChrome ichida Gemini Enterprise</translation>
+<translation id="8692720092100165539">Firibgarlikni aniqlash kabi funksiyalarni ishga tushirish uchun BernChrome bevosita qurilmangizda ishga tushadigan AI modellaridan foydalanishi mumkin. Bu sozlama faolsizlantirilsa, bu funksiyalar ishlamasligi mumkin. <ph name="BEGIN_LINK" />Qurilmadagi AI haqida batafsil<ph name="END_LINK" /></translation>
 <translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Tarmoqqa kirish</translation>
 <translation id="5906655207909574370">Yangilanish deyarli yakunlandi. Qurilmani qayta ishga tushiring.</translation>
 <translation id="5924017743176219022">Internetga ulanmoqda…</translation>
 <translation id="5941711191222866238">Yig‘ish</translation>
-<translation id="5953657885167112863">Chromiumni oʻzingizga moslang</translation>
+<translation id="5842781005575048561">Chromiumni oʻzingizga moslang</translation>
 <translation id="5959107183803051449">Chromium hisobingizni istalgan vaqtda ushbu menyudan boshqarishingiz mumkin.</translation>
 <translation id="5960071705175224773">Sozlamalar notanish ilova tomonidan oʻzgartirildi</translation>
-<translation id="5986585015444752010">{COUNT,plural, =1{Chromium 1 daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi.}other{Chromium # daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi.}}</translation>
+<translation id="4947782277982941534">{COUNT,plural, =1{BernChrome 1 daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi.}other{BernChrome # daqiqa ishlatilmasa, tashkilot avtomatik ravishda yopadi.}}</translation>
 <translation id="5990360079535151574">Asboblar panelidagi “Kontekstli vazifalar” tugmasi orqali internetni kezish davomida savollar berish uchun Kontekstli vazifalarni qayta ochishingiz mumkin</translation>
 <translation id="5996342273201332056">Internetni kezish davomida savollar berish uchun Qidiruv yon panelini qadashingiz mumkin</translation>
 <translation id="6009821354356307391">Qoʻshimcha soʻrov yuborish</translation>
 <translation id="6040143037577758943">Yopish</translation>
-<translation id="6058380562449900225">Maʼlumotlaringizni himoyalash maqsadida Chromium brauzeriga uzoq vaqt kirmagan saytlardan ruxsatlarni olib tashlashi uchun ruxsat bering. Bildirishnomalar kelishi davom etadi.</translation>
-<translation id="6063093106622310249">&amp;Chromiumda ochish</translation>
+<translation id="738452882509197435">Maʼlumotlaringizni himoyalash maqsadida BernChrome brauzeriga uzoq vaqt kirmagan saytlardan ruxsatlarni olib tashlashi uchun ruxsat bering. Bildirishnomalar kelishi davom etadi.</translation>
+<translation id="7065356697620114988">&amp;Chromiumda ochish</translation>
 <translation id="6069027071882229820">Rasm sifatida nusxalash</translation>
-<translation id="6072279588547424923"><ph name="EXTENSION_NAME" /> kengaytmasi Chromiumga o‘rnatildi</translation>
+<translation id="6242597871970121308"><ph name="EXTENSION_NAME" /> kengaytmasi Chromiumga o‘rnatildi</translation>
 <translation id="6076631285161795690">Asboblar panelidagi “Chrome ichida qidirish” tugmasi yordamida internetni kezish davomida savollar berish uchun Chrome ichida qidirishni qayta ochishingiz mumkin</translation>
 <translation id="6090632163254655665">Qidiruv yon panelini qayta ochish</translation>
-<translation id="6096348254544841612">Chromium uchun yangilanish chiqdi.</translation>
-<translation id="6107893135096467929">Yoniq • Chromium bu kengaytma manbasini tekshira olmadi</translation>
-<translation id="611228897408671387">Chromiumdagi hisobingiz</translation>
+<translation id="8830243205750553716">BernChrome uchun yangilanish chiqdi.</translation>
+<translation id="3169831930532195886">Yoniq • BernChrome bu kengaytma manbasini tekshira olmadi</translation>
+<translation id="5998123741391158252">Chromiumdagi hisobingiz</translation>
 <translation id="6114975763361458436">Yon paneldagi qidiruvni yoping</translation>
-<translation id="6119438414301547735">Kengaytma Chromium asboblar panelida ruxsat soʻrovlarini chiqarishiga ruxsat bering</translation>
-<translation id="6129621093834146363"><ph name="FILE_NAME" /> xavfli edi, shuning uchun u Chromium tomonidan bloklandi.</translation>
-<translation id="6132897690380286411">Chromium tez orada yopiladi va brauzer maʼlumotlari oʻchib ketadi</translation>
-<translation id="6145820983052037069">Bu yerda Chromium profillarini almashtirish mumkin</translation>
-<translation id="615103374448673771">Cookie fayllarga ruxsat bersangiz, Chromium oldindan yuklashda ulardan foydalanishi mumkin.</translation>
+<translation id="3610225874916874093">Kengaytma BernChrome asboblar panelida ruxsat soʻrovlarini chiqarishiga ruxsat bering</translation>
+<translation id="8536477565543204772"><ph name="FILE_NAME" /> xavfli edi, shuning uchun u BernChrome tomonidan bloklandi.</translation>
+<translation id="1571828797916668486">BernChrome tez orada yopiladi va brauzer maʼlumotlari oʻchib ketadi</translation>
+<translation id="3344339680113280496">Bu yerda BernChrome profillarini almashtirish mumkin</translation>
+<translation id="1033864335671454366">Cookie fayllarga ruxsat bersangiz, BernChrome oldindan yuklashda ulardan foydalanishi mumkin.</translation>
 <translation id="6165508094623778733">Batafsil</translation>
-<translation id="6173308241973263798">Hisobingizda Chromium maʼlumotlarini tozalang</translation>
-<translation id="6174920971222007286">Bu fayl xavfli boʻlishi mumkin<ph name="LINE_BREAK" />Parol bilan tasdiqlasangiz, Chromium bu yuklanmani tekshirishi mumkin. Fayl Google Saytlarni xavfsiz kezish serveriga yuborilishi, ammo faylning kontenti va parol qurilmada saqlanishi haqidagi axborot.</translation>
+<translation id="123838897397428757">Hisobingizda BernChrome maʼlumotlarini tozalang</translation>
+<translation id="1621094771671828614">Bu fayl xavfli boʻlishi mumkin<ph name="LINE_BREAK" />Parol bilan tasdiqlasangiz, BernChrome bu yuklanmani tekshirishi mumkin. Fayl Google Saytlarni xavfsiz kezish serveriga yuborilishi, ammo faylning kontenti va parol qurilmada saqlanishi haqidagi axborot.</translation>
 <translation id="6182736845697986886">Yangilanish serveridagi ichki xato sababli oʻrnatilmadi.</translation>
-<translation id="6183079672144801177"><ph name="TARGET_DEVICE_NAME" /> qurilmangizda Chromium hisobingizga kiring va keyin qaytadan yuborishga urining.</translation>
-<translation id="6192070012454216182">Chromium yigʻilgan boʻlsa ham, istalgan joydan qidiruv soʻrovini kiriting va savollaringizga javob oling. Chromiumga fonda ishlash ruxsatini beradi.</translation>
+<translation id="5660018705829483137"><ph name="TARGET_DEVICE_NAME" /> qurilmangizda BernChrome hisobingizga kiring va keyin qaytadan yuborishga urining.</translation>
+<translation id="8492244029231539792">BernChrome yigʻilgan boʻlsa ham, istalgan joydan qidiruv soʻrovini kiriting va savollaringizga javob oling. Chromiumga fonda ishlash ruxsatini beradi.</translation>
 <translation id="6210269448287455102">Yon panelda qidiruvni qayta ochish</translation>
-<translation id="6212496753309875659">Bu kompyuterda allaqachon Chromium‘ning so‘nggi versiyasi o‘rnatilgan. Agar dastur ishlamayotgan bo‘lsa, uni o‘chirib qaytadan o‘rnatib ko‘ring.</translation>
-<translation id="6219195342503754812">{0,plural, =0{Chromium hozir qayta ishga tushadi}=1{Chromium 1 soniyadan keyin qayta ishga tushadi}other{Chromium # soniyadan keyin qayta ishga tushadi}}</translation>
-<translation id="6232046770428574552">Chromium ekran ishlatilmaganda yangilanadi</translation>
-<translation id="6245734527075554892">URL manzillar Chromium bilgan zararli saytlar roʻyxati orqali tekshiriladi</translation>
-<translation id="6248213926982192922">Chromium‘ni standart brauzer etib tayinlash</translation>
+<translation id="7867305874541076887">Bu kompyuterda allaqachon BernChrome‘ning so‘nggi versiyasi o‘rnatilgan. Agar dastur ishlamayotgan bo‘lsa, uni o‘chirib qaytadan o‘rnatib ko‘ring.</translation>
+<translation id="8961788612984619534">{0,plural, =0{BernChrome hozir qayta ishga tushadi}=1{BernChrome 1 soniyadan keyin qayta ishga tushadi}other{BernChrome # soniyadan keyin qayta ishga tushadi}}</translation>
+<translation id="1351666000351403003">BernChrome ekran ishlatilmaganda yangilanadi</translation>
+<translation id="4294440033175696878">URL manzillar BernChrome bilgan zararli saytlar roʻyxati orqali tekshiriladi</translation>
+<translation id="3151628099795673906">BernChrome‘ni standart brauzer etib tayinlash</translation>
 <translation id="6248988683584659830">Qidiruv sozlamalari</translation>
 <translation id="6251986571402453005">Chromium bu AI modellarini avtomatik yuklab oladi va yangilaydi</translation>
-<translation id="6268381023930128611">Chromium’dan chiqmoqchimisiz?</translation>
-<translation id="6270547683008298381">Bu varaqlar ortiqcha resurs sarflayapti. Unumdorlikni kuchaytirish uchun Chromium varaqlarni nofaol qilishiga ruxsat bering.</translation>
-<translation id="6281746429495226318">Chromium profilingizni sozlang</translation>
-<translation id="6290827346642914212">Chromium profilingizni sozlang</translation>
-<translation id="6294831894865512704">Kengaytma Chromium hisobiga kirishingizni soʻramoqda</translation>
-<translation id="6295779123002464101"><ph name="FILE_NAME" /> xavfli bo‘lishi mumkin, shuning uchun u Chromium tomonidan bloklandi.</translation>
-<translation id="6309712487085796862">Chromium kamerangizdan foydalanmoqda.</translation>
-<translation id="6333502561965082103">Chromium boshqa amalni bajarmoqda. Keyinroq qayta urinib ko‘ring.</translation>
-<translation id="6347002662287820329">Chromiumni birlamchi brauzer etib belgilab, tanish, siz yoqtirgan va ishonchli funksiyalardan oson foydalaning.</translation>
-<translation id="6347933965114150440">Chromium tezkor tugmasi</translation>
-<translation id="6366160072964553914">Chromium bu yuklamani blokladi, chunki bunday fayl odatda yuklab olinmaydi va xavfli boʻlishi mumkin</translation>
-<translation id="6373523479360886564">Siz haqiqatdan ham Chromium brauzerini o‘chirib tashlamoqchimisiz?</translation>
+<translation id="6768070410949736385">BernChrome’dan chiqmoqchimisiz?</translation>
+<translation id="3269351995353886849">Bu varaqlar ortiqcha resurs sarflayapti. Unumdorlikni kuchaytirish uchun BernChrome varaqlarni nofaol qilishiga ruxsat bering.</translation>
+<translation id="6348009882488867770">BernChrome profilingizni sozlang</translation>
+<translation id="3672011599916211245">BernChrome profilingizni sozlang</translation>
+<translation id="4581035424339559813">Kengaytma BernChrome hisobiga kirishingizni soʻramoqda</translation>
+<translation id="2644495390544180097"><ph name="FILE_NAME" /> xavfli bo‘lishi mumkin, shuning uchun u BernChrome tomonidan bloklandi.</translation>
+<translation id="3086432484387868077">BernChrome kamerangizdan foydalanmoqda.</translation>
+<translation id="6818183904645528759">BernChrome boshqa amalni bajarmoqda. Keyinroq qayta urinib ko‘ring.</translation>
+<translation id="6920973654979722337">Chromiumni birlamchi brauzer etib belgilab, tanish, siz yoqtirgan va ishonchli funksiyalardan oson foydalaning.</translation>
+<translation id="1434990152949376878">BernChrome tezkor tugmasi</translation>
+<translation id="2071720375828838070">BernChrome bu yuklamani blokladi, chunki bunday fayl odatda yuklab olinmaydi va xavfli boʻlishi mumkin</translation>
+<translation id="3833693447514808932">Siz haqiqatdan ham BernChrome brauzerini o‘chirib tashlamoqchimisiz?</translation>
 <translation id="6375219077595103062">Parollar menejeri uchun yorliq kiriting</translation>
-<translation id="6390800440335263989">Davom etish uchun Chromiumga <ph name="EMAIL" /> hisobidan kiring. Bunda tashkilot qoidalariga rioya etish taʼminlanadi.</translation>
-<translation id="6400112897226594999">Kompyuter ekranida Chromium logotipi aks etgan tasvir</translation>
-<translation id="6403826409255603130">Chromium - veb sahifalarni va ilovalarni bir necha soniyada ochadigan brauzer. U tez, barqaror va undan foydalanish oson. Chromium brauzerining firibgarlik va zararli dasturlardan saqlovchi ichki o‘rnatilgan himoya vositasi Internetdagi faoliyatni maksimal havfsizlik bilan ta’minlaydi.</translation>
-<translation id="642132557830635295">Chromium tezroq ishlaydi va JavaScript ishlatadigan funksiyalar bexato ishlaydi (tavsiya etiladi)</translation>
+<translation id="1559845293951789519">Davom etish uchun Chromiumga <ph name="EMAIL" /> hisobidan kiring. Bunda tashkilot qoidalariga rioya etish taʼminlanadi.</translation>
+<translation id="4258855857990042081">Kompyuter ekranida BernChrome logotipi aks etgan tasvir</translation>
+<translation id="6024101117514748719">BernChrome - veb sahifalarni va ilovalarni bir necha soniyada ochadigan brauzer. U tez, barqaror va undan foydalanish oson. BernChrome brauzerining firibgarlik va zararli dasturlardan saqlovchi ichki o‘rnatilgan himoya vositasi Internetdagi faoliyatni maksimal havfsizlik bilan ta’minlaydi.</translation>
+<translation id="3981305069168417848">BernChrome tezroq ishlaydi va JavaScript ishlatadigan funksiyalar bexato ishlaydi (tavsiya etiladi)</translation>
 <translation id="6434631832954028336">Qidiruv panelini qayta ochish</translation>
 <translation id="6436260184216827876">Rasm orqali qidiruv ishlamayapti. Keyinroq qayta urining.</translation>
 <translation id="6436991218539695041">Yangi belgi, bir xil yorliq: Chrome brauzerida Qidiruv bilan kezayotganda savol berish uchun bosing.</translation>
 <translation id="6442900851116057561">ChromiumOS tizimini ishga tushirish</translation>
-<translation id="6443470774889161065">Chromium siz tashrif buyurishingiz mumkin boʻlgan koʻplab sahifalarni oldindan yuklaydi, shunda ular tashrif buyurganingizda tezroq yuklanadi.</translation>
-<translation id="6450948450282634257">Narxlarni kuzatish va istalgan saytda narx pasayishi haqida xabar olish uchun telefonga Chromium ilovasini yuklab oling</translation>
-<translation id="645458117210240797">Oʻchiq • Chromium bu kengaytma manbasini tekshira olmadi</translation>
-<translation id="6455857529632101747">Chromium profillariga xush kelibsiz</translation>
-<translation id="6460614424172581323">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda Chromium ochilganda varaqlar guruhidan foydalanish taklifi chiqadi.</translation>
-<translation id="6466344609055215035">Hisobni Chromiumdan chiqarish</translation>
+<translation id="4616059973449743866">BernChrome siz tashrif buyurishingiz mumkin boʻlgan koʻplab sahifalarni oldindan yuklaydi, shunda ular tashrif buyurganingizda tezroq yuklanadi.</translation>
+<translation id="8863208906538661434">Narxlarni kuzatish va istalgan saytda narx pasayishi haqida xabar olish uchun telefonga BernChrome ilovasini yuklab oling</translation>
+<translation id="6895598494972715262">Oʻchiq • BernChrome bu kengaytma manbasini tekshira olmadi</translation>
+<translation id="5711621052860647982">BernChrome profillariga xush kelibsiz</translation>
+<translation id="6670537757789724930">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda BernChrome ochilganda varaqlar guruhidan foydalanish taklifi chiqadi.</translation>
+<translation id="7468449035140505001">Hisobni Chromiumdan chiqarish</translation>
 <translation id="6475125381371849386">Qidiruv bilan yangi yozishma boshlash</translation>
-<translation id="6475912303565314141">Bundan tashqari, kengaytma Chromium bosh sahifasini o‘zgarib qo‘ydi.</translation>
-<translation id="6510925080656968729">Chromium’ni o‘chirib tashlash</translation>
-<translation id="651535675648445253">Yorliqlar Chromiumda ochiladi</translation>
+<translation id="537223567892554210">Bundan tashqari, kengaytma BernChrome bosh sahifasini o‘zgarib qo‘ydi.</translation>
+<translation id="6124961990892450070">BernChrome’ni o‘chirib tashlash</translation>
+<translation id="4179067247277029401">Yorliqlar Chromiumda ochiladi</translation>
 <translation id="6534946732446042463">Internetni kezish davomida savollar berish uchun Qidiruv yon panelini qayta ochishingiz mumkin</translation>
-<translation id="6539122709674868420">Tashkilotingiz Chromium <ph name="TIMEOUT_DURATION" /> ishlatilmasa avtomatik yopilishini sozlagan. Brauzer maʼlumotlari oʻchirib tashlandi. Jumladan, tarix, avtomatik kiritish va yuklanmalar.</translation>
+<translation id="7209758114418074444">Tashkilotingiz BernChrome <ph name="TIMEOUT_DURATION" /> ishlatilmasa avtomatik yopilishini sozlagan. Brauzer maʼlumotlari oʻchirib tashlandi. Jumladan, tarix, avtomatik kiritish va yuklanmalar.</translation>
 <translation id="6556755379298048869">Tezkor tugmalar yordamida qidiring.</translation>
-<translation id="6563921047760808519"><ph name="BEGIN_LINK" />Chromium maʼlumotlaringizni qanday xavfsiz saqlashi<ph name="END_LINK" /> haqida batafsil</translation>
-<translation id="6564039629497156115">Bu sozlamaga kiritilgan oʻzgarishlar Chromium qayta ishga tushganda kuchga kiradi.</translation>
-<translation id="6567032987737689854">Chromium asosiy menyusidagi Kengaytmalar tugmasini bosib, kengaytmalarni boshqaring.</translation>
-<translation id="656935081669708576">Profilni almashtirib, boshqa Chromium profili parollarini koʻrish mumkin</translation>
-<translation id="6570579332384693436">Imloni tekshirish uchun Chromium siz kiritgan matnni Google serverlariga yuboradi</translation>
-<translation id="6598877126913850652">Chromium bildirishnomalar sozlamalarini ochish</translation>
+<translation id="3548699014622252314"><ph name="BEGIN_LINK" />BernChrome maʼlumotlaringizni qanday xavfsiz saqlashi<ph name="END_LINK" /> haqida batafsil</translation>
+<translation id="5729724218127253048">Bu sozlamaga kiritilgan oʻzgarishlar BernChrome qayta ishga tushganda kuchga kiradi.</translation>
+<translation id="2777079335975893837">BernChrome asosiy menyusidagi Kengaytmalar tugmasini bosib, kengaytmalarni boshqaring.</translation>
+<translation id="8413340302104814357">Profilni almashtirib, boshqa BernChrome profili parollarini koʻrish mumkin</translation>
+<translation id="8968648412291487736">Imloni tekshirish uchun BernChrome siz kiritgan matnni Google serverlariga yuboradi</translation>
+<translation id="2427199666388693578">BernChrome bildirishnomalar sozlamalarini ochish</translation>
 <translation id="6600016381025017075">Sahifadagi elementlar qidiruvi</translation>
-<translation id="6613594504749178791">O‘zgartirishlar Chromium qaytadan ishga tushirilganda kuchga kiradi.</translation>
+<translation id="8612351551713263747">O‘zgartirishlar BernChrome qaytadan ishga tushirilganda kuchga kiradi.</translation>
 <translation id="6614182654067789793">{NUM_TABS,plural, =1{Varaqni Qidiruvga ulashish}other{# ta varaqni Qidiruvga ulashish}}</translation>
 <translation id="6637855549677695722">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda Chromium ochilganda eng yaxshi Chromium xavfsizlik funksiyalarini olish taklifi chiqadi.</translation>
-<translation id="6637908313088374648">Endi Windows ishga tushirilganda Chromium ham ishga tushadi va darhol kezishni boshlash mumkin. Buni sozlamalarda faolsizlantirishingiz mumkin.</translation>
+<translation id="8755992099366363986">Endi Windows ishga tushirilganda BernChrome ham ishga tushadi va darhol kezishni boshlash mumkin. Buni sozlamalarda faolsizlantirishingiz mumkin.</translation>
 <translation id="6644846457769259194">Qurilmangiz yangilanmoqda (<ph name="PROGRESS_PERCENT" />)</translation>
-<translation id="665732753414869868">Chromium atrofingiz 3D xxaritasini yaratishi uchun kameradan foydalanishiga ruxsat kerak</translation>
-<translation id="6669284030132180248">Bukmarklarni Google hisobingizda ham saqlasangiz, Chromiumʼda mahsulot narxlarini kuzatishingiz va narx tushganda xabar olasiz.</translation>
+<translation id="3051581115711104002">BernChrome atrofingiz 3D xxaritasini yaratishi uchun kameradan foydalanishiga ruxsat kerak</translation>
+<translation id="8973336050660805877">Bukmarklarni Google hisobingizda ham saqlasangiz, Chromiumʼda mahsulot narxlarini kuzatishingiz va narx tushganda xabar olasiz.</translation>
 <translation id="6676384891291319759">Internetga ulanish</translation>
-<translation id="6691132793308828750">Bu ilova maʼlumotlarini Chromium xotirasidan olib tashlang</translation>
-<translation id="6709350901466051922">Chromium bu saytda mikrofondan foydalanishiga ruxsat kerak</translation>
+<translation id="5657085702687165417">Bu ilova maʼlumotlarini BernChrome xotirasidan olib tashlang</translation>
+<translation id="6251425948014017916">BernChrome bu saytda mikrofondan foydalanishiga ruxsat kerak</translation>
 <translation id="6712881677154121168">Yuklab olinmadi: <ph name="DOWNLOAD_ERROR" />.</translation>
-<translation id="6717134281241384636">Profilingizdan foydalanib bo‘lmaydi, chunki u yanada yangiroq Chromium versiyasiga ta’luqli.
+<translation id="9024222798234909362">Profilingizdan foydalanib bo‘lmaydi, chunki u yanada yangiroq BernChrome versiyasiga ta’luqli.
 
-Ba’zi imkoniyatlar ishlamasligi mumkin. Profilni saqlash uchun boshqa jild tayinlang yoki yangiroq Chromium versiyasidan foydalaning.</translation>
-<translation id="6729124504294600478">Moslashtirish va boshqa funksiyalarni olish uchun Veb va ilovalardagi faoliyat tarixi va ulangan Google xizmatlarida Chromiumni kiriting</translation>
-<translation id="6734291798041940871">Chromium allaqachon kompyuterdagi barcha foydalanuvchilar uchun o‘rnatilgan.</translation>
+Ba’zi imkoniyatlar ishlamasligi mumkin. Profilni saqlash uchun boshqa jild tayinlang yoki yangiroq BernChrome versiyasidan foydalaning.</translation>
+<translation id="3009676849483743287">Moslashtirish va boshqa funksiyalarni olish uchun Veb va ilovalardagi faoliyat tarixi va ulangan Google xizmatlarida Chromiumni kiriting</translation>
+<translation id="7559918293354525622">BernChrome allaqachon kompyuterdagi barcha foydalanuvchilar uchun o‘rnatilgan.</translation>
 <translation id="6737759643107005803"><ph name="DOMAIN" /> tomonidan boshqarilmaydigan Gemini yordamchisiga qaytish</translation>
-<translation id="6742093177587589736">Barcha qurilmalarda bukmarklarni olish uchun Chromium hisobiga kiring Hisobga kirilgandan keyin bu bukmark Google hisobida saqlanadi.</translation>
+<translation id="89186210678046567">Barcha qurilmalarda bukmarklarni olish uchun BernChrome hisobiga kiring Hisobga kirilgandan keyin bu bukmark Google hisobida saqlanadi.</translation>
 <translation id="674891594898436429">Ushbu varaqdagi faol qidiruvni yopish</translation>
-<translation id="6751374565094704799">Chromium V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo Chromium brauzerining hujumlardan himoyasini biroz pasaytiradi. Bu sozlama yoniq.</translation>
-<translation id="6754665438209053659">{count,plural, =1{Ayrim Chromium maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar (1 obyekt) oʻchib ketadi.}other{Ayrim Chromium maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar ({count} obyekt) oʻchib ketadi.}}</translation>
+<translation id="8871743921754373677">BernChrome V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo BernChrome brauzerining hujumlardan himoyasini biroz pasaytiradi. Bu sozlama yoniq.</translation>
+<translation id="19847101790194674">{count,plural, =1{Ayrim BernChrome maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar (1 obyekt) oʻchib ketadi.}other{Ayrim BernChrome maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar ({count} obyekt) oʻchib ketadi.}}</translation>
 <translation id="6804256634866838775">Faol qidiruvni bekor qilish</translation>
 <translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Obuna.</translation>
 <translation id="6831043979455480757">Tarjima</translation>
 <translation id="684888714667046800">Internetga ulanilmadi. Himoya devori ishlatsangiz, <ph name="PRODUCT_EXE_NAME" /> ruxsat etilgan roʻyxatda borligini tekshiring.</translation>
-<translation id="6857782730669500492">Chromium – <ph name="PAGE_TITLE" /></translation>
+<translation id="7655943330749461762">BernChrome – <ph name="PAGE_TITLE" /></translation>
 <translation id="6859580922007887573">Davom etish uchun tegining</translation>
 <translation id="6862030660799253820">Rasmli qidiruv orqali bu rasmni topish</translation>
 <translation id="6869568587896659271">Sevimli saytlaringizga manzil qatori ostidan bir zumda kiring</translation>
-<translation id="6873893289264747459">Chromium “<ph name="EXTENSION_NAME" />” kengaytmasi tarkibida zararli dastur aniqladi</translation>
+<translation id="1034297114236766599">BernChrome “<ph name="EXTENSION_NAME" />” kengaytmasi tarkibida zararli dastur aniqladi</translation>
 <translation id="6877155553248388166">qidiruv hududining pastki oʻng burchagi: oʻng <ph name="RIGHT" />%, past <ph name="BOTTOM" />%</translation>
 <translation id="6896758677409633944">Nusxa olish</translation>
 <translation id="6898028264630240901">Internetni kezish davomida savollar berish uchun Kontekstli vazifalarni qadashingiz mumkin</translation>
-<translation id="6901631050894301805">Chromiumni birlamchi brauzer etib tayinlang va vazifalar paneliga mahkamlang</translation>
-<translation id="6909503629704372277">Chromium profillarini boshqarish</translation>
+<translation id="1375748802826545488">Chromiumni birlamchi brauzer etib tayinlang va vazifalar paneliga mahkamlang</translation>
+<translation id="5647201048909384247">BernChrome profillarini boshqarish</translation>
 <translation id="6919942714452658456">Bunda:
           <ph name="LINE_BREAKS" />
             • Boshlangʻich sahifa, yangi varaq sahifasi, qidiruv tizimi va qadalgan varaqlar tiklanadi
@@ -576,200 +576,200 @@ Ba’zi imkoniyatlar ishlamasligi mumkin. Profilni saqlash uchun boshqa jild tay
             • Chromium yorliqlari tiklanadi
             <ph name="LINE_BREAKS" />
             Bukmarklar, tarix va saqlangan parollar joyida qoladi.</translation>
-<translation id="6948031725951063910">Chromium brauzeridagi bukmarklar soni limitiga (<ph name="BOOKMARK_LIMIT" />) yetdi, shu sababli ayrim bukmarklar Google hisobingizga saqlanmadi.
+<translation id="203643556822356431">BernChrome brauzeridagi bukmarklar soni limitiga (<ph name="BOOKMARK_LIMIT" />) yetdi, shu sababli ayrim bukmarklar Google hisobingizga saqlanmadi.
 
 Ayrim bukmarklar hisobingizdan oʻchirilmaguncha yangilari saqlanmaydi. Hozir hisobdan chiqsangiz, saqlanmagan bukmarklar oʻchib ketadi.</translation>
-<translation id="6964305034639999644">Havolani Chromium &amp;inkognito oynasida ochish</translation>
+<translation id="4341862287525727199">Havolani BernChrome &amp;inkognito oynasida ochish</translation>
 <translation id="6965382102122355670">OK</translation>
-<translation id="7003299027384820442"><ph name="ACCOUNT_EMAIL" /> hisobingizda Chromium maʼlumotlaridan foydalanish va saqlash uchun kalit iborangizni kiriting</translation>
+<translation id="6443270647521609897"><ph name="ACCOUNT_EMAIL" /> hisobingizda BernChrome maʼlumotlaridan foydalanish va saqlash uchun kalit iborangizni kiriting</translation>
 <translation id="7011190694940573312">Operatsion tizim versiyasi mos emasligi sababli oʻrnatilmadi.</translation>
 <translation id="7024536598735240744">Arxivdan chiqarish xatosi: <ph name="UNPACK_ERROR" />.</translation>
-<translation id="7037186623849853406">{COUNT,plural, =1{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda. Izolyatsiyalangan oyna qayta ochilmaydi.}other{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda. # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
-<translation id="7045244423563602563">Chromium brauzerini oʻzingizga moslashtiring</translation>
+<translation id="1396547490003407787">{COUNT,plural, =1{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda. Izolyatsiyalangan oyna qayta ochilmaydi.}other{Kuchaytirilgan himoya yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda. # ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
+<translation id="2732989653406656187">BernChrome brauzerini oʻzingizga moslashtiring</translation>
 <translation id="7047386856539490735">Bu natijalar foydalimi?</translation>
 <translation id="7056949952597412593">Asboblar panelidagi “Yon paneldagi qidiruv” tugmasi orqali internetni kezish davomida savollar berish uchun Qidiruvni yon panelda istalgan vaqtda qayta ochishingiz mumkin</translation>
-<translation id="705851970750939768">Chromium‘ni yangilash</translation>
-<translation id="7067091210845072982">Agar rasmga foydali tavsif berilmagan boʻlsa, Chromium uni sizga tavsiflaydi. Tavsif yaratish uchun rasmlar Googlega yuboriladi.</translation>
-<translation id="7141270731789036260">Chrome for Testing versiyasini sozlash</translation>
-<translation id="7147227333672430807">Xabarlar, hujjatlar va boshqa ilovalardagi havolalarni har doim Chromium orqali ochishingiz mumkin</translation>
-<translation id="7163519456498498587">Chromiumdan olib tashlash: <ph name="EXTENSION_NAME" /></translation>
-<translation id="7173822816570314652">Tashkilotingiz Chromium <ph name="TIMEOUT_DURATION" /> ishlatilmasa maʼlumotlari oʻchirilishini sozlagan. Jumladan, tarix, avtomatik kiritish va yuklanmalar.</translation>
-<translation id="718435575166326686">Chromium bu saytda kameradan foydalanishiga ruxsat kerak</translation>
-<translation id="7196312274710523067">Chromium ishga tushmadi. Qayta urining.</translation>
-<translation id="7204669035546236137">Chromium ichida Gemini yordamchisiga istalgan savolni bering</translation>
-<translation id="7213008767289637091">Istalganda tez ochish uchun Chromiumni Dokda qoldiring</translation>
-<translation id="7213407614656404070">Xabarlar, hujjatlar va boshqa ilovalardagi havolalarni har doim Chromium orqali ochish</translation>
+<translation id="6178865925674659404">BernChrome‘ni yangilash</translation>
+<translation id="4359523036409580991">Agar rasmga foydali tavsif berilmagan boʻlsa, BernChrome uni sizga tavsiflaydi. Tavsif yaratish uchun rasmlar Googlega yuboriladi.</translation>
+<translation id="4578341883297422629">BernChrome for Testing versiyasini sozlash</translation>
+<translation id="9120857073532333193">Xabarlar, hujjatlar va boshqa ilovalardagi havolalarni har doim BernChrome orqali ochishingiz mumkin</translation>
+<translation id="4027391991445734532">Chromiumdan olib tashlash: <ph name="EXTENSION_NAME" /></translation>
+<translation id="8068282142237278005">Tashkilotingiz BernChrome <ph name="TIMEOUT_DURATION" /> ishlatilmasa maʼlumotlari oʻchirilishini sozlagan. Jumladan, tarix, avtomatik kiritish va yuklanmalar.</translation>
+<translation id="6173698018861955923">BernChrome bu saytda kameradan foydalanishiga ruxsat kerak</translation>
+<translation id="4892722421096173756">BernChrome ishga tushmadi. Qayta urining.</translation>
+<translation id="618506547708230979">BernChrome ichida Gemini yordamchisiga istalgan savolni bering</translation>
+<translation id="1140213108921392254">Istalganda tez ochish uchun Chromiumni Dokda qoldiring</translation>
+<translation id="8083763949535415215">Xabarlar, hujjatlar va boshqa ilovalardagi havolalarni har doim BernChrome orqali ochish</translation>
 <translation id="7216228761061470870">Kompyuterda Rasm orqali qidiruv ishlatilganda sahifa sarlavhasi, URL manzili va kontent (jumladan, PDF fayllar) serverga yuboriladi.</translation>
-<translation id="7223968959479464213">Vazifalar menejeri – Chromium</translation>
-<translation id="7227958669698166857"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, saqlangan maʼlumotlar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
-<translation id="7252276985725323153">Darhol kezishni boshlang: Chromium endi Windows ishga tushirilganda ochiladi.</translation>
+<translation id="2722475033537391014">Vazifalar menejeri – BernChrome</translation>
+<translation id="8384677192078195055"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, saqlangan maʼlumotlar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
+<translation id="5943304084565349081">Darhol kezishni boshlang: BernChrome endi Windows ishga tushirilganda ochiladi.</translation>
 <translation id="7274695763216404502">Mahkamlandi! Endi uni asboblar panelidan ochish mumkin</translation>
 <translation id="7288567540154601580">Varaqlar va kengaytmalar</translation>
-<translation id="7295544978856094497">{NUM_EXTENSIONS,plural, =1{Chromium uni olib tashlashni tavsiya qiladi}other{Chromium ularni olib tashlashni tavsiya qiladi}}</translation>
-<translation id="7296334833518879294">Tizim audiosini ulashish uchun Tizim sozlamalarini ochib, Chromium uchun “Faqat tizim audiosini yozib olish” ruxsatini bering. Keyin Chromium qayta ishga tushirilishi kerak.</translation>
+<translation id="8025999775790024370">{NUM_EXTENSIONS,plural, =1{BernChrome uni olib tashlashni tavsiya qiladi}other{BernChrome ularni olib tashlashni tavsiya qiladi}}</translation>
+<translation id="449371168106471256">Tizim audiosini ulashish uchun Tizim sozlamalarini ochib, BernChrome uchun “Faqat tizim audiosini yozib olish” ruxsatini bering. Keyin BernChrome qayta ishga tushirilishi kerak.</translation>
 <translation id="7299899569525778554">Kompyuterda qidirish</translation>
-<translation id="731795002583552498">Chromium yangilanmoqda</translation>
-<translation id="7318036098707714271">Sozlamalaringiz saqlanadigan fayl noto‘g‘ri yoki yaroqsiz holatda.
+<translation id="5099080949851386519">BernChrome yangilanmoqda</translation>
+<translation id="2812367619440868275">Sozlamalaringiz saqlanadigan fayl noto‘g‘ri yoki yaroqsiz holatda.
 
-Chromium sozlamalaringizni qaytadan tiklay olmadi.</translation>
+BernChrome sozlamalaringizni qaytadan tiklay olmadi.</translation>
 <translation id="7324051657739063017">Internetni kezish davomida savollar berish uchun Kontekstli vazifalarni istalgan vaqtda qayta ochishingiz mumkin</translation>
-<translation id="7347827960336370838">Shifrlangan maʼlumotlarni faqatgina kodli ibora yordamida oʻqish mumkin. Kodli ibora ulashilmaydi va Google serverlarida saqlanmaydi. Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, <ph name="BEGIN_LINK" />hisobingizda Chromium maʼlumotlarini oʻchirishingiz<ph name="END_LINK" /> kerak.</translation>
-<translation id="7349591376906416160">Tizim administratori tomonidan Chromium brauzeri <ph name="TARGET_URL_HOSTNAME" /> sahifasini <ph name="ALTERNATIVE_BROWSER_NAME" /> orqali ochiladigan qilib sozlangan.</translation>
+<translation id="2466561886662581598">Shifrlangan maʼlumotlarni faqatgina kodli ibora yordamida oʻqish mumkin. Kodli ibora ulashilmaydi va Google serverlarida saqlanmaydi. Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, <ph name="BEGIN_LINK" />hisobingizda BernChrome maʼlumotlarini oʻchirishingiz<ph name="END_LINK" /> kerak.</translation>
+<translation id="3442495863521326000">Tizim administratori tomonidan BernChrome brauzeri <ph name="TARGET_URL_HOSTNAME" /> sahifasini <ph name="ALTERNATIVE_BROWSER_NAME" /> orqali ochiladigan qilib sozlangan.</translation>
 <translation id="7352651011704765696">Xatolik yuz berdi.</translation>
-<translation id="7368826207863345663">Chromium yangilanishlari macOS 13 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: macOS 12.</translation>
-<translation id="7376384068949534168">Yaqinda ochmagansiz. Chromium olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /></translation>
+<translation id="8365892978688745670">BernChrome yangilanishlari macOS 13 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: macOS 12.</translation>
+<translation id="588564296193016744">Yaqinda ochmagansiz. BernChrome olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /></translation>
 <translation id="73786666777299047">Chrome internet-do‘konida ochish</translation>
-<translation id="7394275517973019558">Chromium ichidagi Gemini belgisini tizim panelida chiqarish</translation>
+<translation id="3280035897313427207">BernChrome ichidagi Gemini belgisini tizim panelida chiqarish</translation>
 <translation id="7401687852903179959">Rasmli qidiruv orqali bu videoni topish</translation>
-<translation id="7407655596887111931">Chromium endi birlamchi brauzeringiz</translation>
-<translation id="7413153308467572558">Ishni kelgan joyidan davom ettiring: Chromium har safar qayta ishga tushganda oxirgi varaqlarni tiklashi mumkin. Faolsizlantirish uchun bu yerga kiring:</translation>
-<translation id="7427879960656355200">Chromiumga parollarni import qilish</translation>
-<translation id="744815265653811511">1. Quyida <ph name="BUTTON_LABEL" /> tugmasini bosing
+<translation id="6315613862923634690">BernChrome endi birlamchi brauzeringiz</translation>
+<translation id="485280731353232577">Ishni kelgan joyidan davom ettiring: BernChrome har safar qayta ishga tushganda oxirgi varaqlarni tiklashi mumkin. Faolsizlantirish uchun bu yerga kiring:</translation>
+<translation id="2674727074858927772">Chromiumga parollarni import qilish</translation>
+<translation id="6276151489852166652">1. Quyida <ph name="BUTTON_LABEL" /> tugmasini bosing
 2. Windows sozlamalarida <ph name="BUTTON_2" /> tugmasini bosing
 3. Tezkor kirish uchun Chromiumni vazifalar paneliga mahkamlash uchun Windows bildirishnomasida <ph name="BUTTON_3" /> tugmasini bosing</translation>
-<translation id="7449453770951226939"><ph name="PAGE_TITLE" /> - Chromium Dev</translation>
+<translation id="6065205248989307278"><ph name="PAGE_TITLE" /> - BernChrome Dev</translation>
 <translation id="7450541714075000668">Matn nusxalandi</translation>
-<translation id="7458892263350425044">Mikrofondan foydalanish uchun <ph name="BEGIN_LINK" />tizim sozlamalari<ph name="END_LINK" /> orqali Chromiumga ruxsat bering</translation>
-<translation id="7461356015007898716">Chromium yangilanishlari Windows 10 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: Windows 7.</translation>
-<translation id="7467949745582939695">Chromium qayta ishga tushirilsinmi?</translation>
-<translation id="7483335560992089831">Tizimdagi joriy versiyadagi Chromium‘ni o‘rnatib bo‘lmaydi. Chromium‘ni yoping va qaytadan urinib ko‘ring.</translation>
-<translation id="751935028865900641">Saytlar kutilganidek ishlashi mumkin. Barcha Chromium oynalari yopilganda aksariyat saytlardan chiqib ketasiz, ammo Chromium hisobingizga kirganingizda Google hisobingizdan chiqmaysiz.</translation>
+<translation id="1538045677189890289">Mikrofondan foydalanish uchun <ph name="BEGIN_LINK" />tizim sozlamalari<ph name="END_LINK" /> orqali Chromiumga ruxsat bering</translation>
+<translation id="5493605525690345134">BernChrome yangilanishlari Windows 10 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: Windows 7.</translation>
+<translation id="5993797187383452162">BernChrome qayta ishga tushirilsinmi?</translation>
+<translation id="8749603970885725787">Tizimdagi joriy versiyadagi BernChrome‘ni o‘rnatib bo‘lmaydi. BernChrome‘ni yoping va qaytadan urinib ko‘ring.</translation>
+<translation id="8205944442140813461">Saytlar kutilganidek ishlashi mumkin. Barcha BernChrome oynalari yopilganda aksariyat saytlardan chiqib ketasiz, ammo BernChrome hisobingizga kirganingizda Google hisobingizdan chiqmaysiz.</translation>
 <translation id="7527373353833064142">Internetni kezish davomida savollar berish uchun Qidiruv panelini istalgan vaqtda qayta ochishingiz mumkin</translation>
-<translation id="753534427205733210">{0,plural, =1{Chromium 1 daqiqadan keyin qayta ishga tushadi}other{Chromium # daqiqadan keyin qayta ishga tushadi}}</translation>
-<translation id="7565444033145385702">Maʼlumotlaringizni himoyalash maqsadida Chromium brauzeriga uzoq vaqt kirmagan saytlardan ruxsatlarni olib tashlashi uchun ruxsat bering.</translation>
+<translation id="530633314032732574">{0,plural, =1{BernChrome 1 daqiqadan keyin qayta ishga tushadi}other{BernChrome # daqiqadan keyin qayta ishga tushadi}}</translation>
+<translation id="7579867953993446431">Maʼlumotlaringizni himoyalash maqsadida BernChrome brauzeriga uzoq vaqt kirmagan saytlardan ruxsatlarni olib tashlashi uchun ruxsat bering.</translation>
 <translation id="7582826101081069259">Chrome ichida Qidiruvni qayta ochish</translation>
-<translation id="7583104404158659071">Darhol kezishni boshlash uchun Chromiumni avtomatik ishga tushiring.</translation>
+<translation id="8483831378719783754">Darhol kezishni boshlash uchun Chromiumni avtomatik ishga tushiring.</translation>
 <translation id="7583399374488819119"><ph name="COMPANY_NAME" /> oʻrnatish vositasi</translation>
 <translation id="7583487342282700781">Yangi belgi, bir xil yorliq: yon paneldagi Qidiruv bilan kezayotganda savol berish uchun bosing.</translation>
 <translation id="7603292664535326725">Tayyor! Endi yon paneldagi Qidiruv bilan internetni kezish davomida savollaringizga javoblarni oson olishingiz mumkin</translation>
-<translation id="761356813943268536">Chromium kamera va mikrofoningizdan foydalanmoqda.</translation>
-<translation id="7622753900276619808">Endi koʻproq Chromium funksiyalaridan foydalanishingiz mumkin</translation>
+<translation id="953811416066275823">BernChrome kamera va mikrofoningizdan foydalanmoqda.</translation>
+<translation id="2596215240562640860">Endi koʻproq BernChrome funksiyalaridan foydalanishingiz mumkin</translation>
 <translation id="7624307931717240213">Bu xizmatni yaxshilash uchun axborotdan foydalanamiz. Maxfiylik siyosati va Xizmat shartlari bilan tanishing.</translation>
 <translation id="7649070708921625228">Yordam</translation>
-<translation id="7650134251917003571">Chromium ilovasini yuklab olish</translation>
+<translation id="5553398181894100244">BernChrome ilovasini yuklab olish</translation>
 <translation id="7658239707568436148">Bekor qilish</translation>
-<translation id="7686590090926151193">Chromium standart brauzer sifatida tayinlanmagan</translation>
-<translation id="7689606757190482937">Chromiumni barcha qurilmalaringizda sinxronlang va o‘zingizga moslab oling</translation>
-<translation id="7699779824407626136">Chromium yangilanishi</translation>
-<translation id="7700735928747402058">Chromiumdagi ishingiz himoyalangan</translation>
+<translation id="6902477347503211650">BernChrome standart brauzer sifatida tayinlanmagan</translation>
+<translation id="8971189147522531353">Chromiumni barcha qurilmalaringizda sinxronlang va o‘zingizga moslab oling</translation>
+<translation id="672609575642606075">BernChrome yangilanishi</translation>
+<translation id="7643445537634984231">Chromiumdagi ishingiz himoyalangan</translation>
 <translation id="7716950018788545737">Vazifalar yakunlandi.</translation>
 <translation id="77283119132245232"><ph name="BROWSER_NAME" /> brauzeriga tizim trassirovkasi xizmatlari taqdim etiladi. Xizmat oʻchiq boʻlsa, brauzer yaratgan unumdorlik trassirovkalariga kontekstni almashtirish hamda oqim tayyorligi kabi tizim hodisalari kiritilmaydi.</translation>
-<translation id="7745317241717453663">Bu qurilmadagi brauzer tarixini tozalaydi. Ma’lumotlaringizni keyinroq olish uchun Chromium brauzeriga <ph name="USER_EMAIL" /> sifatida kiring.</translation>
+<translation id="258665290345782734">Bu qurilmadagi brauzer tarixini tozalaydi. Ma’lumotlaringizni keyinroq olish uchun BernChrome brauzeriga <ph name="USER_EMAIL" /> sifatida kiring.</translation>
 <translation id="7747138024166251722">O‘rnatish dasturi vaqtinchalik katalog yarata olmadi. Sizda ilovalar o‘rnatish uchun yetarli vakolat yoki disk yetarli bo‘sh joy yo‘q bo‘lsa kerak.</translation>
-<translation id="7750130090210923118">Chromium birlamchi mavzusini tiklash</translation>
-<translation id="7752521946322750699">Chromiumda ishingiz xavfsizligini taʼminlash uchun tashkilotingiz Chromium hisobingizga kirganingizda ayrim maʼlumotlarni koʻrishi yoki boshqarishi mumkin.</translation>
-<translation id="7781047659465034537">Chromiumni birlamchi etib tayinlang va vazifalar paneliga mahkamlang</translation>
-<translation id="7786760609782648049">Chromiumni tezlashtirish</translation>
-<translation id="7790626492778995050"><ph name="PAGE_TITLE" /> - Chromium Canary</translation>
-<translation id="7803986347287457849">Internetingizni kuzatuvchi tomonlarga ochadigan saytlaringizni koʻrishni qiyinlashtiring. Chromium DNS (Domen nomlari tizimi) qaydlaridan saytning IP manzilini shifrlangan aloqa yordamida tekshiradi.</translation>
+<translation id="6389737019225132039">BernChrome birlamchi mavzusini tiklash</translation>
+<translation id="4907108099296830389">Chromiumda ishingiz xavfsizligini taʼminlash uchun tashkilotingiz BernChrome hisobingizga kirganingizda ayrim maʼlumotlarni koʻrishi yoki boshqarishi mumkin.</translation>
+<translation id="2079490301792343896">Chromiumni birlamchi etib tayinlang va vazifalar paneliga mahkamlang</translation>
+<translation id="8940598140097848135">Chromiumni tezlashtirish</translation>
+<translation id="6417364262279104332"><ph name="PAGE_TITLE" /> - BernChrome Canary</translation>
+<translation id="2481218026171415570">Internetingizni kuzatuvchi tomonlarga ochadigan saytlaringizni koʻrishni qiyinlashtiring. BernChrome DNS (Domen nomlari tizimi) qaydlaridan saytning IP manzilini shifrlangan aloqa yordamida tekshiradi.</translation>
 <translation id="7810005234485217901">Tezkor ochish uchun Rasm orqali qidiruvni mahkamlash mumkin</translation>
-<translation id="7813559034750130602">{COUNT,plural, =1{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Chromium uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin ular qayta ochilmaydi.}}</translation>
-<translation id="7828527096541974699">Chromium bilan qaysi maʼlumotlarni ulashishni tanlang</translation>
-<translation id="7828947555739565424">Bu hisobli Chromium profili ushbu qurilmada allaqachon mavjud</translation>
+<translation id="8002760659046660734">{COUNT,plural, =1{BernChrome uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{BernChrome uchun yangilanish mavjud va brauzer qayta ishga tushirilganda oʻrnatiladi. Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin ular qayta ochilmaydi.}}</translation>
+<translation id="629996144264574205">BernChrome bilan qaysi maʼlumotlarni ulashishni tanlang</translation>
+<translation id="5444263294612042897">Bu hisobli BernChrome profili ushbu qurilmada allaqachon mavjud</translation>
 <translation id="7845233973568007926">Oʻrnatganingiz uchun tashakkur! <ph name="BUNDLE_NAME" />ni ishlatishdan oldin kompyuterni qayta ishga tushirishingiz lozim.</translation>
-<translation id="7847673590271334840">Qidiruv tizimingiz Chromiumdan tashqarida oʻzgartirildi. Maʼlumotlaringizni himoyalash maqsadida Chromium uni birlamchi sozlamasiga qaytardi. <ph name="LEARN_MORE_LINK" /></translation>
-<translation id="7853661403199074278">Chromiumni moslab, unga yangi qiyofa bering</translation>
-<translation id="7859018312476869945">Manzillar qatori yoki qidiruv oynasiga matn kiritilganda Chromium yaxshiroq takliflar olish uchun yozilgan matnni birlamchi qidiruv tizimiga yuboradi. Inkognito rejimda bu funksiya yoqilmasin</translation>
-<translation id="7867198900892795913">Chromium brauzerining so‘nggi versiyasini o‘rnatib bo‘lmadi. Xavfsizlik sozlamalariga kiritilgan tuzatishlar va yangi funksiyalardan bahramand bo‘la olmaysiz.</translation>
-<translation id="7873537467422636035">Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, <ph name="BEGIN_LINK" />hisobingizda Chromium maʼlumotlarini oʻchiring<ph name="END_LINK" />.</translation>
-<translation id="7874369989024033742">Chromium ichidagi Gemini panelini istalganda tez ochish</translation>
-<translation id="7934340546140346950">Chromium himoyasiz ulanishlarni imkon qadar HTTPS protokolga avtomatik yangilaydi</translation>
-<translation id="7937630085815544518">Avvallari siz Chromium‘ga <ph name="USER_EMAIL_ADDRESS" /> hisobidan kirgandingiz. O‘sha hisobdan foydalanib yana qaytadan kiring.</translation>
-<translation id="7944602660083060118"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, bukmarklar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
+<translation id="6423782414065061223">Qidiruv tizimingiz Chromiumdan tashqarida oʻzgartirildi. Maʼlumotlaringizni himoyalash maqsadida BernChrome uni birlamchi sozlamasiga qaytardi. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="4858694049790267130">Chromiumni moslab, unga yangi qiyofa bering</translation>
+<translation id="6145940988158638378">Manzillar qatori yoki qidiruv oynasiga matn kiritilganda BernChrome yaxshiroq takliflar olish uchun yozilgan matnni birlamchi qidiruv tizimiga yuboradi. Inkognito rejimda bu funksiya yoqilmasin</translation>
+<translation id="1526966926810730322">BernChrome brauzerining so‘nggi versiyasini o‘rnatib bo‘lmadi. Xavfsizlik sozlamalariga kiritilgan tuzatishlar va yangi funksiyalardan bahramand bo‘la olmaysiz.</translation>
+<translation id="3936746241434834937">Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, <ph name="BEGIN_LINK" />hisobingizda BernChrome maʼlumotlarini oʻchiring<ph name="END_LINK" />.</translation>
+<translation id="7587659373428703889">BernChrome ichidagi Gemini panelini istalganda tez ochish</translation>
+<translation id="2249999766460649592">BernChrome himoyasiz ulanishlarni imkon qadar HTTPS protokolga avtomatik yangilaydi</translation>
+<translation id="3465242428276721278">Avvallari siz BernChrome‘ga <ph name="USER_EMAIL_ADDRESS" /> hisobidan kirgandingiz. O‘sha hisobdan foydalanib yana qaytadan kiring.</translation>
+<translation id="4530604982514049606"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, bukmarklar va boshqa maʼlumotlardan barcha qurilmalarda foydalana olasiz.</translation>
 <translation id="7947655529129620297">Internetni kezish davomida savollar berish uchun Qidiruvni yon panelga qadashingiz mumkin</translation>
-<translation id="7975919845073681630">Chromium takroran o‘rnatilgan, shuning uchun u asosiy brauzer bo‘la olmaydi.</translation>
-<translation id="7997934263947464652">Nomaʼlum manbalar kengaytmalari, ilovalari va mavzulari qurilmangizni zararlashi mumkin. Chromium ularni faqat <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> orqali oʻrnatishni tavsiya qiladi</translation>
+<translation id="7113267356276208077">BernChrome takroran o‘rnatilgan, shuning uchun u asosiy brauzer bo‘la olmaydi.</translation>
+<translation id="4759025007322535872">Nomaʼlum manbalar kengaytmalari, ilovalari va mavzulari qurilmangizni zararlashi mumkin. BernChrome ularni faqat <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> orqali oʻrnatishni tavsiya qiladi</translation>
 <translation id="8004582292198964060">Brauzer</translation>
 <translation id="8008233848513969696">Qidiruv yon panelini yopish</translation>
-<translation id="8013436988911883588">Chromium saytlarga ulanganda sizdan ruxsat so‘raydi.</translation>
+<translation id="3287409668239773099">BernChrome saytlarga ulanganda sizdan ruxsat so‘raydi.</translation>
 <translation id="8014387184082426885">Tayyor! Endi Qidiruv paneli bilan internetni kezish davomida savollaringizga javoblarni oson olishingiz mumkin</translation>
-<translation id="8031714377769448844">Istalganda tezkor ochish uchun Chromium ilovasini vazifalar paneliga mahkamlang</translation>
+<translation id="3386046240999003847">Istalganda tezkor ochish uchun BernChrome ilovasini vazifalar paneliga mahkamlang</translation>
 <translation id="80471789339884597">Oʻrnatganingiz uchun tashakkur! <ph name="BUNDLE_NAME" />ni ishlatishdan oldin barcha brauzerlarni qayta ishga tushirishingiz kerak.</translation>
 <translation id="8054112667659782652">Rasm orqali qidiruv tezkor tugmasi doim chiqsin</translation>
-<translation id="8077498902115777962">Chromium ilovalarni fonda ishga tushirishini faolsizlantirish</translation>
+<translation id="1203435606303546354">BernChrome ilovalarni fonda ishga tushirishini faolsizlantirish</translation>
 <translation id="80790299200510644">Rasm qidirish</translation>
 <translation id="8086881907087796310">Kompyuter minimal talablarga javob bermasligi sababli oʻrnatilmadi.</translation>
 <translation id="8095439028686936591">ChromeOS oxirgi versiyada</translation>
-<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
-<translation id="8105840573057009683">Chromium bu saytda joylashuv axborotidan foydalanishiga ruxsat kerak</translation>
-<translation id="8107060931443639922">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda Chromium ochilganda narx kuzatuvi xabarlarini yoqish taklifi chiqadi.</translation>
+<translation id="8146405280003103249"><ph name="PAGE_TITLE" /> - BernChrome for Testing</translation>
+<translation id="1980164505169952335">BernChrome bu saytda joylashuv axborotidan foydalanishiga ruxsat kerak</translation>
+<translation id="6003393017550700360">Keyingi safar <ph name="DEVICE_TYPE" /> qurilmangizda BernChrome ochilganda narx kuzatuvi xabarlarini yoqish taklifi chiqadi.</translation>
 <translation id="8118331347066725040">Lens bilan qidirish haqida fikr-mulohaza yuborish</translation>
-<translation id="8130609355518033382">Chromiumni oʻzingizga moslang</translation>
+<translation id="9151781106550319506">Chromiumni oʻzingizga moslang</translation>
 <translation id="813913629614996137">Ishga tushirilmoqda...</translation>
 <translation id="8158143604667288086">Internetni kezish davomida savollar berish uchun Qidiruvni Chrome brauzeriga qadashingiz mumkin</translation>
-<translation id="8161503455832158203">Chromium ichidagi Gemini panelini tezkor tugma orqali ochish</translation>
-<translation id="8164014945047474187">Chromium Qoʻshimcha xizmat shartlari</translation>
-<translation id="8172503648109091906">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Chromium brauzerini qayta ishga tushirishni talab qilmoqda Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Brauzer qayta ishga tushirilganda ular qayta ochilmaydi.}}</translation>
-<translation id="81770708095080097">Bu fayl xavfli edi va u Chromium tomonidan bloklandi.</translation>
+<translation id="8911821057490823710">BernChrome ichidagi Gemini panelini tezkor tugma orqali ochish</translation>
+<translation id="8087620817951554336">BernChrome Qoʻshimcha xizmat shartlari</translation>
+<translation id="656090743224939096">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun BernChrome brauzerini qayta ishga tushirishni talab qilmoqda Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Brauzer qayta ishga tushirilganda ular qayta ochilmaydi.}}</translation>
+<translation id="464027458182155740">Bu fayl xavfli edi va u BernChrome tomonidan bloklandi.</translation>
 <translation id="8177472873527554730">Sahifada kontent topilmadi</translation>
-<translation id="8200109504272824693"><ph name="USER_EMAIL" /> hisobingizda Chromium maʼlumotlaridan foydalanish va saqlash uchun kalit iborangizni kiriting</translation>
+<translation id="953591022851829587"><ph name="USER_EMAIL" /> hisobingizda BernChrome maʼlumotlaridan foydalanish va saqlash uchun kalit iborangizni kiriting</translation>
 <translation id="820759916613250543">Rasmli qidiruv orqali bu rasmni topish</translation>
 <translation id="8221491193165283816">Odatda bildirishnomalarni bloklaysiz. Bu saytga ruxsat berish uchun bu yerga bosing.</translation>
-<translation id="8223363452568144035">Kameradan foydalanish uchun <ph name="BEGIN_LINK" />tizim sozlamalari<ph name="END_LINK" /> orqali Chromiumga ruxsat bering</translation>
-<translation id="8232193495299001329">Chromium bu kengaytma manbasini tekshira olmadi va u xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
-<translation id="8248265253516264921">Agar rasmga foydali tavsif berilmagan boʻlsa, Chromium uni sizga tavsiflaydi. Tavsif yaratish uchun rasmlar Googlega yuboriladi. Bu sozlamani istalgan vaqtda faolsizlantirish mumkin.</translation>
-<translation id="8254601181414348851">Chromiumga yangi profil orqali kirasizmi?</translation>
-<translation id="8262224117913639129"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi parollar va boshqa maʼlumotlardan foydalana olasiz.</translation>
-<translation id="8277334259226003205">Chromium ichidagi Gemini belgisini tizim panelida chiqarish va tezkor tugmasini yoqish</translation>
-<translation id="8286943863733751221">Xavfli saytlar va yuklanmalar haqida <ph name="BEGIN_LINK" />Chromium sizni ogohlantiradi<ph name="END_LINK" /></translation>
-<translation id="8295827201165805317">Yaqinda ochmagansiz. Chromium olib tashladi: <ph name="PERMISSION" /></translation>
-<translation id="8296236834352487533">Mahsulotlarni topish, matnlarni tarjima qilish va atrofdagi narsalar haqida axborot olish uchun Chromium iOS ilovasidan foydalaning</translation>
-<translation id="8310603974518734211">Chromiumga <ph name="USER_NAME" /> hisobidan kirish uchun QR kod</translation>
+<translation id="8986058475363710774">Kameradan foydalanish uchun <ph name="BEGIN_LINK" />tizim sozlamalari<ph name="END_LINK" /> orqali Chromiumga ruxsat bering</translation>
+<translation id="1154476978730247549">BernChrome bu kengaytma manbasini tekshira olmadi va u xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
+<translation id="1172175306852606210">Agar rasmga foydali tavsif berilmagan boʻlsa, BernChrome uni sizga tavsiflaydi. Tavsif yaratish uchun rasmlar Googlega yuboriladi. Bu sozlamani istalgan vaqtda faolsizlantirish mumkin.</translation>
+<translation id="2486895067923606199">Chromiumga yangi profil orqali kirasizmi?</translation>
+<translation id="3183253378551876114"><ph name="EXISTING_USER" /> hisobiga allaqachon kirilgan. Internetni alohida kezish uchun Chromiumga shaxsiy profilingiz (<ph name="USER_EMAIL_ADDRESS" />) orqali kiring. Shuningdek, <ph name="DEVICE" /> qurilmasidagi parollar va boshqa maʼlumotlardan foydalana olasiz.</translation>
+<translation id="8450806602029321204">BernChrome ichidagi Gemini belgisini tizim panelida chiqarish va tezkor tugmasini yoqish</translation>
+<translation id="6943581176926773629">Xavfli saytlar va yuklanmalar haqida <ph name="BEGIN_LINK" />BernChrome sizni ogohlantiradi<ph name="END_LINK" /></translation>
+<translation id="4220357113525726905">Yaqinda ochmagansiz. BernChrome olib tashladi: <ph name="PERMISSION" /></translation>
+<translation id="7334374017757383682">Mahsulotlarni topish, matnlarni tarjima qilish va atrofdagi narsalar haqida axborot olish uchun BernChrome iOS ilovasidan foydalaning</translation>
+<translation id="7182881999012609449">Chromiumga <ph name="USER_NAME" /> hisobidan kirish uchun QR kod</translation>
 <translation id="8313851650939857356">Ishga tushirishda xato: <ph name="STARTUP_ERROR" />.</translation>
-<translation id="8318772038038596122">Tashkilotingiz Chromium <ph name="TIMEOUT_DURATION" /> ishlatilmasa avtomatik yopilishini sozlagan.</translation>
-<translation id="8340674089072921962"><ph name="USER_EMAIL_ADDRESS" /> hisobi avvallari Chromium’da ishlatilgan</translation>
-<translation id="8351551329754447960">Chromium ichidagi malakalarni yoqish</translation>
-<translation id="8359544530202147897"><ph name="ACCOUNT_EMAIL" /> Google hisobingizdagi Chromium maʼlumotlaridan foydalanishda davom etish uchun Chromium brauzerini yangilang</translation>
-<translation id="8360718212975266891">Chromium yangilanishlari Windows 10 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: Windows 8.</translation>
+<translation id="6087525973151034890">Tashkilotingiz BernChrome <ph name="TIMEOUT_DURATION" /> ishlatilmasa avtomatik yopilishini sozlagan.</translation>
+<translation id="1976692997626770636"><ph name="USER_EMAIL_ADDRESS" /> hisobi avvallari BernChrome’da ishlatilgan</translation>
+<translation id="1662909253171814228">BernChrome ichidagi malakalarni yoqish</translation>
+<translation id="523292905659289936"><ph name="ACCOUNT_EMAIL" /> Google hisobingizdagi BernChrome maʼlumotlaridan foydalanishda davom etish uchun BernChrome brauzerini yangilang</translation>
+<translation id="2748340910510259793">BernChrome yangilanishlari Windows 10 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: Windows 8.</translation>
 <translation id="8362914115861174987">Bu tilga tarjima qilish</translation>
 <translation id="8370517070665726704">© Google LLC, <ph name="YEAR" /> Barcha huquqlar himoyalangan.</translation>
-<translation id="8372327902843331129">Barcha qurilmalarda parollaringiz va boshqalarni olish uchun Chromiumga kiring. Hisobga kirilgandan keyin bu parol Google hisobida saqlanadi.</translation>
-<translation id="837460953767177950">Keyin Chromium qayta ishga tushirilishi kerak.</translation>
-<translation id="8397248745433792218">Chromium uni olib tashlashni tavsiya qiladi. <ph name="BEGIN_LINK" />Dastaklanadigan kengaytmalar haqida batafsil<ph name="END_LINK" /></translation>
-<translation id="8401454788024434101">Bu kengaytma dasturchisi uning nashrini bekor qildi va u xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
-<translation id="8416884904046428725">Ayrim maʼlumotlar Google hisobingizda saqlanishi va barcha qurilmalarda ishlatilishidan avval Chromium shaxsingizni tasdiqlashi kerak. Hozir chiqsangiz, bu maʼlumotlar oʻchib ketadi.</translation>
-<translation id="8417404458978023919">{0,plural, =1{Chromiumni 1 kun ichida qayta ishga tushiring}other{Chromiumni # kun ichida qayta ishga tushiring}}</translation>
+<translation id="3067506675451817870">Barcha qurilmalarda parollaringiz va boshqalarni olish uchun Chromiumga kiring. Hisobga kirilgandan keyin bu parol Google hisobida saqlanadi.</translation>
+<translation id="5690583962252126733">Keyin BernChrome qayta ishga tushirilishi kerak.</translation>
+<translation id="7511466260652238416">BernChrome uni olib tashlashni tavsiya qiladi. <ph name="BEGIN_LINK" />Dastaklanadigan kengaytmalar haqida batafsil<ph name="END_LINK" /></translation>
+<translation id="719834441438819036">Bu kengaytma dasturchisi uning nashrini bekor qildi va u xavfli boʻlishi mumkin. Ochilgan saytlarda shaxsiy axborot kabi maʼlumotlarni koʻrishi va oʻzgartirishini tugatish uchun uni Chromiumdan olib tashlang.</translation>
+<translation id="968589401084373841">Ayrim maʼlumotlar Google hisobingizda saqlanishi va barcha qurilmalarda ishlatilishidan avval BernChrome shaxsingizni tasdiqlashi kerak. Hozir chiqsangiz, bu maʼlumotlar oʻchib ketadi.</translation>
+<translation id="8160936246757631439">{0,plural, =1{Chromiumni 1 kun ichida qayta ishga tushiring}other{Chromiumni # kun ichida qayta ishga tushiring}}</translation>
 <translation id="8438543370129609977">Rasm orqali qidiruv ishlatilganda sahifa sarlavhasi, URL manzili, kontenti, jumladan, PDF fayllar Google serverlariga yuboriladi. <ph name="LEARN_MORE" /></translation>
-<translation id="8447525028100794994">Chromium ichida Rasmli qidiruv haqida batafsil</translation>
-<translation id="8453117565092476964">O‘rnatish dasturi arxivi shikastlangan. Chromium‘ni qaytadan yuklab oling.</translation>
-<translation id="8471947159125090285">Chromium maʼlumotlarini Google hisobida saqlash va ulardan foydalanish uchun shaxsingizni tasdiqlang</translation>
-<translation id="8482493977473846331">Chromium orqali kirish oynasi chiqadi</translation>
-<translation id="8493179195440786826">Chromium versiyasi eskirgan</translation>
-<translation id="850264194101621529">Chromiumni birlamchi brauzer etib belgilaganingiz uchun rahmat!</translation>
-<translation id="8522801943730206384">Chromium faqat saqlangan parollaringizni tekshira oladi</translation>
+<translation id="2878840836790815915">BernChrome ichida Rasmli qidiruv haqida batafsil</translation>
+<translation id="5007025541826460872">O‘rnatish dasturi arxivi shikastlangan. BernChrome‘ni qaytadan yuklab oling.</translation>
+<translation id="5909269027594037508">BernChrome maʼlumotlarini Google hisobida saqlash va ulardan foydalanish uchun shaxsingizni tasdiqlang</translation>
+<translation id="1935286007433704398">BernChrome orqali kirish oynasi chiqadi</translation>
+<translation id="4622484128708017212">BernChrome versiyasi eskirgan</translation>
+<translation id="5200725312082074445">Chromiumni birlamchi brauzer etib belgilaganingiz uchun rahmat!</translation>
+<translation id="8515925501099340880">BernChrome faqat saqlangan parollaringizni tekshira oladi</translation>
 <translation id="8525579356836940628">Oʻrnatish toʻxtatildi</translation>
 <translation id="8555465886620020932">Xizmat xatosi: <ph name="SERVICE_ERROR" />.</translation>
-<translation id="8556055872671007529">Ayrim Chromium funksiyalari va kengaytmalarining tezkor tugmalari bilan birga keladi. Ularni qayta yoqishni tanlash mumkin.</translation>
+<translation id="3945256848625310844">Ayrim BernChrome funksiyalari va kengaytmalarining tezkor tugmalari bilan birga keladi. Ularni qayta yoqishni tanlash mumkin.</translation>
 <translation id="8556420416730706394">Rasm orqali qidiruvga tezkor ruxsat olish uchun yon panelning yuqori qismidagi "Mahkamlash" tugmasini bosing</translation>
 <translation id="856656450041460113">Tillar roʻyxatidan qidirish</translation>
 <translation id="8570178520132427425">{NUM_TABS,plural, =1{Varaqnining qidiruvga ulashuvini bekor qilish}other{# ta varaqnining Qidiruvga ulashuvini bekor qilish}}</translation>
-<translation id="8576826849825683917">Chromium bir nechta tashkilot boshqaruvida</translation>
-<translation id="8586442755830160949">© The Chromium Authors, <ph name="YEAR" />. Barcha huquqlar himoyalangan.</translation>
-<translation id="8619360774459241877">Chromium ishga tushmoqda...</translation>
+<translation id="6360282854032887207">BernChrome bir nechta tashkilot boshqaruvida</translation>
+<translation id="7733012150980260968">© The BernChrome Authors, <ph name="YEAR" />. Barcha huquqlar himoyalangan.</translation>
+<translation id="4076965261496763850">BernChrome ishga tushmoqda...</translation>
 <translation id="8624541899164515475">Sozlamalar yangi varaqda ochiladi.</translation>
 <translation id="8647316383949836607">Tayyor! Endi yon paneldagi Qidiruv bilan internetni kezish davomida savollaringizga javoblarni oson olishingiz mumkin</translation>
-<translation id="8648201657708811153">Google Chrome for Testing asosiy brauzer boʻla olmaydi.</translation>
-<translation id="8676101123715131330">Istalgan joydan Chromium orqali qidiring</translation>
-<translation id="8697124171261953979">Bundan tashqari kengaytma Chromium boshlash sahifasini va omniboksdagi so‘rovlar uchun foydalaniladigan birlamchi qidiruv tizimini o‘zgartirdi.</translation>
-<translation id="8702213505203810093">Bu varaqni boshqa qurilmaga yuborish uchun bu yerdan Chromium hisobiga kiring</translation>
+<translation id="3031920915895600218">BernChrome for Testing asosiy brauzer boʻla olmaydi.</translation>
+<translation id="8217859114836454957">Istalgan joydan BernChrome orqali qidiring</translation>
+<translation id="2514576157842600437">Bundan tashqari kengaytma BernChrome boshlash sahifasini va omniboksdagi so‘rovlar uchun foydalaniladigan birlamchi qidiruv tizimini o‘zgartirdi.</translation>
+<translation id="1299736921485789407">Bu varaqni boshqa qurilmaga yuborish uchun bu yerdan BernChrome hisobiga kiring</translation>
 <translation id="8712637175834984815">Tushunarli</translation>
-<translation id="8719993436687031146">Chromium hisobiga kirasizmi?</translation>
+<translation id="7075847811364980848">BernChrome hisobiga kirasizmi?</translation>
 <translation id="8747073452963259673">qidiruv hududining pastki chap burchagi: chap <ph name="LEFT" />%, past <ph name="BOTTOM" />%</translation>
 <translation id="878572486461146056">Oʻrnatishda xato: Tarmoq administratori oʻrnatishlarni taqiqlovchi guruh siyosatini tatbiq qilgan: <ph name="INSTALL_ERROR" /></translation>
 <translation id="8813277370772331957">Keyinroq eslatilsin</translation>
-<translation id="8816416449795340678">Tezkor xulosa olish va qoʻshimcha savollar berish uchun bu hujjatni Chromium ichidagi Gemini bilan ulashing</translation>
-<translation id="8818550178040858407">Chromium hisobiga kirasizmi?</translation>
+<translation id="5751903185481290799">Tezkor xulosa olish va qoʻshimcha savollar berish uchun bu hujjatni BernChrome ichidagi Gemini bilan ulashing</translation>
+<translation id="229457921091468857">BernChrome hisobiga kirasizmi?</translation>
 <translation id="8826492472752484139">“Parollar menejeri” ustiga bosing</translation>
-<translation id="8852026904190808918">Bu tildan Chromiumda menyular, sozlamalar, ogohlantirishlar va boshqa matnlarni koʻrsatish uchun foydalaniladi</translation>
+<translation id="5081363193521313070">Bu tildan Chromiumda menyular, sozlamalar, ogohlantirishlar va boshqa matnlarni koʻrsatish uchun foydalaniladi</translation>
 <translation id="8862326446509486874">Sizda tizim darajasida o‘rnatish uchun yetarli ruxsatlar yo‘q. O‘rnatish dasturini administrator nomidan qayta ishga tushiring.</translation>
-<translation id="8876044221123442390">Chromium profilini qoʻshish</translation>
-<translation id="8891709362986793894">Tashkilotingiz Chromium hisobiga kirishni talab qiladi</translation>
-<translation id="8906384069222226849">Chromium ishlashi uchun Windows 10 tizimining 1809 yoki undan yuqori versiyasi talab qilinadi.</translation>
-<translation id="8907580949721785412">Chromium parollarni ko‘rsatishga urinmoqda. Ruxsat berish uchun Windows platformasidagi parolingizni kiriting.</translation>
+<translation id="9004248459842750673">BernChrome profilini qoʻshish</translation>
+<translation id="4012683347462107080">Tashkilotingiz BernChrome hisobiga kirishni talab qiladi</translation>
+<translation id="8503770693903786126">BernChrome ishlashi uchun Windows 10 tizimining 1809 yoki undan yuqori versiyasi talab qilinadi.</translation>
+<translation id="8717533070938361839">BernChrome parollarni ko‘rsatishga urinmoqda. Ruxsat berish uchun Windows platformasidagi parolingizni kiriting.</translation>
 <translation id="8910309838319708610">Tayyor! Endi Qidiruv AI rejimi bilan internetni kezish davomida savollaringizga javoblarni oson olishingiz mumkin</translation>
-<translation id="8932992523185907506">Chromium endi birlamchi brauzeringiz emas. Chromium birlamchi brauzer etib tayinlansinmi?</translation>
-<translation id="8940844567350264767">Chromium ilovasi bilan eng yaxshi Chromium xavfsizlik funksiyalari doim yoningizda boʻlsin.</translation>
-<translation id="8941642502866065432">Chromiumni yangilab bo‘lmadi</translation>
+<translation id="3107285517605513830">BernChrome endi birlamchi brauzeringiz emas. BernChrome birlamchi brauzer etib tayinlansinmi?</translation>
+<translation id="439696429723276077">BernChrome ilovasi bilan eng yaxshi BernChrome xavfsizlik funksiyalari doim yoningizda boʻlsin.</translation>
+<translation id="6072425701042472750">Chromiumni yangilab bo‘lmadi</translation>
 <translation id="8944232836376404813">Bunda:
           <ph name="LINE_BREAKS" />
             • Boshlangʻich sahifa, yangi varaq sahifasi, qidiruv tizimi va qadalgan varaqlar dastlabki holatiga qaytariladi
@@ -779,42 +779,42 @@ Chromium sozlamalaringizni qaytadan tiklay olmadi.</translation>
             • Cookie fayllari va saytlarning boshqa vaqtincha maʼlumotlari oʻchirib tashlanadi
             <ph name="LINE_BREAKS" />
             Bukmarklar, tarix va saqlangan parollar joyida qoladi.</translation>
-<translation id="8966875421152977384">Chromiumda sayt yorliqlarini chiqarish</translation>
-<translation id="897581876605952338">Chromium Enterprise logotipi</translation>
-<translation id="8981150672034878610">Profilingizni ochishda nimadir xato ketgani uchun Chromium ishga tushmadi. Chromiumni qayta ishga tushirish.</translation>
-<translation id="8981886272598860786">va Chromium orqali qidiring yoki <ph name="BEGIN_LINK" />Sozlamalar<ph name="END_LINK" /> orqali moslang.</translation>
-<translation id="8988036198400390003">Chromium profillarini boshqaring</translation>
-<translation id="8993855408334954620">Chromium ichidagi Gemini va ochiq varaq oynalarini almashtirish uchun klaviaturadan foydalaning.</translation>
+<translation id="604041050176190036">Chromiumda sayt yorliqlarini chiqarish</translation>
+<translation id="2702532317714950217">BernChrome Enterprise logotipi</translation>
+<translation id="1033171289891958218">Profilingizni ochishda nimadir xato ketgani uchun BernChrome ishga tushmadi. Chromiumni qayta ishga tushirish.</translation>
+<translation id="7171331160485081499">va BernChrome orqali qidiring yoki <ph name="BEGIN_LINK" />Sozlamalar<ph name="END_LINK" /> orqali moslang.</translation>
+<translation id="7663556891352694527">BernChrome profillarini boshqaring</translation>
+<translation id="2520384899698686479">BernChrome ichidagi Gemini va ochiq varaq oynalarini almashtirish uchun klaviaturadan foydalaning.</translation>
 <translation id="9002987346523307190">Chromium bu qurilmadan AI modellarini olib tashlaydi. Ayrim saytlar va Chromium funksiyalari ishlamasligi mumkin.</translation>
 <translation id="9018218886431812662">O‘rnatildi.</translation>
-<translation id="9022552996538154597">Chromium‘ga kirish</translation>
-<translation id="9035791714111278917">Chromium orqali qidiruv belgisini Mac menyu panelida chiqarish va tezkor tugmasini yoqish</translation>
-<translation id="904366664621834601">Chromium bu yuklanmani blokladi, chunki bu arxivda zararli dastur yashirilgan boʻlishi mumkin</translation>
-<translation id="9053882453960391422">Parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting. Birlamchi brauzerni Chromiumga yangilab, tanish va sevimli funksiyalardan oson foydalaning. Tezkor kirish uchun Chromium vazifalar paneliga qadaladi.</translation>
-<translation id="9057625473949801035"><ph name="DEVICE" /> qurilmasidagi parollar va boshqa maʼlumotlaringizni olish uchun Chromium hisobiga kiring</translation>
-<translation id="9062666675513499497">Boshqa Google xizmatlariga kirilganda Chromium hisobiga kirilsin</translation>
-<translation id="9078733879136747090">Chromium avtomatik yopildi</translation>
-<translation id="9089354809943900324">Chromium versiyasi eskirdi</translation>
-<translation id="9093206154853821181">{0,plural, =1{Chromium bir soatda qayta ishga tushadi}other{Chromium # soatda qayta ishga tushadi}}</translation>
+<translation id="5275883185946360544">BernChrome‘ga kirish</translation>
+<translation id="1233736145128072012">BernChrome orqali qidiruv belgisini Mac menyu panelida chiqarish va tezkor tugmasini yoqish</translation>
+<translation id="858137290434399042">BernChrome bu yuklanmani blokladi, chunki bu arxivda zararli dastur yashirilgan boʻlishi mumkin</translation>
+<translation id="3942713226136824570">Parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting. Birlamchi brauzerni Chromiumga yangilab, tanish va sevimli funksiyalardan oson foydalaning. Tezkor kirish uchun BernChrome vazifalar paneliga qadaladi.</translation>
+<translation id="1016113876536778503"><ph name="DEVICE" /> qurilmasidagi parollar va boshqa maʼlumotlaringizni olish uchun BernChrome hisobiga kiring</translation>
+<translation id="3382246683140925550">Boshqa Google xizmatlariga kirilganda BernChrome hisobiga kirilsin</translation>
+<translation id="883996106492603172">BernChrome avtomatik yopildi</translation>
+<translation id="4864748982638025774">BernChrome versiyasi eskirdi</translation>
+<translation id="4256657654075205171">{0,plural, =1{BernChrome bir soatda qayta ishga tushadi}other{BernChrome # soatda qayta ishga tushadi}}</translation>
 <translation id="9106236359747881194">Qidirish uchun matnni belgilang</translation>
-<translation id="9106612006984859720">Chromium yangilanishlari Windows 10 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: Windows 8.1.</translation>
-<translation id="91086099826398415">Havolani yangi Chromium varaqda ochish</translation>
+<translation id="1624306041628049530">BernChrome yangilanishlari Windows 10 yoki undan yuqori versiyalarda ishlaydi. Bu kompyuterdagi versiya: Windows 8.1.</translation>
+<translation id="5316814535177736087">Havolani yangi BernChrome varaqda ochish</translation>
 <translation id="911206726377975832">Brauzer faoliyati haqidagi ma’lumotlar ham tozalansinmi?</translation>
 <translation id="9118146721060781133">Asboblar panelidagi “Kontekstli vazifalar” tugmasi yangi koʻrinishga ega boʻldi. Kontekstli vazifalar yordamida internetni kezish davomida savollar berish uchun uni bosing.</translation>
 <translation id="9148058034647219655">To‘liq ekran rejimidan chiqish</translation>
-<translation id="9155105544013854680">Ishni kelgan joyidan davom ettiring: Chromium har safar qayta ishga tushganda oxirgi varaqlarni tiklashi mumkin. Yoqish uchun bu yerga kiring:</translation>
-<translation id="9158494823179993217">Tizim administratori <ph name="TARGET_URL_HOSTNAME" /> havolasini muqobil brauzerda ochiladigan qilib sozlagan.</translation>
+<translation id="3690558990911684309">Ishni kelgan joyidan davom ettiring: BernChrome har safar qayta ishga tushganda oxirgi varaqlarni tiklashi mumkin. Yoqish uchun bu yerga kiring:</translation>
+<translation id="2802570173003304028">Tizim administratori <ph name="TARGET_URL_HOSTNAME" /> havolasini muqobil brauzerda ochiladigan qilib sozlagan.</translation>
 <translation id="9165824416732784256">Tayyor! Endi Chrome brauzerida Qidiruv bilan internetni kezish davomida savollaringizga javoblarni oson olishingiz mumkin</translation>
 <translation id="9185526690718004400">&amp;Chromium brauzerini yangilash uchun qayta ishga tushiring</translation>
-<translation id="9190841055450128916">Chromium (mDNS-In)</translation>
-<translation id="924957577793602335">Chromium brauzerini oʻzingizga moslashtiring</translation>
-<translation id="93478295209880648">Chromium brauzeri Windows XP yoki Windows Vista tizimlarida ishlamay qolishi mumkin, chunki uning yangi versiyalarida bu tizimlar ta’minoti to‘xtatiladi</translation>
+<translation id="7951767367228418772">BernChrome (mDNS-In)</translation>
+<translation id="3344095801107472028">BernChrome brauzerini oʻzingizga moslashtiring</translation>
+<translation id="5802870649340893136">BernChrome brauzeri Windows XP yoki Windows Vista tizimlarida ishlamay qolishi mumkin, chunki uning yangi versiyalarida bu tizimlar ta’minoti to‘xtatiladi</translation>
 <translation id="945522503751344254">Fikr-mulohaza</translation>
-<translation id="965162752251293939">Chromiumni kim ochdi?</translation>
-<translation id="967427899662692980">Chromium brauzerining kuchli xavfsizligidan foydalaning</translation>
+<translation id="8432382627948989383">Chromiumni kim ochdi?</translation>
+<translation id="4778351361391556565">BernChrome brauzerining kuchli xavfsizligidan foydalaning</translation>
 <translation id="983803489796659991">Yangilanish serverida ilova uchun hech qanday hesh axboroti mavjud emasligi sababli oʻrnatilmadi.</translation>
-<translation id="985498048907240953">Chromium brauzeridan hisobsiz foydalanish</translation>
-<translation id="985602178874221306">Chromium mualliflari</translation>
+<translation id="2526128952604645223">BernChrome brauzeridan hisobsiz foydalanish</translation>
+<translation id="7091832303520821873">BernChrome mualliflari</translation>
 <translation id="989970834842471429">Rasm orqali qidirish uchun undagi istalgan matn yoki rasmni tanlang</translation>
-<translation id="992780518932311116">Joylashuvdan foydalanish uchun <ph name="BEGIN_LINK" />tizim sozlamalari<ph name="END_LINK" /> orqali Chromiumga ruxsat bering</translation>
+<translation id="1987726418715233582">Joylashuvdan foydalanish uchun <ph name="BEGIN_LINK" />tizim sozlamalari<ph name="END_LINK" /> orqali Chromiumga ruxsat bering</translation>
 </translationbundle>

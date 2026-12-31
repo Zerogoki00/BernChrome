@@ -12,7 +12,7 @@
 <translation id="1035113036584565771">Thông báo quảng cáo kèm mẹo đã đóng</translation>
 <translation id="1036348656032585052">Tắt</translation>
 <translation id="1045899828449635435">Đồng thời xóa dữ liệu khỏi các trang web này?</translation>
-<translation id="1049461303780085993">Dùng thử Gemini trong Chrome để nhận câu trả lời, nắm bắt ý chính và nhiều lợi ích khác</translation>
+<translation id="6818785117942744210">Dùng thử Gemini trong BernChrome để nhận câu trả lời, nắm bắt ý chính và nhiều lợi ích khác</translation>
 <translation id="1049743911850919806">Ẩn danh</translation>
 <translation id="1052842760770519282">Không sử dụng được một số mật khẩu của bạn</translation>
 <translation id="1057623954802068161">Di chuyển lên đầu trang</translation>
@@ -28,11 +28,11 @@
 <translation id="1089606299949659462">Đã hoàn tất quá trình xem xét!</translation>
 <translation id="1094555143448724771">Để xem thẻ từ các thiết bị khác của bạn, hãy đồng bộ hoá các thẻ và nhật ký</translation>
 <translation id="1100066534610197918">Mở trong thẻ mới trong nhóm</translation>
-<translation id="1103142993930332957">Giúp cải thiện Chrome?</translation>
+<translation id="800823458336518250">Giúp cải thiện BernChrome?</translation>
 <translation id="1105960400813249514">Chụp ảnh màn hình</translation>
 <translation id="1108214977745280468">Xem chi tiết về trang</translation>
 <translation id="1108938384783527433">Đồng bộ hoá nhật ký</translation>
-<translation id="1109663842695712985">Một số dữ liệu Chrome của bạn chưa được lưu vào Tài khoản Google. Hãy đợi một vài phút trước khi đăng xuất. Nếu bạn đăng xuất ngay bây giờ, dữ liệu chưa lưu sẽ bị xoá.</translation>
+<translation id="5226464184815849194">Một số dữ liệu BernChrome của bạn chưa được lưu vào Tài khoản Google. Hãy đợi một vài phút trước khi đăng xuất. Nếu bạn đăng xuất ngay bây giờ, dữ liệu chưa lưu sẽ bị xoá.</translation>
 <translation id="1111673857033749125">Dấu trang được lưu trên thiết bị khác của bạn sẽ xuất hiện tại đây.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />: Thẻ đang ở chế độ hình trong hình</translation>
 <translation id="1126696498560056882">Quản lý các tài khoản trên thiết bị này</translation>
@@ -42,17 +42,17 @@
 <translation id="1142732900304639782">Không đề xuất dịch những trang web này</translation>
 <translation id="1143193470214071120">Đóng một cửa sổ hoặc quản lý các cửa sổ</translation>
 <translation id="1143486892058798649">Lưu đường liên kết dưới dạng…</translation>
-<translation id="1149644372535087155">Lưu mật khẩu trong Chrome</translation>
+<translation id="8774332805348905353">Lưu mật khẩu trong BernChrome</translation>
 <translation id="1149725087019908252">Đang quét <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> sẽ mở trong Chrome. Bằng việc tiếp tục, bạn đồng ý với <ph name="BEGIN_LINK1" />Điều khoản dịch vụ của Google<ph name="END_LINK1" /> cũng như <ph name="BEGIN_LINK2" />Điều khoản dịch vụ bổ sung của Google Chrome và ChromeOS<ph name="END_LINK2" />.</translation>
+<translation id="8807124745864777312"><ph name="APP_NAME" /> sẽ mở trong BernChrome. Bằng việc tiếp tục, bạn đồng ý với <ph name="BEGIN_LINK1" />Điều khoản dịch vụ của Google<ph name="END_LINK1" /> cũng như <ph name="BEGIN_LINK2" />Điều khoản dịch vụ bổ sung của BernChrome và ChromeOS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Bạn chưa lưu mật khẩu nào vào Trình quản lý mật khẩu của Google.</translation>
 <translation id="115483310321669804">Sử dụng mật khẩu <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini trong Chrome</translation>
+<translation id="3430766064792880001">Gemini trong BernChrome</translation>
 <translation id="1161065531352634524">Đồng bộ hoá các thẻ và nhật ký</translation>
 <translation id="1165109137568919258">Chụp ảnh hoặc thêm hình ảnh từ thư viện ảnh để tìm kiếm</translation>
 <translation id="1173894706177603556">Đổi tên</translation>
-<translation id="1174479719160874822">Chrome sẽ yêu cầu trang web dành cho thiết bị di động khi màn hình bị thu hẹp</translation>
-<translation id="1174759280027683968">Chuyển đến Chrome</translation>
+<translation id="2823703407537921560">BernChrome sẽ yêu cầu trang web dành cho thiết bị di động khi màn hình bị thu hẹp</translation>
+<translation id="4243144397547736171">Chuyển đến BernChrome</translation>
 <translation id="1175241315203286684">Quản trị viên có thể thay đổi hồ sơ và trình duyệt của bạn từ xa, phân tích thông tin về trình duyệt thông qua báo cáo và thực hiện những nhiệm vụ cần thiết khác. Hoạt động trên thiết bị này cũng có thể được quản lý bên ngoài Chrome.</translation>
 <translation id="1177863135347784049">Tùy chỉnh</translation>
 <translation id="1181037720776840403">Xoá</translation>
@@ -91,12 +91,12 @@
 <translation id="1310482092992808703">Nhóm các thẻ</translation>
 <translation id="1318262688555255786">Chia sẻ đường liên kết đến trang web <ph name="PAGE_TITLE" />. Nguồn: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Lịch sử di chuyển đang mở</translation>
-<translation id="1331212799747679585">Chrome không thể cập nhật. Tùy chọn khác</translation>
-<translation id="1332501820983677155">Phím tắt cho các tính năng của Google Chrome</translation>
+<translation id="3939152212309913881">BernChrome không thể cập nhật. Tùy chọn khác</translation>
+<translation id="5457955111883063902">Phím tắt cho các tính năng của BernChrome</translation>
 <translation id="1333491156693005331">Đã kiểm tra gần đây</translation>
 <translation id="1340839264183302272">Rời khỏi nhóm</translation>
 <translation id="1342886103232377846">Để kiểm tra xem có mật khẩu nào bị lộ không, hãy truy cập vào Trình quản lý mật khẩu của Google</translation>
-<translation id="1343830902827845050">Đăng nhập vào Chrome</translation>
+<translation id="5330460681161182258">Đăng nhập vào BernChrome</translation>
 <translation id="1344653310988386453">Thêm đường liên kết đến văn bản được làm nổi bật</translation>
 <translation id="1355088659320425659">Nhật ký và thẻ</translation>
 <translation id="1363028406613469049">Theo dõi</translation>
@@ -111,9 +111,9 @@
 <translation id="1390418506739274310">Nhật ký có thể bao gồm các đường liên kết được mở trong Chrome từ các ứng dụng khác. Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Đã mở bảng thông tin chi tiết về giá ở dưới cùng trên toàn màn hình</translation>
 <translation id="1397811292916898096">Tìm kiếm bằng <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Bạn có thể <ph name="BEGIN_LINK1" />quy định những dữ liệu Chrome nào được lưu<ph name="END_LINK1" /> vào Tài khoản Google của bạn.
+<translation id="9163744445929004546">Bạn có thể <ph name="BEGIN_LINK1" />quy định những dữ liệu BernChrome nào được lưu<ph name="END_LINK1" /> vào Tài khoản Google của bạn.
 
-Để xem thêm các chế độ cài đặt khác có sử dụng dữ liệu để cải thiện trải nghiệm của bạn trên Chrome, hãy truy cập vào <ph name="BEGIN_LINK2" />Các dịch vụ của Google<ph name="END_LINK2" />.</translation>
+Để xem thêm các chế độ cài đặt khác có sử dụng dữ liệu để cải thiện trải nghiệm của bạn trên BernChrome, hãy truy cập vào <ph name="BEGIN_LINK2" />Các dịch vụ của Google<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Giao diện tối</translation>
 <translation id="1407135791313364759">Mở tất cả</translation>
 <translation id="1408135466133328510">Thu phóng mặc định, phụ đề</translation>
@@ -130,11 +130,11 @@
 <translation id="1455845192930279203">Bạn vẫn muốn tải "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) xuống từ <ph name="DOWNLOAD_DOMAIN" />?</translation>
 <translation id="1460751212339734034">Tiết kiệm thời gian, tối giản thao tác</translation>
 <translation id="146522654774760805">Mật khẩu và tính năng tự động điền</translation>
-<translation id="1466383950273130737">Chọn ngôn ngữ cho Chrome</translation>
+<translation id="4612939970707796691">Chọn ngôn ngữ cho BernChrome</translation>
 <translation id="1473344277210704336">Gemini cùng các công cụ thiết yếu nằm ngay trên thanh công cụ mới ở dưới cùng</translation>
 <translation id="1477626028522505441">Tải xuống <ph name="FILE_NAME" /> không thành công do sự cố máy chủ.</translation>
 <translation id="147982357559798527">Đã thay đổi</translation>
-<translation id="1480287803138246127">Một phần nhật ký duyệt web của bạn có thể không xuất hiện ở đây. Để xem toàn bộ nhật ký duyệt web trên Chrome, hãy mở nhật ký duyệt web đầy đủ trên Chrome.</translation>
+<translation id="6610732745086243622">Một phần nhật ký duyệt web của bạn có thể không xuất hiện ở đây. Để xem toàn bộ nhật ký duyệt web trên BernChrome, hãy mở nhật ký duyệt web đầy đủ trên BernChrome.</translation>
 <translation id="1483493594462132177">Gửi</translation>
 <translation id="1485343711570311792">Mở trong <ph name="NATIVE_APP_NAME" /> • Từ <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Quay lại thẻ</translation>
@@ -146,16 +146,16 @@
 <translation id="1515901671075971249">Phím tắt điều hướng thẻ</translation>
 <translation id="1516966594427080024">Mở một cửa sổ mới trong chế độ Ẩn danh</translation>
 <translation id="152204906462707884">Xoá nhanh nhật ký duyệt web và kiểm soát chặt chẽ hơn quyền riêng tư của bạn</translation>
-<translation id="153446405401665083">Đã có phiên bản Chrome mới</translation>
+<translation id="8542006611554190903">Đã có phiên bản BernChrome mới</translation>
 <translation id="1537160738459068682">Mở tab Phần tử trong Công cụ cho nhà phát triển</translation>
 <translation id="1540012742443808215">Thanh địa chỉ hiện đang ở trên cùng</translation>
 <translation id="1543035591122163372">Đăng nhập để sử dụng mật khẩu và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
-<translation id="1544084554881119930">Địa chỉ và phương thức thanh toán sẽ không được mã hoá. Nhật ký duyệt web trên Chrome sẽ không đồng bộ hoá.
-Chỉ những người có cụm mật khẩu mới đọc được dữ liệu đã mã hoá của bạn. Cụm mật khẩu không được gửi tới Google hay được Google lưu trữ. Nếu bạn quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu trên Chrome khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
+<translation id="4119205328870453751">Địa chỉ và phương thức thanh toán sẽ không được mã hoá. Nhật ký duyệt web trên BernChrome sẽ không đồng bộ hoá.
+Chỉ những người có cụm mật khẩu mới đọc được dữ liệu đã mã hoá của bạn. Cụm mật khẩu không được gửi tới Google hay được Google lưu trữ. Nếu bạn quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu trên BernChrome khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
 <translation id="1549000191223877751">Di chuyển đến cửa sổ khác</translation>
-<translation id="1553358976309200471">Cập nhật Chrome</translation>
+<translation id="6178865925674659404">Cập nhật BernChrome</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> cho "<ph name="SEARCH_TERMS" />"</translation>
-<translation id="1554532453982918912">Giúp Chrome trở nên hiệu quả hơn cho những ai đang dùng Chrome giống bạn</translation>
+<translation id="7547190214813274037">Giúp BernChrome trở nên hiệu quả hơn cho những ai đang dùng BernChrome giống bạn</translation>
 <translation id="1557806604681757705">máy tính của bạn</translation>
 <translation id="1568636008098739136">Nghe trang này. Để chỉnh sửa lối tắt này, hãy chạm và giữ lối tắt.</translation>
 <translation id="1571041387761170095">Không có mật khẩu yếu hoặc mật khẩu trùng lặp</translation>
@@ -185,16 +185,16 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="1702907158640575240">Trình duyệt được quản lý</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, Thẻ ẩn danh được ghim</translation>
 <translation id="1718835860248848330">1 giờ qua</translation>
-<translation id="1726477445370128854">Bạn có thể duyệt và tìm kiếm nhanh hơn khi Chrome tải trước các trang mà trình duyệt cho rằng bạn có thể sẽ truy cập</translation>
+<translation id="2331192317546994227">Bạn có thể duyệt và tìm kiếm nhanh hơn khi BernChrome tải trước các trang mà trình duyệt cho rằng bạn có thể sẽ truy cập</translation>
 <translation id="1728803206919861584">Lưu khoá truy cập ngoài chế độ Ẩn danh?</translation>
 <translation id="1732514748744806741">Nếu mật khẩu của bạn bị lộ, chúng tôi sẽ thông báo cho bạn</translation>
-<translation id="1737694586321018892">Cấp bảo mật mạnh nhất của Chrome</translation>
+<translation id="1749742881203437187">Cấp bảo mật mạnh nhất của BernChrome</translation>
 <translation id="1749561566933687563">Đồng bộ hóa dấu trang của bạn</translation>
 <translation id="1750238553597293878">Tiếp tục sử dụng mật khẩu trong Tài khoản Google</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Khôi phục cửa sổ <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Trang, 1 trang trong danh sách}other{Trang, # trang trong danh sách}}</translation>
-<translation id="1771929606532798550">Thông tin về mức sử dụng Chrome của bạn được gửi cho Google nhưng sẽ không được liên kết với bạn\n\nNếu Chrome gặp sự cố, thông tin chi tiết về sự cố đó có thể bao gồm một số thông tin cá nhân\n\nNếu bạn đồng bộ hoá nhật ký với Tài khoản Google, các chỉ số cũng có thể bao gồm thông tin về các URL mà bạn truy cập</translation>
+<translation id="6132132523393574698">Thông tin về mức sử dụng BernChrome của bạn được gửi cho Google nhưng sẽ không được liên kết với bạn\n\nNếu BernChrome gặp sự cố, thông tin chi tiết về sự cố đó có thể bao gồm một số thông tin cá nhân\n\nNếu bạn đồng bộ hoá nhật ký với Tài khoản Google, các chỉ số cũng có thể bao gồm thông tin về các URL mà bạn truy cập</translation>
 <translation id="1778457539567749232">Đánh dấu là chưa đọc</translation>
 <translation id="1779766957982586368">Đóng cửa sổ</translation>
 <translation id="1780023393214832643">Đã lưu mật khẩu vào <ph name="USERNAME" /></translation>
@@ -202,7 +202,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="1791662854739702043">Đã cài đặt</translation>
 <translation id="1792959175193046959">Thay đổi vị trí tải xuống mặc định bất cứ lúc nào</translation>
 <translation id="1796666869097395659">Thu nhỏ thẻ để quay lại sau</translation>
-<translation id="1799920918471566157">Mẹo dùng Chrome</translation>
+<translation id="3046916237518366863">Mẹo dùng BernChrome</translation>
 <translation id="1803799720926799756">Kích thước tệp</translation>
 <translation id="1807246157184219062">Sáng</translation>
 <translation id="1807709131360304325">Mở một cửa sổ mới</translation>
@@ -215,12 +215,12 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="1829244130665387512">Tìm trong trang</translation>
 <translation id="1831587114257679402">Đảm bảo an toàn để bạn an tâm duyệt web</translation>
 <translation id="1832459821645506983">Có, tôi đồng ý</translation>
-<translation id="1845958458910716240">Để bảo vệ dữ liệu của bạn, hãy cho phép Chrome loại bỏ quyền của các trang web mà gần đây bạn không truy cập</translation>
+<translation id="8576160236357042895">Để bảo vệ dữ liệu của bạn, hãy cho phép BernChrome loại bỏ quyền của các trang web mà gần đây bạn không truy cập</translation>
 <translation id="1851551847729706116">Đang chia sẻ <ph name="TAB_NAME" /> với thẻ này</translation>
 <translation id="1855268219431673036">Trang <ph name="CURRENT_PAGE" />/<ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Mật khẩu an toàn hơn, đăng nhập nhanh hơn</translation>
-<translation id="1871098866036088250">Mở trong trình duyệt Chrome</translation>
-<translation id="1877026089748256423">Chrome đã lỗi thời</translation>
+<translation id="5383756042939064361">Mở trong trình duyệt BernChrome</translation>
+<translation id="4864748982638025774">BernChrome đã lỗi thời</translation>
 <translation id="1877073879466606884">Hồ sơ bạn đã đăng nhập là hồ sơ được quản lý. Quản trị viên có thể thay đổi các chế độ cài đặt hồ sơ của bạn từ xa, phân tích thông tin về trình duyệt thông qua báo cáo và thực hiện những nhiệm vụ cần thiết khác.</translation>
 <translation id="1879904908408734349">Bảng đăng nhập ở dưới cùng đã đóng</translation>
 <translation id="1883903952484604915">Tệp của tôi</translation>
@@ -233,7 +233,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="1912367671208932516">Mở trình đơn tiện ích</translation>
 <translation id="191726024256261717">Xem xét quyền</translation>
 <translation id="1917766536967060661">Bạn sẽ mất ngay quyền truy cập vào nhóm thẻ "<ph name="GROUP_NAME" />", đồng thời, <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) sẽ không thể tương tác với bạn trên các dịch vụ của Google nữa.</translation>
-<translation id="1919130412786645364">Cho phép đăng nhập vào Chrome</translation>
+<translation id="8442977480247546320">Cho phép đăng nhập vào BernChrome</translation>
 <translation id="1922362554271624559">Ngôn ngữ đề xuất</translation>
 <translation id="1924255092154549435">Thẻ được mở rộng</translation>
 <translation id="1925021887439448749">Nhập địa chỉ web tùy chỉnh</translation>
@@ -243,10 +243,10 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="1943398124995840148">Các thẻ đang mở hiện đã có giao diện mới trong XR</translation>
 <translation id="1944535645109964458">Không có khoá đăng nhập nào</translation>
 <translation id="1957557050935255529">Đang tải tệp PDF…</translation>
-<translation id="1960290143419248813">Các bản cập nhật Chrome không còn được hỗ trợ cho phiên bản Android này</translation>
+<translation id="1760701319423945300">Các bản cập nhật BernChrome không còn được hỗ trợ cho phiên bản Android này</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, Thẻ đang phát âm thanh và được chọn cùng với nhiều thẻ khác</translation>
 <translation id="1963976881984600709">Bảo vệ tiêu chuẩn</translation>
-<translation id="1969037871259811890">Việc xoá dữ liệu duyệt web sẽ không khiến bạn bị đăng xuất khỏi Tài khoản Google. Nếu bạn muốn đăng xuất, hãy <ph name="BEGIN_LINK1" />đăng xuất khỏi Chrome<ph name="END_LINK1" />.</translation>
+<translation id="27903175345853545">Việc xoá dữ liệu duyệt web sẽ không khiến bạn bị đăng xuất khỏi Tài khoản Google. Nếu bạn muốn đăng xuất, hãy <ph name="BEGIN_LINK1" />đăng xuất khỏi BernChrome<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Giữ lại</translation>
 <translation id="1973912524893600642">Giữ lại dữ liệu</translation>
 <translation id="1974060860693918893">Nâng cao</translation>
@@ -261,11 +261,11 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="200114059308480249">Bao gồm văn bản xung quanh trong các lượt tìm kiếm của Google?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, Thẻ ẩn danh đã tắt tiếng và được ghim</translation>
 <translation id="2021896219286479412">Kiểm soát trang toàn màn hình</translation>
-<translation id="2022369817198611683">Khai thác tối đa Gemini ngay trên thanh công cụ của Chrome. Nhấn và giữ để tuỳ chỉnh.</translation>
+<translation id="3059585946440423645">Khai thác tối đa Gemini ngay trên thanh công cụ của BernChrome. Nhấn và giữ để tuỳ chỉnh.</translation>
 <translation id="2024195579772565064">Xoá công cụ tìm kiếm</translation>
 <translation id="2029669011553795746">Đã mở chế độ chọn nhận thông báo mẹo hay trên một nửa màn hình</translation>
 <translation id="2038563949887743358">Bật Yêu cầu trang web dành cho máy tính</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> cũng có dữ liệu trong Chrome</translation>
+<translation id="832429146359011043"><ph name="APP_NAME" /> cũng có dữ liệu trong BernChrome</translation>
 <translation id="2047378580182589770">Chạm và giữ để thoát chế độ Ẩn danh</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Sử dụng HTTPS bất cứ khi nào có thể và nhận thông tin cảnh báo trước khi tải những trang web không hỗ trợ HTTPS. Bạn không thể thay đổi chế độ cài đặt này vì đã bật tính năng Bảo vệ nâng cao.</translation>
@@ -289,11 +289,11 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2138283760993967204">Quản lý biểu tượng</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, Thẻ đang ghi được chọn</translation>
 <translation id="2141396931810938595">Dựa trên tùy chọn sử dụng của bạn</translation>
-<translation id="2145315049852051678">Chrome thường xuyên kiểm tra để đảm bảo trình duyệt của bạn có các chế độ cài đặt an toàn nhất. Chúng tôi sẽ thông báo nếu có nội dung cần được xem xét.</translation>
+<translation id="8889444671363395184">BernChrome thường xuyên kiểm tra để đảm bảo trình duyệt của bạn có các chế độ cài đặt an toàn nhất. Chúng tôi sẽ thông báo nếu có nội dung cần được xem xét.</translation>
 <translation id="2149968176347646218">Đường kết nối không an toàn</translation>
 <translation id="2149973817440762519">Chỉnh sửa dấu trang</translation>
 <translation id="2158475082070321257">Sao chép đường liên kết đến văn bản được làm nổi bật</translation>
-<translation id="2163089732491971196">Để sử dụng và lưu dữ liệu Chrome vào Tài khoản Google của bạn, hãy nhập cụm mật khẩu</translation>
+<translation id="876341098098247601">Để sử dụng và lưu dữ liệu BernChrome vào Tài khoản Google của bạn, hãy nhập cụm mật khẩu</translation>
 <translation id="2164015935042801524">Nhấp chuột phải vào đây để hiện các thẻ theo chiều dọc</translation>
 <translation id="2166228530126694506">Phiên bản <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Tính năng mô tả hình ảnh đang tắt</translation>
@@ -307,12 +307,12 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2190355936436201913">(trống)</translation>
 <translation id="219283042927675668">Các thẻ trong nhóm</translation>
 <translation id="2194856509914051091">Những yếu tố cần xem xét</translation>
-<translation id="2195339740518523951">Tận dụng mức bảo mật mạnh nhất của Chrome</translation>
+<translation id="6195238015957441161">Tận dụng mức bảo mật mạnh nhất của BernChrome</translation>
 <translation id="2196695604589508993">Mở trang Nhật ký</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, Thẻ đang chia sẻ và được ghim</translation>
 <translation id="22091350895006575">Thêm tên người dùng</translation>
 <translation id="2211043920024403606">Thông tin hồ sơ</translation>
-<translation id="221494669172414749">Nếu bạn mở Chrome mà không cần khoá hồ sơ, mật khẩu và phương thức thanh toán đã lưu sẽ bị xoá khỏi ô tô. Sử dụng khoá hồ sơ giúp giữ an toàn cho dữ liệu này.</translation>
+<translation id="8145898570727394029">Nếu bạn mở BernChrome mà không cần khoá hồ sơ, mật khẩu và phương thức thanh toán đã lưu sẽ bị xoá khỏi ô tô. Sử dụng khoá hồ sơ giúp giữ an toàn cho dữ liệu này.</translation>
 <translation id="2220529011494928058">Báo cáo sự cố</translation>
 <translation id="2226826835915474236">Lối tắt không hoạt động</translation>
 <translation id="2227179592712503583">Xóa đề xuất</translation>
@@ -347,10 +347,10 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2330243730505117832">Đã đóng bảng "Chọn một thiết bị".</translation>
 <translation id="2332515770639153015">Tính năng Duyệt web an toàn có tăng cường bảo vệ đang bật</translation>
 <translation id="233375395665273385">Xoá và đăng xuất</translation>
-<translation id="2334275697832662087">Khả năng bảo mật dựa trên AI của Chrome giúp bảo vệ bạn trước các mối đe doạ trên mạng, để bạn an tâm duyệt web</translation>
+<translation id="5024029931684685353">Khả năng bảo mật dựa trên AI của BernChrome giúp bảo vệ bạn trước các mối đe doạ trên mạng, để bạn an tâm duyệt web</translation>
 <translation id="2335758110242123814">Mở nhóm</translation>
 <translation id="2341410551640223969">Không cài đặt được <ph name="WEBAPK_NAME" />.</translation>
-<translation id="2349710944427398404">Tổng số dữ liệu mà Chrome sử dụng, bao gồm tài khoản, dấu trang và cài đặt đã lưu</translation>
+<translation id="7397321142681711202">Tổng số dữ liệu mà BernChrome sử dụng, bao gồm tài khoản, dấu trang và cài đặt đã lưu</translation>
 <translation id="2354001756790975382">Dấu trang khác</translation>
 <translation id="235789365079050412">Chính sách quyền riêng tư của Google</translation>
 <translation id="2359808026110333948">Tiếp tục</translation>
@@ -373,7 +373,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2415037988255164008">Khôi phục cửa sổ?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Video, 1 video trong danh sách}other{Video, # video trong danh sách}}</translation>
 <translation id="2433507940547922241">Giao diện</translation>
-<translation id="2449931042095204989">Khi ứng dụng Google hoặc trang web tạo bằng Google Sites yêu cầu tải trước các đường liên kết trên trang ở chế độ riêng tư, thì Chrome sẽ mã hoá và tải trước những trang này thông qua các máy chủ của Google mà không có cookie. Điều này giúp ẩn danh tính của bạn khỏi trang web được tải trước.</translation>
+<translation id="7204750882342567179">Khi ứng dụng Google hoặc trang web tạo bằng Google Sites yêu cầu tải trước các đường liên kết trên trang ở chế độ riêng tư, thì BernChrome sẽ mã hoá và tải trước những trang này thông qua các máy chủ của Google mà không có cookie. Điều này giúp ẩn danh tính của bạn khỏi trang web được tải trước.</translation>
 <translation id="2450019289047528273">Phương thức thanh toán và thông tin khác từ Google Wallet</translation>
 <translation id="2450083983707403292">Bạn có muốn bắt đầu tải xuống <ph name="FILE_NAME" /> lần nữa không?</translation>
 <translation id="2451607499823206582">Theo dõi</translation>
@@ -382,12 +382,12 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, Thẻ đã tắt tiếng và được chọn cùng với nhiều thẻ khác</translation>
 <translation id="2468444275314013497">Trình duyệt của bạn có vẻ an toàn</translation>
 <translation id="2471632347767899461">Thử tìm trong trung tâm trợ giúp</translation>
-<translation id="2472163211318554013">Đăng nhập để khai thác tối đa Chrome</translation>
+<translation id="2805477084142013677">Đăng nhập để khai thác tối đa BernChrome</translation>
 <translation id="247737702124049222">Tính năng mô tả hình ảnh đang bật</translation>
 <translation id="2479148705183875116">Chuyển đến phần Cài đặt</translation>
 <translation id="2482878487686419369">Thông báo</translation>
 <translation id="2496180316473517155">Nhật ký duyệt web</translation>
-<translation id="250020030759455918">Trong Chrome, bạn sẽ thấy trạng thái đăng nhập, dữ liệu duyệt web và dữ liệu trang web trên <ph name="SITE_NAME" /></translation>
+<translation id="5983776614495567054">Trong BernChrome, bạn sẽ thấy trạng thái đăng nhập, dữ liệu duyệt web và dữ liệu trang web trên <ph name="SITE_NAME" /></translation>
 <translation id="2501278716633472235">Quay lại</translation>
 <translation id="2505742559092758182">{COUNT,plural, =1{Đang tải # tệp xuống}other{Đang tải # tệp xuống}}</translation>
 <translation id="2510106555128151389">Đang cài đặt <ph name="WEBAPK_NAME" />...</translation>
@@ -395,7 +395,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2513403576141822879">Bạn có thể xem thêm tùy chọn cài đặt liên quan đến quyền riêng tư, bảo mật và hoạt động thu thập dữ liệu trong phần <ph name="BEGIN_LINK" />Đồng bộ hóa và dịch vụ của Google<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">Bảng có kích thước đầy đủ</translation>
 <translation id="2523184218357549926">Gửi cho Google URL của các trang bạn truy cập</translation>
-<translation id="2523492931736391680">Bảo mật công việc của bạn trên Chrome</translation>
+<translation id="7643445537634984231">Bảo mật công việc của bạn trên BernChrome</translation>
 <translation id="2524132927880411790">Chuyển đến tính năng Tìm kiếm bằng giọng nói trong ứng dụng Google</translation>
 <translation id="2527209463677295330">Bạn có thể thấy kết quả phù hợp hơn bằng cách bao gồm thêm nhiều văn bản của trang</translation>
 <translation id="2527779675047087889">Ẩn các nội dung của bảng nhớ tạm</translation>
@@ -415,9 +415,9 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="257088987046510401">Chủ đề</translation>
 <translation id="2571711316400087311">Đề xuất gửi các trang có nội dung bằng các ngôn ngữ khác cho Google Dịch</translation>
 <translation id="2571834852878229351">Tự tạo mật khẩu</translation>
-<translation id="2574249610672786438">Để xem các thẻ của bạn trên bất cứ thiết bị nào mà bạn có dùng Chromium, hãy đăng nhập trên tất cả thiết bị.</translation>
+<translation id="5877216137672488129">Để xem các thẻ của bạn trên bất cứ thiết bị nào mà bạn có dùng BernChrome, hãy đăng nhập trên tất cả thiết bị.</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) sẽ ngay lập tức mất quyền truy cập vào nhóm thẻ "<ph name="GROUP_NAME" />" và sẽ không thể tương tác với bạn trên các dịch vụ của Google được nữa.</translation>
-<translation id="2581165646603367611">Thao tác này sẽ xóa cookie, bộ nhớ đệm và các dữ liệu khác của các trang web mà Chrome cho rằng không quan trọng.</translation>
+<translation id="7456702249003135407">Thao tác này sẽ xóa cookie, bộ nhớ đệm và các dữ liệu khác của các trang web mà BernChrome cho rằng không quan trọng.</translation>
 <translation id="2587052924345400782">Đã có phiên bản mới hơn</translation>
 <translation id="2593272815202181319">Monospace</translation>
 <translation id="2604138917550693049">Tìm hình ảnh bằng Google Ống kính</translation>
@@ -458,8 +458,8 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2779651927720337254">không tải xuống được</translation>
 <translation id="2781151931089541271">Còn 1 giây</translation>
 <translation id="2789486458103222910">OK</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome đã phát hiện một mật khẩu trùng lặp mà bạn có thể cải thiện}other{Chrome đã phát hiện # mật khẩu trùng lặp mà bạn có thể cải thiện}}</translation>
-<translation id="2794551654724114396">Bật thông báo để nhận các mẹo hữu ích giúp bạn tận dụng Chrome</translation>
+<translation id="8918055016529622830">{NUM_PASSWORDS,plural, =1{BernChrome đã phát hiện một mật khẩu trùng lặp mà bạn có thể cải thiện}other{BernChrome đã phát hiện # mật khẩu trùng lặp mà bạn có thể cải thiện}}</translation>
+<translation id="3714509471719653626">Bật thông báo để nhận các mẹo hữu ích giúp bạn tận dụng BernChrome</translation>
 <translation id="2798977804328097977">Tiếp tục một cách liền mạch trên mọi thiết bị</translation>
 <translation id="2805210243313393104">Sử dụng dấu trang và các dữ liệu khác trên mọi thiết bị của bạn</translation>
 <translation id="2820047235535485532">Bạn có thể chọn dữ liệu cần lưu vào Tài khoản Google <ph name="ACCOUNT_EMAIL" />.\nBạn cũng có thể xem và quản lý các mục này trong phần dấu trang, danh sách đọc hoặc trình quản lý mật khẩu.</translation>
@@ -480,11 +480,11 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2871733351037274014">Tải trước các trang</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> muốn bạn phê duyệt trang web này:</translation>
 <translation id="2876556152483133018">Tìm kiếm trong trang web</translation>
-<translation id="2876628302275096482">Tìm hiểu thêm về <ph name="BEGIN_LINK" />cách Chrome bảo mật dữ liệu của bạn<ph name="END_LINK" /></translation>
+<translation id="3548699014622252314">Tìm hiểu thêm về <ph name="BEGIN_LINK" />cách BernChrome bảo mật dữ liệu của bạn<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Hỏi Gemini về bất cứ nội dung nào trên trang</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, Thẻ ẩn danh đang chia sẻ và được chọn cùng với nhiều thẻ khác</translation>
 <translation id="2885355868600171871">Chuyển đến thanh địa chỉ</translation>
-<translation id="2888126860611144412">Giới thiệu về Chrome</translation>
+<translation id="4511609226056174313">Giới thiệu về BernChrome</translation>
 <translation id="2891154217021530873">Ngừng tải trang</translation>
 <translation id="2893168226686371498">Trình duyệt mặc định</translation>
 <translation id="2894821468041866720">Gần như không ảnh hưởng đến tốc độ của trình duyệt hoặc thiết bị.</translation>
@@ -502,7 +502,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2932150158123903946">Bộ nhớ Google <ph name="APP_NAME" /></translation>
 <translation id="2932222164150889403">Bàn phím của bạn sẽ không thay đổi</translation>
 <translation id="2936830831577265247">Chế độ ẩn danh bị khoá</translation>
-<translation id="2936980480904111527">Thông báo của Chrome giúp mọi việc trở nên dễ dàng hơn</translation>
+<translation id="7719354900448231741">Thông báo của BernChrome giúp mọi việc trở nên dễ dàng hơn</translation>
 <translation id="2939908794993783865">Các trang web không hoạt động khác</translation>
 <translation id="2940075786175545812">Lựa chọn phê duyệt hoặc không phê duyệt trang web</translation>
 <translation id="2942036813789421260">Thẻ xem trước đang đóng</translation>
@@ -519,7 +519,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="2984978667043170458">Bao gồm văn bản xung quanh trong các lượt tìm kiếm của Google</translation>
 <translation id="2988638966064514052">Tăng độ mạnh của mật khẩu</translation>
 <translation id="2989523299700148168">Đã truy cập gần đây</translation>
-<translation id="2991167882679440829">Mật khẩu và các dữ liệu khác trên Chrome mà bạn đã lưu trong Tài khoản Google của mình sẽ bị xoá khỏi thiết bị này. Để tiếp tục sử dụng các dữ liệu đó trong Chrome, hãy đăng nhập lại.</translation>
+<translation id="2650967794528463144">Mật khẩu và các dữ liệu khác trên BernChrome mà bạn đã lưu trong Tài khoản Google của mình sẽ bị xoá khỏi thiết bị này. Để tiếp tục sử dụng các dữ liệu đó trong BernChrome, hãy đăng nhập lại.</translation>
 <translation id="2992473221983447149">Nội dung mô tả hình ảnh</translation>
 <translation id="2996291259634659425">Tạo cụm mật khẩu</translation>
 <translation id="2996682533106928201">Nhấn để đóng</translation>
@@ -534,17 +534,17 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, Thẻ đang chia sẻ được chọn</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Nhận trợ giúp<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Đang theo dõi giá</translation>
-<translation id="3037517125981011456">Hiện lời nhắc đăng nhập vào Chrome</translation>
+<translation id="1935286007433704398">Hiện lời nhắc đăng nhập vào BernChrome</translation>
 <translation id="3038505649933066250">Lọc theo ngày</translation>
 <translation id="3044436568790455247">Đã mở bảng "Chọn một thiết bị" trên toàn màn hình.</translation>
 <translation id="3057938290530993634">Nhấn và giữ để ghim những trang web bạn truy cập nhiều nhất, giúp dễ dàng truy cập vào lần tới</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> dấu trang}other{<ph name="BOOKMARKS_COUNT_MANY" /> dấu trang}}</translation>
-<translation id="3062802207422175757">Các bài viết về chủ đề mà bạn quan tâm trên Chrome</translation>
+<translation id="3869717721222997720">Các bài viết về chủ đề mà bạn quan tâm trên BernChrome</translation>
 <translation id="3066107845790462226">Tải khung video xuống</translation>
 <translation id="3066573403916685335">Di chuyển xuống</translation>
 <translation id="3067505415088964188">Giá thấp</translation>
 <translation id="3070005020161560471">Tự động dịch</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> sẽ mở trong Chrome. Bằng việc tiếp tục, bạn đồng ý với <ph name="BEGIN_LINK1" />Điều khoản dịch vụ của Google<ph name="END_LINK1" /> cũng như <ph name="BEGIN_LINK2" />Điều khoản dịch vụ bổ sung của Google Chrome và ChromeOS<ph name="END_LINK2" />. <ph name="BEGIN_LINK3" />Chính sách quyền riêng tư<ph name="END_LINK3" /> cũng được áp dụng.</translation>
+<translation id="6394262736499024579"><ph name="APP_NAME" /> sẽ mở trong BernChrome. Bằng việc tiếp tục, bạn đồng ý với <ph name="BEGIN_LINK1" />Điều khoản dịch vụ của Google<ph name="END_LINK1" /> cũng như <ph name="BEGIN_LINK2" />Điều khoản dịch vụ bổ sung của BernChrome và ChromeOS<ph name="END_LINK2" />. <ph name="BEGIN_LINK3" />Chính sách quyền riêng tư<ph name="END_LINK3" /> cũng được áp dụng.</translation>
 <translation id="3075397426753215787">Chọn một thiết bị.</translation>
 <translation id="3080375898390966733">Tìm trên thẻ bằng Google Ống kính</translation>
 <translation id="3080525922482950719">Bạn có thể lưu các trang để đọc vào lúc khác hoặc khi không có kết nối mạng</translation>
@@ -559,7 +559,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3132267803114336523">Để đóng tất cả cửa sổ ẩn danh, hãy nhấn vào chỉ báo ẩn danh</translation>
 <translation id="3134385238404760368">Không có thẻ nào gần đây</translation>
 <translation id="3135655388926735587">Nhấn vào Các thẻ gần đây</translation>
-<translation id="314939179385989105">Trang chủ của Chrome</translation>
+<translation id="8180920122100666079">Trang chủ của BernChrome</translation>
 <translation id="3158667104057012316">Sắp xếp thủ công</translation>
 <translation id="3159335509547415276">Tìm hiểu về tài khoản bị chặn</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" /> sẽ mở trong một thẻ mới</translation>
@@ -581,7 +581,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3237087289225714896">Chế độ tải trước tiêu chuẩn:</translation>
 <translation id="3243650379537999343">Vẽ</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Nếu bạn cũng chia sẻ báo cáo sử dụng của Chrome, các báo cáo đó sẽ bao gồm cả những URL bạn truy cập</translation>
+<translation id="5724304022612770447">Nếu bạn cũng chia sẻ báo cáo sử dụng của BernChrome, các báo cáo đó sẽ bao gồm cả những URL bạn truy cập</translation>
 <translation id="3248185426436836442">Đang chờ xử lý</translation>
 <translation id="3250563604907490871">Nội dung mô tả hình ảnh sẽ tiếp tục hiển thị khi bạn kết nối Wi-Fi</translation>
 <translation id="3254409185687681395">Đánh dấu trang này</translation>
@@ -613,7 +613,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3384347053049321195">Chia sẻ hình ảnh</translation>
 <translation id="3385749568468586663">Gemini không hoạt động ở chế độ ẩn danh</translation>
 <translation id="3387650086002190359">Tải xuống <ph name="FILE_NAME" /> không thành công do lỗi hệ thống tệp.</translation>
-<translation id="3391311825344469964">Bạn có thể quản lý các cửa sổ trong Trình quản lý cửa sổ của Chrome</translation>
+<translation id="8973227868785801867">Bạn có thể quản lý các cửa sổ trong Trình quản lý cửa sổ của BernChrome</translation>
 <translation id="3410151451624226773">Quản lý trong Trình quản lý mật khẩu của Google</translation>
 <translation id="3417835166382867856">Tìm kiếm thẻ</translation>
 <translation id="3430670036890315772">Nếu bạn tắt khoá hồ sơ, thông tin đã lưu sẽ bị xoá</translation>
@@ -623,7 +623,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3439276997620616816">Các thẻ bạn đóng gần đây sẽ xuất hiện ở đây</translation>
 <translation id="3443221991560634068">Tải lại trang hiện tại</translation>
 <translation id="3444179773590444986">Bạn có muốn chia sẻ ý kiến phản hồi về giao diện tối cho các trang web?</translation>
-<translation id="3452832259067974318">Để bảo vệ quyền riêng tư của bạn, Chrome sẽ không tự động điền mật khẩu của bạn vào trường này.</translation>
+<translation id="6623411011071051250">Để bảo vệ quyền riêng tư của bạn, BernChrome sẽ không tự động điền mật khẩu của bạn vào trường này.</translation>
 <translation id="3474624961160222204">Tiếp tục bằng tài khoản <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Bạn có thể chọn công cụ tìm kiếm theo ý mình</translation>
 <translation id="3479552764303398839">Để sau</translation>
@@ -634,7 +634,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Cũ nhất xếp trước</translation>
 <translation id="3507132249039706973">Chế độ Bảo vệ tiêu chuẩn đang bật</translation>
-<translation id="3509330069915219067">Không có kết nối mạng. Chrome không thể kiểm tra để tìm các bản cập nhật.</translation>
+<translation id="9223185844259837028">Không có kết nối mạng. BernChrome không thể kiểm tra để tìm các bản cập nhật.</translation>
 <translation id="3513019849832307207">Tham gia và mở</translation>
 <translation id="3513704683820682405">Thực tế tăng cường</translation>
 <translation id="3516053221628030540">Truy cập Google Play</translation>
@@ -669,13 +669,13 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 trang web}other{+ # trang web}}</translation>
 <translation id="3625870480639975468">Đặt lại thu phóng</translation>
 <translation id="3631987586758005671">Đang chia sẻ đến <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome có thể kiểm tra mật khẩu của bạn khi bạn lưu các mật khẩu đó</translation>
+<translation id="8515925501099340880">BernChrome có thể kiểm tra mật khẩu của bạn khi bạn lưu các mật khẩu đó</translation>
 <translation id="3636940436873918441">Ngôn ngữ ưu tiên</translation>
-<translation id="3637744895182738742">Nếu bạn quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu trên Chrome khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
+<translation id="1037700054541057423">Nếu bạn quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu trên BernChrome khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> – <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Thoát chế độ phát sống động</translation>
-<translation id="3662595332590803433">Luôn mở các thẻ tuỳ chỉnh trong Chrome</translation>
+<translation id="459052913364047673">Luôn mở các thẻ tuỳ chỉnh trong BernChrome</translation>
 <translation id="3674208116086565128">Chuyển đến thẻ Trang chủ trong ứng dụng Google</translation>
 <translation id="368329460027487650">Đã đăng xuất. Mở các tuỳ chọn đăng nhập.</translation>
 <translation id="3684540848053703310">Đã đóng bảng thông tin chi tiết về giá ở dưới cùng</translation>
@@ -747,14 +747,14 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">4 tuần qua</translation>
 <translation id="393697183122708255">Không có tìm kiếm bằng giọng nói đã bật</translation>
-<translation id="3941718885865495207">Bảng chọn tham gia Chrome Finds ở dưới cùng</translation>
+<translation id="5007225391953285279">Bảng chọn tham gia BernChrome Finds ở dưới cùng</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />: Thẻ được ghim đang ở chế độ hình trong hình</translation>
 <translation id="3950820424414687140">Đăng nhập</translation>
 <translation id="395377504920307820">Sử dụng mà không cần tài khoản</translation>
 <translation id="3955353672249727801">Đã thêm trang vào danh sách đọc</translation>
 <translation id="3958283758104508528">Đã gỡ cài đặt <ph name="APP_NAME" /></translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome sẽ tải trang của bạn khi sẵn sàng}other{Chrome sẽ tải trang của bạn khi sẵn sàng}}</translation>
-<translation id="3969142555815019568">Chrome không thể kiểm tra mật khẩu của bạn</translation>
+<translation id="2654264353842287297">{NUM_IN_PROGRESS,plural, =1{BernChrome sẽ tải trang của bạn khi sẵn sàng}other{BernChrome sẽ tải trang của bạn khi sẵn sàng}}</translation>
+<translation id="8498095110598525529">BernChrome không thể kiểm tra mật khẩu của bạn</translation>
 <translation id="3969863827134279083">Di chuyển lên</translation>
 <translation id="397105322502079400">Đang tính...</translation>
 <translation id="3976396876660209797">Xóa và tạo lại lối tắt này</translation>
@@ -764,7 +764,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="3994236846568425219">Bật giao diện tối khi giao diện tối trên thiết bị đang bật</translation>
 <translation id="399788104667917863">Ghim vào thanh công cụ</translation>
 <translation id="4000212216660919741">Nhà ở chế độ không kết nối Internet</translation>
-<translation id="4000670338830950598">Tuỳ chỉnh và kiểm soát Google Chrome với mục được làm nổi bật</translation>
+<translation id="3828924868345106374">Tuỳ chỉnh và kiểm soát BernChrome với mục được làm nổi bật</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 mật khẩu bị lộ trong Tài khoản Google của bạn}other{# mật khẩu bị lộ trong Tài khoản Google của bạn}}</translation>
 <translation id="4024768890073681126">Trình duyệt này do cha mẹ của bạn quản lý</translation>
 <translation id="4027569221211770437">Thư mục <ph name="FOLDER_TITLE" /></translation>
@@ -786,7 +786,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="4092709865241032354">Để giúp Trình quản lý mật khẩu của Google lưu thông tin đăng nhập của bạn, hãy thêm tên người dùng cho trang web này</translation>
 <translation id="4095146165863963773">Xóa dữ liệu ứng dụng?</translation>
 <translation id="4095483462103784441">Tạo nhóm thẻ mới</translation>
-<translation id="4098552968111329864">Để bảo mật công việc của bạn trên Chrome, tổ chức bạn sẽ có thể xem hoặc quản lý một số thông tin khi bạn đăng nhập vào Chrome</translation>
+<translation id="5887672166878556726">Để bảo mật công việc của bạn trên BernChrome, tổ chức bạn sẽ có thể xem hoặc quản lý một số thông tin khi bạn đăng nhập vào BernChrome</translation>
 <translation id="4105527135143631701">Đã mở yêu cầu cập nhật của Trình quản lý mật khẩu của Google</translation>
 <translation id="4107207375883769436">Tổ chức bạn có thể cần xem và quản lý dữ liệu duyệt web, chẳng hạn như nhật ký duyệt web và mật khẩu, trong hồ sơ công việc của bạn</translation>
 <translation id="4112868928070921050">Đồng ý kết nối Google Workspace với các dịch vụ Tìm kiếm</translation>
@@ -800,28 +800,28 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="4137746084635924146">Ngôn ngữ hiện tại của thiết bị</translation>
 <translation id="414128724510021958">Yêu cầu trang web dành cho máy tính (theo mặc định)</translation>
 <translation id="4150837143272125910">Đã tải một bản cập nhật xuống</translation>
-<translation id="4150903149492129817">Xem trước giao diện mới của Chrome, được thiết kế để bạn dùng thuận tiện hơn</translation>
+<translation id="7282889597993549638">Xem trước giao diện mới của BernChrome, được thiết kế để bạn dùng thuận tiện hơn</translation>
 <translation id="4162867837470729563">Danh sách các lựa chọn chia sẻ được mở trên toàn màn hình.</translation>
 <translation id="4164642020717536140">Duyệt web nhanh chóng và an toàn</translation>
 <translation id="4165077084524712774">Công cụ khác</translation>
 <translation id="4169156312706405526">Đính kèm tệp từ Drive</translation>
 <translation id="4170577491341606575">Đang tải dữ liệu của bạn\u2026</translation>
 <translation id="4172051516777682613">Luôn hiển thị</translation>
-<translation id="4176838562184310003">Chrome đã tắt không đúng cách và có thể cố gắng khôi phục các cửa sổ và thẻ bị mất. Một số cửa sổ có thể bị thu nhỏ khi được khôi phục.</translation>
+<translation id="3248471658667391510">BernChrome đã tắt không đúng cách và có thể cố gắng khôi phục các cửa sổ và thẻ bị mất. Một số cửa sổ có thể bị thu nhỏ khi được khôi phục.</translation>
 <translation id="4177222230309051052">Lấy tất cả dấu trang</translation>
 <translation id="417865198503699526">Tìm một chế độ cài đặt</translation>
 <translation id="4180726336228139707">Chỉ trên thiết bị này</translation>
 <translation id="4181841719683918333">Ngôn ngữ</translation>
 <translation id="4188221736490993796">Sắp xếp từ Z đến A</translation>
 <translation id="4188638484665452040">Đã bỏ ghim Gemini</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome đã ngăn trang web này gửi thông báo do nội dung rác hoặc nội dung lừa đảo}other{Chrome đã ngăn các trang web này gửi thông báo do nội dung rác hoặc nội dung lừa đảo}}</translation>
+<translation id="8136057840119777739">{NUM_REVOKED_PERMISSIONS,plural, =1{BernChrome đã ngăn trang web này gửi thông báo do nội dung rác hoặc nội dung lừa đảo}other{BernChrome đã ngăn các trang web này gửi thông báo do nội dung rác hoặc nội dung lừa đảo}}</translation>
 <translation id="4195643157523330669">Mở trong thẻ mới</translation>
 <translation id="4195814663415092787">Tiếp tục từ nơi bạn đã dừng lại</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 thẻ trên thiết bị này}other{# thẻ trên thiết bị này}}</translation>
 <translation id="4198268995694216131">Các trang web khác</translation>
 <translation id="4198423547019359126">Không có vị trí tải xuống</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Bạn đã dùng trên trang web này</translation>
-<translation id="4214315110991671325">Nếu bạn cho phép cookie thì Chrome có thể dùng các cookie này để tải trước.</translation>
+<translation id="3277489277220011103">Nếu bạn cho phép cookie thì BernChrome có thể dùng các cookie này để tải trước.</translation>
 <translation id="421517251707893998">Nhấn vào ghim lối tắt này</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Đọc trang này</translation>
@@ -829,7 +829,7 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="421881184879612737">Bạn có thể tuỳ chỉnh Trang chủ trong phần <ph name="BEGIN_LINK" />cài đặt<ph name="END_LINK" />. Trình duyệt sẽ mặc định dùng trang Thẻ mới nếu bạn chưa thiết lập trang nào.</translation>
 <translation id="4225895483398857530">Lối tắt trên thanh công cụ</translation>
 <translation id="4242533952199664413">Mở phần cài đặt</translation>
-<translation id="424864128008805179">Đăng xuất khỏi Chrome?</translation>
+<translation id="6768070410949736385">Đăng xuất khỏi BernChrome?</translation>
 <translation id="425582637250725228">Các thay đổi bạn đã thực hiện có thể không được lưu.</translation>
 <translation id="4255841059940367080">Biện pháp bảo vệ dựa trên AI theo thời gian thực trước các trang web, nội dung tải xuống và tiện ích nguy hiểm, dựa trên dữ liệu duyệt web được gửi tới Google</translation>
 <translation id="4256782883801055595">Giấy phép nguồn mở</translation>
@@ -837,11 +837,11 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="4269820728363426813">Sao chép địa chỉ liên kết</translation>
 <translation id="4277529130885813215">Sử dụng thiết bị khác</translation>
 <translation id="427987768447457592">Nhóm thẻ mới</translation>
-<translation id="4282440837784183472">Tổ chức <ph name="MANAGED_DOMAIN" /> của bạn quản lý tài khoản mà bạn hiện đang đăng nhập và cách bạn sử dụng Chrome. Quản trị viên có thể thiết lập hoặc hạn chế một số tính năng.</translation>
+<translation id="8900802888285710023">Tổ chức <ph name="MANAGED_DOMAIN" /> của bạn quản lý tài khoản mà bạn hiện đang đăng nhập và cách bạn sử dụng BernChrome. Quản trị viên có thể thiết lập hoặc hạn chế một số tính năng.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />: Thẻ ẩn danh đang ở chế độ hình trong hình</translation>
 <translation id="4285498937028063278">Bỏ ghim</translation>
 <translation id="4285846616383034558">Cookie, bộ nhớ đệm và dữ liệu trang web khác</translation>
-<translation id="429016203314124112">Công cụ tìm kiếm mà bạn chọn sẽ được dùng theo mặc định trong Chrome</translation>
+<translation id="80338951044728486">Công cụ tìm kiếm mà bạn chọn sẽ được dùng theo mặc định trong BernChrome</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Bật phương thức khóa màn hình trong phần cài đặt Android<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">điện thoại của bạn</translation>
 <translation id="4295640788982898778">Các tiện ích được lưu trong Tài khoản Google của bạn, nhưng mọi dữ liệu mà các tiện ích này chỉ lưu trên thiết bị bạn đang sử dụng có thể sẽ bị xoá</translation>
@@ -855,18 +855,18 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="4307992518367153382">Cơ bản</translation>
 <translation id="4311652497846705514">Mở tệp PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Có thể là thông báo rác}other{Có thể là thông báo rác (#)}}</translation>
-<translation id="4315292299997584267">Đăng nhập vào trang web này và Chrome để sử dụng mật khẩu và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
+<translation id="2895385899503611792">Đăng nhập vào trang web này và BernChrome để sử dụng mật khẩu và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Không có kết nối Internet</translation>
-<translation id="4326079409704643112">Xác minh danh tính của bạn để lưu dữ liệu Chrome vào Tài khoản Google và sử dụng dữ liệu đó</translation>
+<translation id="1798152536812304729">Xác minh danh tính của bạn để lưu dữ liệu BernChrome vào Tài khoản Google và sử dụng dữ liệu đó</translation>
 <translation id="4335835283689002019">Tính năng Duyệt web an toàn đang tắt</translation>
-<translation id="4343250402091037179">Để tìm kiếm trong một trang web cụ thể hoặc một phần của Chrome, hãy nhập lối tắt của trang web hoặc phần đó vào thanh địa chỉ, sau đó nhập phím tắt ưu tiên của bạn.</translation>
+<translation id="8142052858040591487">Để tìm kiếm trong một trang web cụ thể hoặc một phần của BernChrome, hãy nhập lối tắt của trang web hoặc phần đó vào thanh địa chỉ, sau đó nhập phím tắt ưu tiên của bạn.</translation>
 <translation id="4351244548802238354">Đóng hộp thoại</translation>
 <translation id="4352287748243729941">Dùng mật khẩu <ph name="PROVIDER" /> của bạn?</translation>
 <translation id="4355272626458588338">Bạn có thể thêm dấu trang để truy cập lại một trang mà bạn thấy quan trọng</translation>
 <translation id="4356503491090073318">Số thẻ*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Mở Google Ống kính</translation>
-<translation id="435863252455918214">Quản lý các tiện ích trong trình đơn chính của Chrome</translation>
+<translation id="3017660078344205992">Quản lý các tiện ích trong trình đơn chính của BernChrome</translation>
 <translation id="4359809482106103048">Tổng quan về an toàn</translation>
 <translation id="4374192654218566997">\n\nBạn cũng có thể xoá dữ liệu này khỏi thiết bị này:</translation>
 <translation id="4378154925671717803">Điện thoại</translation>
@@ -899,13 +899,13 @@ Chỉ những người có cụm mật khẩu mới đọc được dữ liệu 
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 dấu trang}other{# dấu trang}}</translation>
 <translation id="4464892890754749268">Xoá nhật ký duyệt web bằng một lần nhấn</translation>
 <translation id="4478161224666880173">Bạn có thể sử dụng tài khoản <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> trên trang web này. Để tiếp tục, hãy đăng nhập vào <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">Đang cài đặt <ph name="MODULE" /> cho Chrome…</translation>
-<translation id="4487967297491345095">Tất cả dữ liệu của ứng dụng Chrome sẽ bị xóa vĩnh viễn, bao gồm tất cả các tệp, các tùy chọn cài đặt, tài khoản, cơ sở dữ liệu, v.v.</translation>
+<translation id="5502548857630943433">Đang cài đặt <ph name="MODULE" /> cho BernChrome…</translation>
+<translation id="8382159729956585787">Tất cả dữ liệu của ứng dụng BernChrome sẽ bị xóa vĩnh viễn, bao gồm tất cả các tệp, các tùy chọn cài đặt, tài khoản, cơ sở dữ liệu, v.v.</translation>
 <translation id="4494806687727322324">Quản trị viên đã bật tính năng lưu mật khẩu</translation>
 <translation id="4508528996305412043">Đã mở trình đơn thẻ nguồn cấp dữ liệu</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# ngày trước}other{# ngày trước}}</translation>
 <translation id="451872707440238414">Tìm dấu trang</translation>
-<translation id="4521489764227272523">Dữ liệu được chọn đã bị xóa khỏi Chrome và các thiết bị đã đồng bộ hóa của bạn.
+<translation id="1545585556581087967">Dữ liệu được chọn đã bị xóa khỏi BernChrome và các thiết bị đã đồng bộ hóa của bạn.
 
 Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web khác, chẳng hạn như tìm kiếm và hoạt động từ các dịch vụ khác của Google tại <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Quản lý các tiện ích trên thanh công cụ</translation>
@@ -924,7 +924,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4585751637295612750">Mở một thẻ mới để thêm vào câu hỏi của bạn</translation>
 <translation id="4585793705637313973">Chỉnh sửa trang</translation>
 <translation id="4587589328781138893">Trang web</translation>
-<translation id="4587590257937792551">Chrome vừa có thanh công cụ mới ở dưới cùng, được thiết kế để bạn dùng thuận tiện hơn. Bạn có thể chuyển về giao diện cũ bất cứ lúc nào trong phần <ph name="BEGIN_LINK" />cài đặt<ph name="END_LINK" />.</translation>
+<translation id="2283123835252447730">BernChrome vừa có thanh công cụ mới ở dưới cùng, được thiết kế để bạn dùng thuận tiện hơn. Bạn có thể chuyển về giao diện cũ bất cứ lúc nào trong phần <ph name="BEGIN_LINK" />cài đặt<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">Hỏi Google về hình ảnh này</translation>
 <translation id="4594952190837476234">Trang ngoại tuyến này được tạo từ lúc <ph name="CREATION_TIME" /> và có thể khác với phiên bản trực tuyến.</translation>
 <translation id="4595237294768457124">Mở trang Thẻ mới</translation>
@@ -932,17 +932,17 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4595805675102978678">Lỗi Tài khoản Google</translation>
 <translation id="4599585406846903742">Chế độ xem một trang</translation>
 <translation id="4601095002996233687">Quét kỹ càng để tìm nội dung tải xuống đáng ngờ.</translation>
-<translation id="4604434672720336227">Thoát Chrome</translation>
-<translation id="4606559747793337066">Khi một trang web hoặc ứng dụng yêu cầu tải trước các đường liên kết trên trang ở chế độ riêng tư, thì Chrome sẽ mã hoá và tải trước những trang này thông qua các máy chủ của Google mà không có cookie. Điều này giúp ẩn danh tính của bạn khỏi trang web được tải trước.</translation>
+<translation id="5804618618154944270">Thoát BernChrome</translation>
+<translation id="9043589687313619708">Khi một trang web hoặc ứng dụng yêu cầu tải trước các đường liên kết trên trang ở chế độ riêng tư, thì BernChrome sẽ mã hoá và tải trước những trang này thông qua các máy chủ của Google mà không có cookie. Điều này giúp ẩn danh tính của bạn khỏi trang web được tải trước.</translation>
 <translation id="4619615317237390068">Thẻ trên các thiết bị khác</translation>
-<translation id="4624065194742029982">Chế độ ẩn danh trên Chrome</translation>
+<translation id="5171293524478356326">Chế độ ẩn danh trên BernChrome</translation>
 <translation id="4628972300801601502">Hình nổi 360°</translation>
 <translation id="4634124774493850572">Dùng mật khẩu</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{Có 1 mật khẩu và một số mục khác chỉ được lưu trên thiết bị này. Để sử dụng những dữ liệu này trên các thiết bị khác, hãy lưu dữ liệu vào Tài khoản Google của bạn.}other{Có # mật khẩu và một số mục khác chỉ được lưu trên thiết bị này. Để sử dụng những dữ liệu này trên các thiết bị khác, hãy lưu dữ liệu vào Tài khoản Google của bạn.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 mật khẩu bị lộ}other{# mật khẩu bị lộ}}</translation>
 <translation id="4641919525231168205">Chuyển tới trang tiếp theo</translation>
 <translation id="4642472735733036929">Tính năng theo dõi giá đã dừng hoạt động</translation>
-<translation id="4643661539340338954">Đã bật thông báo về nội dung khám phá từ Chrome</translation>
+<translation id="6323388960709228556">Đã bật thông báo về nội dung khám phá từ BernChrome</translation>
 <translation id="4649493483932335039">Xem các thẻ gần đây</translation>
 <translation id="465657074423018424">Tính năng Duyệt web an toàn bảo vệ bạn khỏi các trang web lừa đảo. Nếu bạn tắt tính năng này, hãy cẩn thận hơn khi duyệt web, đặc biệt là trước khi nhập mật khẩu.</translation>
 <translation id="4662373422909645029">Biệt hiệu không được bao gồm số</translation>
@@ -951,7 +951,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4668347365065281350">Tất cả dữ liệu do các trang web lưu trữ, bao gồm cả cookie và dữ liệu khác lưu trữ trên máy</translation>
 <translation id="4673702426794876519">Cửa sổ ẩn danh</translation>
 <translation id="4675298276894277358">Trang web này sẽ không hiển thị nữa</translation>
-<translation id="4678082183394354975">Đã bật giao diện tối cho các trang web trong Chrome</translation>
+<translation id="4755957719588083880">Đã bật giao diện tối cho các trang web trong BernChrome</translation>
 <translation id="4685741273709472646">Chọn từ danh sách thả xuống</translation>
 <translation id="468924408576231679">Sao chép đường liên kết đến trang web <ph name="PAGE_TITLE" />. Nguồn: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Công cụ tìm kiếm</translation>
@@ -969,7 +969,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4738836084190194332">Đồng bộ hóa lần gần đây nhất: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Lọc theo ứng dụng</translation>
 <translation id="4741753828624614066">Bạn sẽ nhận được nội dung đề xuất cải tiến trên thanh địa chỉ</translation>
-<translation id="4742795653798179840">Đã xoá dữ liệu Chrome</translation>
+<translation id="4031544789699389222">Đã xoá dữ liệu BernChrome</translation>
 <translation id="4742970037960872810">Bỏ đánh dấu</translation>
 <translation id="4749960740855309258">Mở thẻ mới</translation>
 <translation id="4753600213727157212">Đã đăng nhập bằng <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Lỗi Tài khoản Google. Mở phần cài đặt.</translation>
@@ -986,23 +986,23 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4778653490315793244">Chưa có nội dung nào để hiển thị</translation>
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> là công cụ tìm kiếm mặc định</translation>
 <translation id="4787736314074622408">Bạn có muốn xoá <ph name="ITEM_TITLE" /> không?</translation>
-<translation id="4793679854893018356">Tìm hiểu cách Chrome bảo vệ bạn</translation>
+<translation id="6656842141798938793">Tìm hiểu cách BernChrome bảo vệ bạn</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Tên trên thẻ</translation>
-<translation id="4807700370495020449">Đăng nhập vào trang web này và Chrome để sử dụng thông tin đã lưu và các nội dung khác trên tất cả thiết bị của bạn</translation>
+<translation id="3560686961368358125">Đăng nhập vào trang web này và BernChrome để sử dụng thông tin đã lưu và các nội dung khác trên tất cả thiết bị của bạn</translation>
 <translation id="480990236307250886">Mở trang chủ</translation>
 <translation id="4812684235631257312">Máy chủ</translation>
 <translation id="4816492930507672669">Chỉnh cho vừa với trang</translation>
 <translation id="4819558594335204796">Mở Trang chủ</translation>
 <translation id="4822710610088666676">Đã đóng và lưu nhóm thẻ <ph name="TAB_GROUP_TITLE" /></translation>
-<translation id="4835385943915508971">Chrome không có quyền truy cập vào tài nguyên đã yêu cầu.</translation>
+<translation id="8502905023698192044">BernChrome không có quyền truy cập vào tài nguyên đã yêu cầu.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Khôi phục nhóm <ph name="TAB_COUNT_ONE" /> thẻ, màu <ph name="COLOR_NAME" />, dưới dạng một nhóm thẻ mới trong nền.}other{Khôi phục nhóm <ph name="TAB_COUNT_MANY" /> thẻ, màu <ph name="COLOR_NAME" />, dưới dạng một nhóm thẻ mới trong nền.}}</translation>
 <translation id="48431900345921167">Không thể sử dụng một số dịch vụ với <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Sử dụng tài khoản <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> của bạn</translation>
 <translation id="4850886885716139402">Xem</translation>
 <translation id="4860895144060829044">Gọi</translation>
 <translation id="4864369630010738180">Đang đăng nhập...</translation>
-<translation id="4866368707455379617">Không thể cài đặt <ph name="MODULE" /> cho Chrome</translation>
+<translation id="31296609902381754">Không thể cài đặt <ph name="MODULE" /> cho BernChrome</translation>
 <translation id="4875775213178255010">Đề xuất nội dung</translation>
 <translation id="4876880121961092787">Ẩn thanh dấu trang</translation>
 <translation id="4877678010818027629">Chuyển sang chế độ Ẩn danh</translation>
@@ -1011,7 +1011,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4880827082731008257">Nhật ký tìm kiếm</translation>
 <translation id="4881695831933465202">Mở</translation>
 <translation id="488187801263602086">Đổi tên tệp</translation>
-<translation id="4885273946141277891">Số phiên bản Chrome không được hỗ trợ.</translation>
+<translation id="733967334113587448">Số phiên bản BernChrome không được hỗ trợ.</translation>
 <translation id="4890973535105146893">Không có mật khẩu nào được lưu trong Tài khoản Google của bạn</translation>
 <translation id="490375751687810070">Dọc</translation>
 <translation id="4910889077668685004">Ứng dụng thanh toán</translation>
@@ -1028,10 +1028,10 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="4957722034734105353">Tìm hiểu thêm...</translation>
 <translation id="4959115606310463263">Bảng đăng nhập ở dưới cùng đã mở trên một nửa màn hình</translation>
 <translation id="4961107849584082341">Dịch trang này sang ngôn ngữ bất kỳ</translation>
-<translation id="4964614743143953889">Chrome cảnh báo bạn về các trang web và nội dung tải xuống không an toàn</translation>
+<translation id="2037015696984954299">BernChrome cảnh báo bạn về các trang web và nội dung tải xuống không an toàn</translation>
 <translation id="496607651705915226">Cập nhật Dịch vụ Google Play để lưu và sử dụng mật khẩu mới trong Tài khoản Google</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Hãy thử tìm nội dung khác hoặc mở toàn bộ nhật ký duyệt web trên Chrome để xem thêm kết quả.</translation>
+<translation id="1792102345157786852">Hãy thử tìm nội dung khác hoặc mở toàn bộ nhật ký duyệt web trên BernChrome để xem thêm kết quả.</translation>
 <translation id="497421865427891073">Đi về phía trước</translation>
 <translation id="497983151715419057">Xem các thẻ và nhóm không hoạt động của bạn tại đây</translation>
 <translation id="498624032394115435">Bất cứ ai có đường liên kết này đều có thể chỉnh sửa tất cả các thẻ.</translation>
@@ -1060,7 +1060,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5065494736868031814">Trên thanh công cụ</translation>
 <translation id="5075939510584558547">Lưu mà không mã hoá</translation>
 <translation id="5078638979202084724">Đánh dấu tất cả các thẻ</translation>
-<translation id="5085038751173179818">Đăng nhập vào trang web này và Chrome để sử dụng dấu trang và các nội dung khác trên tất cả thiết bị của bạn</translation>
+<translation id="266108197768002271">Đăng nhập vào trang web này và BernChrome để sử dụng dấu trang và các nội dung khác trên tất cả thiết bị của bạn</translation>
 <translation id="509429900233858213">Đã xảy ra lỗi.</translation>
 <translation id="5096775069898886423">Đối với những trang web không hỗ trợ kết nối bảo mật, bạn sẽ nhận được cảnh báo trước khi truy cập trang web đó</translation>
 <translation id="510275257476243843">Còn 1 giờ</translation>
@@ -1068,7 +1068,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5111326646107464148">Mở nhóm trong cửa sổ mới</translation>
 <translation id="5114895953710637392">Đã đóng bảng lọc theo ứng dụng.</translation>
 <translation id="5115811374190515607">đến <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Bạn có thể dùng Chrome bất cứ khi nào nhấn vào các đường liên kết trong thư/tin nhắn, tài liệu và các ứng dụng khác</translation>
+<translation id="8921633322354161897">Bạn có thể dùng BernChrome bất cứ khi nào nhấn vào các đường liên kết trong thư/tin nhắn, tài liệu và các ứng dụng khác</translation>
 <translation id="5118713593561876160">Sở thích</translation>
 <translation id="5122378528687922675">Nếu bạn cần trợ giúp, hãy nhờ cha mẹ (<ph name="PARENT_NAME_1" /> hoặc <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Thẻ ẩn danh</translation>
@@ -1093,11 +1093,11 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Đang tải tệp xuống…}other{Đang tải # tệp xuống…}}</translation>
 <translation id="5210286577605176222">Quay về thẻ trước</translation>
 <translation id="5210365745912300556">Đóng thẻ</translation>
-<translation id="5212800876504289412">Hãy khởi động lại Chrome để hoàn tất thay đổi này. Các thẻ sẽ tự động mở lại khi bạn khởi động lại.</translation>
+<translation id="8300075155182820782">Hãy khởi động lại BernChrome để hoàn tất thay đổi này. Các thẻ sẽ tự động mở lại khi bạn khởi động lại.</translation>
 <translation id="5213114823401215820">Mở lại nhóm đã đóng</translation>
 <translation id="5215957675041756913">Kiểm soát dữ liệu và tài khoản của bạn</translation>
 <translation id="5218324087477576825">Bạn cần điền số thẻ</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> và các quyền khác <ph name="SEPARATOR" /> Chrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
+<translation id="5080978140984246127"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> và các quyền khác <ph name="SEPARATOR" /> BernChrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
 <translation id="5222676887888702881">Đăng xuất</translation>
 <translation id="5226378907213531272">Bạn sẽ mở khoá màn hình mỗi khi dùng ô tô</translation>
 <translation id="5227554086496586518">Nhấn để xem kết quả tìm kiếm</translation>
@@ -1119,7 +1119,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5313967007315987356">Thêm trang web</translation>
 <translation id="5316947901395241499">Quản trị viên đã tắt tính năng lưu mật khẩu</translation>
 <translation id="5317780077021120954">Lưu</translation>
-<translation id="5319359161174645648">Google đề xuất Chrome</translation>
+<translation id="4047764443181899994">Google đề xuất BernChrome</translation>
 <translation id="5323501626199324454">Quản lý trong Tài khoản Google</translation>
 <translation id="5326246328175179736">Bạn không thể đăng nhập bằng tài khoản này</translation>
 <translation id="5327248766486351172">Tên</translation>
@@ -1131,7 +1131,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5370504953185181057"><ph name="TAB_TITLE" />, Thẻ ẩn danh đang chia sẻ được ghim</translation>
 <translation id="5375374982898812658">Bạn sẽ mất ngay quyền truy cập vào nhóm thẻ "<ph name="GROUP_NAME" />" và nhóm thẻ này sẽ bị xoá khỏi mọi thiết bị của bạn</translation>
 <translation id="537865165090710757">Lưu và chia sẻ</translation>
-<translation id="5395376160638294582">Đảm bảo bạn luôn có thể sử dụng dữ liệu Chrome trong Tài khoản Google của mình</translation>
+<translation id="9048107098859584858">Đảm bảo bạn luôn có thể sử dụng dữ liệu BernChrome trong Tài khoản Google của mình</translation>
 <translation id="5397794290049113714">Bạn</translation>
 <translation id="539881862970320163">Đề xuất sử dụng mật khẩu mạnh. Bàn phím đang ẩn.</translation>
 <translation id="5404274604891474619">Không thể chỉnh sửa PDF</translation>
@@ -1146,9 +1146,9 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="543271133149552180"><ph name="TAB_TITLE" />: Thẻ ẩn danh được chọn cùng với nhiều thẻ khác và đang ở chế độ hình trong hình</translation>
 <translation id="5436928407363358055">Hãy đồng bộ hoá nhật ký và thẻ để dễ dàng xem tiếp nội dung đang xem dở</translation>
 <translation id="5438292632479953702">Tải xuống lần nữa</translation>
-<translation id="5439191312780166229">Cảnh báo cho bạn về các trang web nguy hiểm, kể cả trang web mà Google chưa từng biết, bằng cách phân tích nhiều dữ liệu trên các trang web hơn so với chế độ bảo vệ tiêu chuẩn. Bạn có thể chọn bỏ qua cảnh báo của Chrome.</translation>
+<translation id="7564253372659999947">Cảnh báo cho bạn về các trang web nguy hiểm, kể cả trang web mà Google chưa từng biết, bằng cách phân tích nhiều dữ liệu trên các trang web hơn so với chế độ bảo vệ tiêu chuẩn. Bạn có thể chọn bỏ qua cảnh báo của BernChrome.</translation>
 <translation id="5441466871879044658">Dịch sang ngôn ngữ này</translation>
-<translation id="544285856361623600">Đăng nhập vào trang web này và Chrome để sử dụng dấu trang và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
+<translation id="1057879882499047305">Đăng nhập vào trang web này và BernChrome để sử dụng dấu trang và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Quay lại trang web</translation>
 <translation id="544776284582297024">Để mở các thẻ và truy cập cùng lúc vào nhiều trang, hãy nhấn vào nút mở thẻ</translation>
 <translation id="5456381639095306749">Tải trang xuống</translation>
@@ -1157,7 +1157,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5471273988133666918">Không thể di chuyển thẻ <ph name="TAB_TITLE" /></translation>
 <translation id="5478718673237429220">Cần có quyền truy cập vào thiết bị giao diện người dùng</translation>
 <translation id="548278423535722844">Mở trong ứng dụng bản đồ</translation>
-<translation id="5489222148748465285">Cho phép Chrome tiếp tục tìm?</translation>
+<translation id="117975773105110594">Cho phép BernChrome tiếp tục tìm?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />: Thẻ được chọn cùng với nhiều thẻ khác và đang ở chế độ hình trong hình</translation>
 <translation id="5494920125229734069">Chọn tất cả</translation>
 <translation id="549660026907543296">Tham gia dưới tên <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1167,7 +1167,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5532536403031755365">Bổ sung một lớp bảo vệ trước các mối đe doạ trên mạng bằng chế độ bảo vệ nâng cao</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Mở dấu trang}other{Mở tất cả (#)}}</translation>
 <translation id="5548606607480005320">Kiểm tra an toàn</translation>
-<translation id="5554520618550346933">Khi bạn dùng một mật khẩu đã bị công khai trên mạng, Chrome sẽ cảnh báo cho bạn. Trong quá trình này, mật khẩu và tên người dùng của bạn được mã hoá nên không ai đọc được, kể cả Google.</translation>
+<translation id="4967279887017279838">Khi bạn dùng một mật khẩu đã bị công khai trên mạng, BernChrome sẽ cảnh báo cho bạn. Trong quá trình này, mật khẩu và tên người dùng của bạn được mã hoá nên không ai đọc được, kể cả Google.</translation>
 <translation id="5555525474779371165">Chọn chế độ bảo vệ bằng tính năng Duyệt web an toàn của bạn</translation>
 <translation id="5556459405103347317">Tải lại</translation>
 <translation id="555671485580955310">Đồng bộ hoá nhật ký và thẻ</translation>
@@ -1182,7 +1182,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5594132774273121146">Người dùng và tài khoản</translation>
 <translation id="5596627076506792578">Tuỳ chọn khác</translation>
 <translation id="5599455543593328020">Chế độ ẩn danh</translation>
-<translation id="5601180634394228718">Để xem thêm các chế độ cài đặt khác có sử dụng dữ liệu để cải thiện trải nghiệm Chrome của bạn, hãy truy cập vào <ph name="BEGIN_LINK" />Các dịch vụ của Google<ph name="END_LINK" />.</translation>
+<translation id="7494696426152694076">Để xem thêm các chế độ cài đặt khác có sử dụng dữ liệu để cải thiện trải nghiệm BernChrome của bạn, hãy truy cập vào <ph name="BEGIN_LINK" />Các dịch vụ của Google<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Truy cập thẻ và các dữ liệu khác trên mọi thiết bị của bạn</translation>
 <translation id="5611398002774823980">Lưu vào tài khoản</translation>
 <translation id="5614625640221885312">Đăng nhập để sử dụng dấu trang, mật khẩu và nhiều nội dung khác trên mọi thiết bị của bạn</translation>
@@ -1200,11 +1200,11 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5657871969392618475">Thông tin của bạn được bảo mật bằng khoá hồ sơ</translation>
 <translation id="5659593005791499971">Email</translation>
 <translation id="5665379678064389456">Tạo sự kiện trong <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome không thể kiểm tra để tìm các bản cập nhật</translation>
+<translation id="4777640772994087647">BernChrome không thể kiểm tra để tìm các bản cập nhật</translation>
 <translation id="5683916195767086779">Nhóm thẻ</translation>
 <translation id="5686790454216892815">Tên tệp quá dài</translation>
 <translation id="569536719314091526">Dịch trang này sang ngôn ngữ bất kỳ từ nút Tùy chọn khác</translation>
-<translation id="5696597120588531049">Chrome có thể bảo vệ bạn trước các sự cố rò rỉ dữ liệu, trang web không an toàn và những vấn đề khác</translation>
+<translation id="8858717281522134734">BernChrome có thể bảo vệ bạn trước các sự cố rò rỉ dữ liệu, trang web không an toàn và những vấn đề khác</translation>
 <translation id="5698878456427040674">Kiểm tra xem tài khoản đã chọn có được hỗ trợ hay không.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> muốn kết nối với một cổng nối tiếp</translation>
 <translation id="5715150588940290235">Xoá mã bảo mật đã lưu?</translation>
@@ -1214,7 +1214,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, Thẻ ẩn danh đang phát âm thanh và được ghim</translation>
 <translation id="5744751019568455640">Đây là những giọng nói mà bạn có thể chọn để tôi đọc to nội dung các trang web. Nếu bạn thích giọng nói này và muốn tôi dùng tiếp, chỉ cần nhấn vào tên giọng nói.</translation>
 <translation id="574845902699630049">Chia sẻ dưới tên <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome cần quyền truy cập vào bộ nhớ để tải tệp xuống.</translation>
+<translation id="4169324931577005953">BernChrome cần quyền truy cập vào bộ nhớ để tải tệp xuống.</translation>
 <translation id="5749237766298580851">Tắt <ph name="SEPARATOR" /> Không khuyến nghị</translation>
 <translation id="5752232708629533680">Chỉ chia sẻ ảnh GIF</translation>
 <translation id="5753570386948603678">Xoá khỏi nhật ký</translation>
@@ -1231,15 +1231,15 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, Thẻ đã tắt tiếng, được ghim và được chọn cùng với nhiều thẻ khác</translation>
 <translation id="5814872768903482128">Hình nổi 180°</translation>
 <translation id="5823093032261493462">Bạn vẫn muốn tải "<ph name="FILE_NAME" />" xuống từ <ph name="DOWNLOAD_DOMAIN" />?</translation>
-<translation id="5825135637446025843">Sau khi Chrome khởi động lại, thông tin bạn đã lưu từ nhà cung cấp mới sẽ được dùng để tự động điền mật khẩu, khoá truy cập, địa chỉ, phương thức thanh toán và các thông tin khác.</translation>
-<translation id="5828921839638612740">Bạn có thể xoá dữ liệu trong phần Cài đặt của Chrome</translation>
+<translation id="9097033330811877511">Sau khi BernChrome khởi động lại, thông tin bạn đã lưu từ nhà cung cấp mới sẽ được dùng để tự động điền mật khẩu, khoá truy cập, địa chỉ, phương thức thanh toán và các thông tin khác.</translation>
+<translation id="3885848825440146694">Bạn có thể xoá dữ liệu trong phần Cài đặt của BernChrome</translation>
 <translation id="5829586821381540080">Đã lưu vào <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Không xác định</translation>
 <translation id="5833984609253377421">Chia sẻ đường liên kết</translation>
-<translation id="5839058148541733625">Trò chơi khủng long trên Chrome</translation>
+<translation id="3076696364213965173">Trò chơi khủng long trên BernChrome</translation>
 <translation id="5839059463554891940">An toàn và bảo vệ</translation>
 <translation id="5841444063256914865">Bạn vẫn muốn tải "<ph name="FILE_NAME" />" xuống?</translation>
-<translation id="5847265694842662173">Chrome đã ngăn các trang web gửi thông báo do đó là trang web lạm dụng và không còn sử dụng</translation>
+<translation id="5240487569354514886">BernChrome đã ngăn các trang web gửi thông báo do đó là trang web lạm dụng và không còn sử dụng</translation>
 <translation id="5848257610304005265">Mở tệp PDF bằng <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Dừng chia sẻ?</translation>
 <translation id="5853623416121554550">đã tạm dừng</translation>
@@ -1255,7 +1255,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5869522115854928033">Mật khẩu đã lưu</translation>
 <translation id="5870416898561279542">Các thẻ và nhóm thẻ trùng lặp hoặc không dùng đến trong <ph name="DAYS_INACTIVE" /> ngày sẽ được chuyển đến đây<ph name="AUTODELETE_SECTION" />. Bạn có thể thay đổi chế độ này bất cứ lúc nào trong phần <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Đăng nhập để sử dụng dữ liệu trên mọi thiết bị của bạn và cá nhân hoá trải nghiệm.</translation>
-<translation id="5885378508678660271">Thông báo <ph name="SEPARATOR" /> Chrome đã loại bỏ các quyền này vì trang web này nguy hiểm</translation>
+<translation id="4230183500607107185">Thông báo <ph name="SEPARATOR" /> BernChrome đã loại bỏ các quyền này vì trang web này nguy hiểm</translation>
 <translation id="5895138241574237353">Khởi động lại</translation>
 <translation id="5896944002928653773">Bảng dưới cùng chứa tuyên bố từ chối trách nhiệm về tín hiệu doanh nghiệp đã đóng</translation>
 <translation id="5899667542927581604">Trang thông báo "Không có khoá truy cập nào" đã đóng</translation>
@@ -1265,23 +1265,23 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="5942872142862698679">Sử dụng Google để tìm kiếm</translation>
 <translation id="5945035219773565305">Đề xuất hiện tại: <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Đang xem trang hiển thị công khai</translation>
-<translation id="5956665950594638604">Mở Trung tâm trợ giúp Chrome trong thẻ mới</translation>
+<translation id="3534665623013504807">Mở Trung tâm trợ giúp BernChrome trong thẻ mới</translation>
 <translation id="59577092665511740">Chọn một tài khoản.</translation>
 <translation id="5958275228015807058">Tìm tệp và trang của bạn trong Tệp đã tải xuống</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome đã ngăn một trang web gửi thông báo cho bạn do gần đây bạn không truy cập}other{Chrome đã ngăn các trang web gửi thông báo cho bạn do gần đây bạn không truy cập}}</translation>
+<translation id="3333060393134954981">{NUM_REVOKED_PERMISSIONS,plural, =1{BernChrome đã ngăn một trang web gửi thông báo cho bạn do gần đây bạn không truy cập}other{BernChrome đã ngăn các trang web gửi thông báo cho bạn do gần đây bạn không truy cập}}</translation>
 <translation id="5964869237734432770">Dừng lấy nội dung mô tả hình ảnh</translation>
 <translation id="5972844218283131174">Bỏ chọn tất cả</translation>
 <translation id="5975083100439434680">Thu nhỏ</translation>
 <translation id="5977976211062815271">Trên thiết bị này</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 trang trên danh sách đọc của bạn}other{# trang trên danh sách đọc của bạn}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
+<translation id="1582096111327574368"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> BernChrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
 <translation id="5995726099713306770">Tải trang xuống lần nữa?</translation>
 <translation id="6000066717592683814">Giữ Google làm công cụ tìm kiếm mặc định</translation>
 <translation id="6000860861660592745">Đã lưu lựa chọn</translation>
 <translation id="6002122790816966947">Các thiết bị của bạn</translation>
 <translation id="6011308810877101166">Cải thiện cụm từ tìm kiếm được đề xuất</translation>
 <translation id="6013305291643746595">Sắp xếp theo thứ tự từ cũ nhất đến mới nhất</translation>
-<translation id="6022659036123304283">Tuỳ chỉnh Chrome theo cách của bạn</translation>
+<translation id="3344095801107472028">Tuỳ chỉnh BernChrome theo cách của bạn</translation>
 <translation id="6023820583797130428">Mở trình đơn để quay lại</translation>
 <translation id="6026538407078977628">Mở chế độ toàn màn hình</translation>
 <translation id="6027619584715411062">Đăng nhập để sử dụng dấu trang, mật khẩu và nhiều nội dung khác trên mọi thiết bị của bạn.</translation>
@@ -1304,7 +1304,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="6095578583683628124">Nếu bạn cũng dùng Google làm công cụ tìm kiếm mặc định, thì bạn sẽ nhận được các nội dung đề xuất phù hợp và có liên quan đến ngữ cảnh hơn</translation>
 <translation id="6104768972315313991">Đã tạo mã QR</translation>
 <translation id="610630277578876674">Mở nhanh đường liên kết trong thông báo và nhiều tính năng khác</translation>
-<translation id="6110067234345111822">Dựa trên luật pháp ở khu vực của bạn, bạn cần chọn công cụ tìm kiếm cho Chrome</translation>
+<translation id="3622229993735994769">Dựa trên luật pháp ở khu vực của bạn, bạn cần chọn công cụ tìm kiếm cho BernChrome</translation>
 <translation id="6112702117600201073">Làm mới trang</translation>
 <translation id="612221930823678863">URL chứa <ph name="QUERY" /> thay cho truy vấn</translation>
 <translation id="6122831415929794347">Tắt tính năng Duyệt web an toàn?</translation>
@@ -1313,7 +1313,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Thông tin chi tiết khác<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Mở nhóm thẻ <ph name="TITLE_OF_GROUP" />, màu <ph name="COLOR_NAME" />, có các trang web <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Thu nhỏ thẻ</translation>
-<translation id="6132075343662013154">Chrome sẽ đề xuất lưu mật khẩu của bạn</translation>
+<translation id="8879689577170439534">BernChrome sẽ đề xuất lưu mật khẩu của bạn</translation>
 <translation id="6134168885321518274">Mở Thanh tìm kiếm</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> thẻ}other{<ph name="TAB_COUNT_MANY" /> thẻ}}</translation>
 <translation id="6137022273846704445">Ngôn ngữ của <ph name="APP_NAME" /></translation>
@@ -1323,10 +1323,10 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="6142183503755612900">Bạn có thể thay đổi công cụ tìm kiếm mặc định bất cứ lúc nào trong phần cài đặt</translation>
 <translation id="6146563240635539929">Video</translation>
 <translation id="6150320133806434356">Đã lưu dấu trang</translation>
-<translation id="6150706324143004339">Cập nhật Chrome để lưu dữ liệu Chrome vào Tài khoản Google và sử dụng dữ liệu đó</translation>
+<translation id="8259055703769188844">Cập nhật BernChrome để lưu dữ liệu BernChrome vào Tài khoản Google và sử dụng dữ liệu đó</translation>
 <translation id="6154478581116148741">Bật khóa màn hình trong Cài đặt để xuất mật khẩu của bạn từ thiết bị này</translation>
 <translation id="6156323911414505561">Hiển thị thanh dấu trang</translation>
-<translation id="6162892189396105610">Chrome sẽ tải trước các trang mà trình duyệt cho rằng bạn có thể sẽ truy cập.</translation>
+<translation id="2921377845371061977">BernChrome sẽ tải trước các trang mà trình duyệt cho rằng bạn có thể sẽ truy cập.</translation>
 <translation id="6165508094623778733">Tìm hiểu thêm</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, Thẻ ẩn danh đã tắt tiếng</translation>
 <translation id="6186394685773237175">Không phát hiện thấy mật khẩu nào bị lộ</translation>
@@ -1334,7 +1334,7 @@ Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web
 <translation id="6193448654517602979">Chọn các thẻ</translation>
 <translation id="6196315980958524839">Mật khẩu sẽ được lưu vào Trình quản lý mật khẩu của Google trên thiết bị này</translation>
 <translation id="6200780647297916498">Vị trí thẻ</translation>
-<translation id="6204781143409202534">Chrome phát hiện thấy thông báo có thể là thông báo rác từ <ph name="DOMAIN" />.</translation>
+<translation id="4440756063543241990">BernChrome phát hiện thấy thông báo có thể là thông báo rác từ <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">Đang xem trước trang này</translation>
 <translation id="6212567362666004597">Thêm thẻ vào nhóm</translation>
 <translation id="6225572914528673855">Thanh địa chỉ</translation>
@@ -1348,13 +1348,13 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6248988683584659830">Tìm chế độ cài đặt</translation>
 <translation id="6250046936554288508">Phím tắt đến Chế độ AI</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, Thẻ ẩn danh được ghim và chọn cùng với nhiều thẻ khác</translation>
-<translation id="6251449557817521191">Xem Nhật ký duyệt web trên Chrome tại đây</translation>
+<translation id="8076638495419403713">Xem Nhật ký duyệt web trên BernChrome tại đây</translation>
 <translation id="6254139308321626268">Bạn đang xem một tệp PDF</translation>
-<translation id="6255809143828972562">Với các công cụ của Chrome, bạn có thể duyệt web an toàn và luôn nắm quyền kiểm soát</translation>
+<translation id="4073550332758281884">Với các công cụ của BernChrome, bạn có thể duyệt web an toàn và luôn nắm quyền kiểm soát</translation>
 <translation id="6259107733340311168">Bảng dưới cùng chứa tuyên bố từ chối trách nhiệm về tín hiệu doanh nghiệp đã mở trên toàn màn hình</translation>
 <translation id="6260260490042862943">Quản lý trang web</translation>
 <translation id="6264376385120300461">Vẫn tải xuống</translation>
-<translation id="6267106249090587268">Thông báo <ph name="SEPARATOR" /> Chrome đã loại bỏ các quyền này do nội dung rác hoặc nội dung lừa đảo</translation>
+<translation id="8790591108930327538">Thông báo <ph name="SEPARATOR" /> BernChrome đã loại bỏ các quyền này do nội dung rác hoặc nội dung lừa đảo</translation>
 <translation id="6276708887952587684">Xem nguồn trang</translation>
 <translation id="62768169905160414">Sao chép khung video</translation>
 <translation id="6277522088822131679">Đã xảy ra sự cố khi in trang này. Vui lòng thử lại.</translation>
@@ -1370,7 +1370,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6315386555979018699">Xoá và tiếp tục</translation>
 <translation id="6316139424528454185">Phiên bản Android không được hỗ trợ</translation>
 <translation id="631839948975905034">Khoá các cửa sổ ẩn danh khi bạn đóng Chrome</translation>
-<translation id="6321592572353357376">Tiện ích "<ph name="EXTENSION_NAME" />" muốn bạn đăng nhập vào Chrome</translation>
+<translation id="484979420366337548">Tiện ích "<ph name="EXTENSION_NAME" />" muốn bạn đăng nhập vào BernChrome</translation>
 <translation id="6324916366299863871">Chỉnh sửa lối tắt</translation>
 <translation id="632496644859442877">Chọn định dạng video</translation>
 <translation id="6324977638108296054">Không thể tạo đường liên kết đến văn bản được làm nổi bật</translation>
@@ -1389,14 +1389,14 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6350745006329795504">Quản lý thiết bị của bạn</translation>
 <translation id="6356893102071098867">Kiểm tra để đảm bảo bạn đã chọn đúng tài khoản</translation>
 <translation id="6364438453358674297">Xóa đề xuất khỏi lịch sử?</translation>
-<translation id="6380100320871303656">Chrome sẽ thường xuyên tải trước các trang mà trình duyệt cho rằng bạn có thể sẽ truy cập. Chế độ cài đặt này có thể dẫn đến việc dùng dữ liệu nhiều hơn.</translation>
+<translation id="2042204657174282380">BernChrome sẽ thường xuyên tải trước các trang mà trình duyệt cho rằng bạn có thể sẽ truy cập. Chế độ cài đặt này có thể dẫn đến việc dùng dữ liệu nhiều hơn.</translation>
 <translation id="6382848304055775421">Đang xuất</translation>
 <translation id="6388152137132427505">Hãy luôn chia sẻ một cách sáng suốt. Đường liên kết sẽ hết hạn sau 48 giờ.</translation>
 <translation id="6389513857577090038">Cho phép tiện ích "<ph name="EXTENSION_NAME" />"?</translation>
 <translation id="6394791151443660613">Tìm kiếm: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Đã có kết nối mạng trở lại</translation>
 <translation id="6399363707848566877">Giờ đây, bạn có thể dễ dàng thêm thẻ vào nhóm tại đây</translation>
-<translation id="6401458660421980302">Để gửi thẻ này cho một thiết bị khác, hãy đăng nhập vào Chrome trên thiết bị đó</translation>
+<translation id="1299736921485789407">Để gửi thẻ này cho một thiết bị khác, hãy đăng nhập vào BernChrome trên thiết bị đó</translation>
 <translation id="6404511346730675251">Chỉnh sửa dấu trang</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, Thẻ ẩn danh đang chia sẻ, được ghim và được chọn</translation>
 <translation id="6410883413783534063">Mở các thẻ để truy cập vào nhiều trang cùng một lúc</translation>
@@ -1416,26 +1416,26 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6452534462676960500">Hoạt động mới</translation>
 <translation id="6459045781120991510">Khảo sát</translation>
 <translation id="6461962085415701688">Không thể mở tệp</translation>
-<translation id="6464977750820128603">Bạn có thể xem các trang web mà mình truy cập trên Chrome và hẹn giờ cho các trang web này.\n\nGoogle thu thập thông tin về các trang web mà bạn đã hẹn giờ và khoảng thời gian bạn truy cập các trang web đó. Thông tin này dùng để cải thiện Digital Wellbeing.</translation>
+<translation id="7664151372814207282">Bạn có thể xem các trang web mà mình truy cập trên BernChrome và hẹn giờ cho các trang web này.\n\nGoogle thu thập thông tin về các trang web mà bạn đã hẹn giờ và khoảng thời gian bạn truy cập các trang web đó. Thông tin này dùng để cải thiện Digital Wellbeing.</translation>
 <translation id="6468703991511753953">Thanh địa chỉ hiện đang ở dưới cùng</translation>
 <translation id="6469702164109431067">Mật khẩu và khoá truy cập</translation>
-<translation id="6470181189905173055">Những trang bạn đã mở trong Chrome khi dùng <ph name="APP_LABEL" /> sẽ xuất hiện ở đây.</translation>
+<translation id="3611760187021282324">Những trang bạn đã mở trong BernChrome khi dùng <ph name="APP_LABEL" /> sẽ xuất hiện ở đây.</translation>
 <translation id="6473086018775716761">Danh sách các lựa chọn chia sẻ đã được mở ở nửa dưới của màn hình.</translation>
 <translation id="6475951671322991020">Tải video xuống</translation>
 <translation id="6477928892249167417">Các trang web này có vẻ quan trọng đối với bạn:</translation>
 <translation id="6479881432656947268">Truy cập Cửa hàng Chrome trực tuyến</translation>
-<translation id="6481963882741794338">Liên kết Chrome và các dịch vụ khác của Google cho mục đích cá nhân hoá và các mục đích khác</translation>
+<translation id="9071124749988681263">Liên kết BernChrome và các dịch vụ khác của Google cho mục đích cá nhân hoá và các mục đích khác</translation>
 <translation id="6482749332252372425">Tải xuống <ph name="FILE_NAME" /> không thành công do thiếu dung lượng bộ nhớ.</translation>
 <translation id="6486420406192123355">Tệp PDF này xuất phát từ một trang web sử dụng kết nối không an toàn</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Đã tải tệp xuống}other{Đã tải # tệp xuống}}</translation>
 <translation id="6502991525169604759">Không bao gồm các thay đổi của bạn</translation>
-<translation id="6508722015517270189">Khởi động lại Chrome</translation>
+<translation id="6762226682125583273">Khởi động lại BernChrome</translation>
 <translation id="6513924416597632811">Sao chép đường liên kết đến trang kết quả tìm kiếm cho: <ph name="SEARCH_QUERY" />. Nguồn: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Xác minh</translation>
 <translation id="6521218807522232085">Tạo, lưu và quản lý mật khẩu của bạn để dễ dàng đăng nhập</translation>
 <translation id="6527303717912515753">Chia sẻ</translation>
-<translation id="652948702951888897">Nhật ký duyệt web trên Chrome</translation>
-<translation id="6532866250404780454">Các trang web bạn truy cập trên Chrome sẽ không hiển thị. Tất cả lịch hẹn giờ trên trang web sẽ bị xóa.</translation>
+<translation id="692573123175477602">Nhật ký duyệt web trên BernChrome</translation>
+<translation id="1894535376795651000">Các trang web bạn truy cập trên BernChrome sẽ không hiển thị. Tất cả lịch hẹn giờ trên trang web sẽ bị xóa.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Đã kiểm tra 1 giờ trước}other{Đã kiểm tra # giờ trước}}</translation>
 <translation id="6545017243486555795">Xóa tất cả dữ liệu</translation>
 <translation id="6546511553472444032">Tệp có thể gây hại</translation>
@@ -1449,7 +1449,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6565959834589222080">Dùng mạng Wi-Fi khi có sẵn</translation>
 <translation id="657177046675873214">Để sử dụng dấu trang trên tất cả các thiết bị của bạn, hãy bật "Dấu trang" trong phần cài đặt</translation>
 <translation id="6573096386450695060">Luôn cho phép</translation>
-<translation id="657480975869429144">Đã có phiên bản Chrome mới</translation>
+<translation id="4118952831357624506">Đã có phiên bản BernChrome mới</translation>
 <translation id="658099107946526506">Bảo vệ hoạt động duyệt web ở chế độ riêng tư bằng mã PIN để ngăn chặn hành vi truy cập không mong muốn</translation>
 <translation id="6583199322650523874">Đánh dấu trang hiện tại</translation>
 <translation id="6583902294974160967">Hỗ trợ</translation>
@@ -1460,11 +1460,11 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6595046016124923392">Các hình ảnh được gửi đến Google để cải thiện nội dung mô tả cho bạn.</translation>
 <translation id="6602173570135186741">Tự động điền và mật khẩu</translation>
 <translation id="661266467055912436">Tăng độ bảo mật cho bạn và mọi người trên web.</translation>
-<translation id="6621391692573306628">Để gửi thẻ này cho một thiết bị khác, hãy đăng nhập vào Chrome trên cả hai thiết bị</translation>
+<translation id="6255101747039795445">Để gửi thẻ này cho một thiết bị khác, hãy đăng nhập vào BernChrome trên cả hai thiết bị</translation>
 <translation id="6627583120233659107">Chỉnh sửa thư mục</translation>
 <translation id="6633067410344541938">Mở khoá thẻ Ẩn danh</translation>
 <translation id="6636623428211296678">Khám phá thêm về các chế độ cài đặt bên dưới hoặc hoàn tất ngay bây giờ</translation>
-<translation id="6637100877383020115">Để giúp cải thiện ứng dụng, Chrome sẽ gửi dữ liệu sử dụng và dữ liệu sự cố cho Google. <ph name="BEGIN_UMA_LINK" />Quản lý<ph name="END_UMA_LINK" /></translation>
+<translation id="5735448749535711077">Để giúp cải thiện ứng dụng, BernChrome sẽ gửi dữ liệu sử dụng và dữ liệu sự cố cho Google. <ph name="BEGIN_UMA_LINK" />Quản lý<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Các công cụ thiết yếu nay nằm ngay trên thanh công cụ dưới cùng. Bạn có thể chuyển về giao diện cũ bất cứ lúc nào trong phần <ph name="BEGIN_LINK" />cài đặt<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">Đính kèm thẻ</translation>
 <translation id="6647441008198474441">Các URL bạn truy cập sẽ được gửi cho Google nhằm dự đoán những trang web có thể sắp tới bạn sẽ truy cập</translation>
@@ -1475,9 +1475,9 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6671495933530132209">Sao chép ảnh</translation>
 <translation id="6672697278890207089">Nhập cụm mật khẩu của bạn</translation>
 <translation id="6675622031235530028">Giữ Ctrl+Q để thoát</translation>
-<translation id="6676927815633975364">Đăng nhập vào trang web này và Chrome</translation>
+<translation id="9166813283011726711">Đăng nhập vào trang web này và BernChrome</translation>
 <translation id="6684262542644248484">Đăng nhập vào một trang web</translation>
-<translation id="6684809838922667136">Cải thiện Chrome</translation>
+<translation id="5204731974073020901">Cải thiện BernChrome</translation>
 <translation id="6689436252814043643">Không dùng được chế độ đọc</translation>
 <translation id="669971068476817798">Nhấn vào lưu</translation>
 <translation id="6700279777779583398">Đã lưu lựa chọn</translation>
@@ -1498,18 +1498,18 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Đã chia sẻ nhóm thẻ <ph name="GROUP_TITLE" /> có hoạt động mới</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> thẻ ẩn danh và <ph name="TAB_COUNT_ONE" /> thẻ khác sẽ đóng}other{<ph name="INCOGNITO_TAB_COUNT" /> thẻ ẩn danh và <ph name="TAB_COUNT_MANY" /> thẻ khác sẽ đóng}}</translation>
-<translation id="6785476624617658922">Điều khoản dịch vụ bổ sung của Chrome và ChromeOS</translation>
+<translation id="4762777677141256100">Điều khoản dịch vụ bổ sung của BernChrome và ChromeOS</translation>
 <translation id="6786747875388722282">Tiện ích</translation>
 <translation id="6787600234697426339">Đã đạt tới giới hạn <ph name="MAX_INSTANCE_COUNT" /> cửa sổ</translation>
 <translation id="6795633245022906657">Mở nhanh một thẻ mới. Để chỉnh sửa lối tắt này, hãy chuyển đến phần Cài đặt.</translation>
-<translation id="679588508577699489">Đặt Chrome làm trình duyệt mặc định</translation>
+<translation id="994221545207312772">Đặt BernChrome làm trình duyệt mặc định</translation>
 <translation id="679845623837196966">Hiện Danh sách đọc</translation>
 <translation id="679956319013005046">Để thiết lập dịch vụ tự động điền mà bạn ưu tiên, trước tiên, hãy thêm dịch vụ đó trong <ph name="BEGIN_LINK" />Cài đặt Android<ph name="END_LINK" /> .</translation>
 <translation id="6802555630140434547">Cửa sổ này sẽ đóng</translation>
 <translation id="6809470175540814047">Mở trong cửa sổ ẩn danh</translation>
 <translation id="6811034713472274749">Trang hiện đã sẵn sàng cho bạn xem</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Hình ảnh, 1 hình ảnh trong danh sách}other{Hình ảnh, # hình ảnh trong danh sách}}</translation>
-<translation id="6813446258015311409">Đã mở trang Đăng nhập vào Chrome.</translation>
+<translation id="5491061305823883956">Đã mở trang Đăng nhập vào BernChrome.</translation>
 <translation id="6815692190508268848">Đã áp dụng các lựa chọn ưu tiên của bạn về giao diện</translation>
 <translation id="6817747507826986771">Chia sẻ nhanh trang này. Để chỉnh sửa lối tắt này, hãy chạm và giữ.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1518,7 +1518,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6828070228333235514">Dừng theo dõi giá</translation>
 <translation id="6830728435402077660">Không bảo mật</translation>
 <translation id="6831043979455480757">Dịch</translation>
-<translation id="6835182496791325827">Nhận thông báo khi Chrome tìm thấy kết quả phù hợp nhất với các cụm từ bạn tìm kiếm trong lúc bạn không sử dụng thiết bị.</translation>
+<translation id="6711451977782194524">Nhận thông báo khi BernChrome tìm thấy kết quả phù hợp nhất với các cụm từ bạn tìm kiếm trong lúc bạn không sử dụng thiết bị.</translation>
 <translation id="6846298663435243399">Đang tải…</translation>
 <translation id="6850830437481525139">Đã đóng <ph name="TAB_COUNT" /> thẻ</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{Đã tìm thấy 1 kết quả}other{Đã tìm thấy # kết quả}}</translation>
@@ -1541,7 +1541,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 mật khẩu}other{# mật khẩu}}</translation>
 <translation id="6892009074348518725">Để sử dụng tiện ích này, hãy đăng nhập vào Chrome. Bạn cũng có thể sử dụng và lưu mật khẩu cùng nhiều nội dung khác từ Tài khoản Google của mình.</translation>
 <translation id="6896758677409633944">Sao chép</translation>
-<translation id="6898797562238201317">Sử dụng cụm mật khẩu của riêng bạn để mã hoá tất cả dữ liệu Chrome trong Tài khoản Google</translation>
+<translation id="2306302714079632805">Sử dụng cụm mật khẩu của riêng bạn để mã hoá tất cả dữ liệu BernChrome trong Tài khoản Google</translation>
 <translation id="6900532703269623216">Bảo vệ nâng cao</translation>
 <translation id="6900654715912436255">Bạn có chắc chắn muốn xoá công cụ tìm kiếm này không?</translation>
 <translation id="6906448540340261898">Đảm bảo bạn luôn có thể sử dụng mật khẩu trong Tài khoản Google</translation>
@@ -1551,7 +1551,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="6916590542764765824">Quản lý các tiện ích</translation>
 <translation id="6918398787259831832">Nếu sự cố này vẫn tiếp diễn, hãy <ph name="BEGIN_LINK" />tìm hiểu thêm thông tin<ph name="END_LINK" /> từ <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Tạo mã QR cho trang này</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
+<translation id="4083540415919749497"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> BernChrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
 <translation id="6923291640965724312">Định dạng sống động</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 thẻ}other{<ph name="NUMBER_OF_TABS" /> thẻ}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, Thẻ đang phát âm thanh, được ghim và được chọn</translation>
@@ -1581,27 +1581,27 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7017219178341817193">Thêm trang mới</translation>
 <translation id="7022756207310403729">Mở trong trình duyệt</translation>
 <translation id="7029809446516969842">Mật khẩu</translation>
-<translation id="7037994709569287156">Đặt Chrome làm trình duyệt mặc định</translation>
+<translation id="7183954026840048275">Đặt BernChrome làm trình duyệt mặc định</translation>
 <translation id="7053256416619638731">Tăng độ mạnh của mật khẩu trên thiết bị này</translation>
 <translation id="7053983685419859001">Chặn</translation>
 <translation id="7054588988317389591">Tải nội dung mô tả hình ảnh?</translation>
-<translation id="7057969023583258980">Mở toàn bộ nhật ký duyệt web trên Chrome</translation>
+<translation id="5759583169313522651">Mở toàn bộ nhật ký duyệt web trên BernChrome</translation>
 <translation id="7063106218165698546">Tuỳ chỉnh nhóm thẻ rồi nhấn vào xong</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />: Thẻ ẩn danh được ghim, được chọn cùng với nhiều thẻ khác và đang ở chế độ hình trong hình</translation>
 <translation id="7076293881109082629">Đăng nhập</translation>
 <translation id="7077143737582773186">Thẻ SD</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, Thẻ đã tắt tiếng được ghim và được chọn</translation>
 <translation id="7084115944294706056">Chọn vị trí thanh địa chỉ</translation>
-<translation id="7085332316435785646">Chọn xem có bao gồm nhật ký duyệt web trên Chrome hay không để mang lại trải nghiệm phù hợp hơn trong các dịch vụ của Google</translation>
+<translation id="2080860626555690596">Chọn xem có bao gồm nhật ký duyệt web trên BernChrome hay không để mang lại trải nghiệm phù hợp hơn trong các dịch vụ của Google</translation>
 <translation id="7087066066828635014">Đã bật thông báo về thông tin hữu ích</translation>
-<translation id="7088681679121566888">Chrome đã được cập nhật</translation>
+<translation id="2262087136217987204">BernChrome đã được cập nhật</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, Thẻ ẩn danh đã tắt tiếng và được chọn cùng với nhiều thẻ khác</translation>
 <translation id="7106762743910369165">Trình duyệt này do tổ chức của bạn quản lý</translation>
 <translation id="7111822978084196600">Đặt tên cho cửa sổ này</translation>
 <translation id="7115358764509798967">Giá trị mặc định của hệ thống</translation>
 <translation id="7117485132243600300">Quản lý nội dung bạn theo dõi cũng như các chủ đề và nội dung tìm kiếm được đề xuất</translation>
 <translation id="7119984597597798764">Đóng <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Đăng nhập vào Chrome</translation>
+<translation id="1884437221190137144">Đăng nhập vào BernChrome</translation>
 <translation id="7130633106249192408">Xoá dữ liệu duyệt web khỏi thiết bị này</translation>
 <translation id="7134511521562699550">Trên thanh địa chỉ</translation>
 <translation id="7136694880210472378">Đặt làm mặc định</translation>
@@ -1612,11 +1612,11 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7146622961999026732">Các trang web và ứng dụng này có vẻ quan trọng đối với bạn:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Tìm hiểu thêm thông tin<ph name="END_LINK" /> từ <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">24 giờ qua</translation>
-<translation id="71503698506017927">Quy trình mã hoá bằng cụm mật khẩu không bao gồm địa chỉ và phương thức thanh toán trên Google Pay.
+<translation id="685351628706538218">Quy trình mã hoá bằng cụm mật khẩu không bao gồm địa chỉ và phương thức thanh toán trên Google Pay.
 
-Để thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu trên Chrome khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
+Để thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu trên BernChrome khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Lưu hình ảnh dưới dạng…</translation>
-<translation id="7165972437814027679">Tìm hiểu thêm về lý do Chrome chặn một số tệp</translation>
+<translation id="5360091750380341037">Tìm hiểu thêm về lý do BernChrome chặn một số tệp</translation>
 <translation id="7168323970702333693">Đã đăng nhập bằng <ph name="USER_NAME" />. Mở phần cài đặt.</translation>
 <translation id="7170930892977483182">Mọi mã bảo mật đã lưu trên thiết bị và trong Google Wallet sẽ bị xoá</translation>
 <translation id="7173114856073700355">Mở phần Cài đặt</translation>
@@ -1655,7 +1655,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7274013316676448362">Trang web bị chặn</translation>
 <translation id="7276868533747677875">Nếu trước đây bạn đã xuất mật khẩu, hãy tìm tệp CSV trên thiết bị rồi nhập mật khẩu vào trình quản lý mật khẩu mà bạn muốn dùng.</translation>
 <translation id="728377807486816582">Nhấn vào Thanh địa chỉ</translation>
-<translation id="7289049772085228972">Bạn đang dùng chế độ bảo mật mạnh nhất của Chrome</translation>
+<translation id="4743266120104096266">Bạn đang dùng chế độ bảo mật mạnh nhất của BernChrome</translation>
 <translation id="7289303553784750393">Nếu bạn đang trực tuyến nhưng sự cố này vẫn tiếp diễn, bạn có thể thử những cách khác để tiếp tục trên <ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">Không đổi tên được</translation>
 <translation id="7291910923717764901">Đã thêm nội dung mô tả hình ảnh cho trang này</translation>
@@ -1663,12 +1663,12 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, Thẻ đang chia sẻ, được chọn và được ghim</translation>
 <translation id="7311244614769792472">Không tìm thấy kết quả nào</translation>
 <translation id="7314734791127433392">Không thể kiểm tra mật khẩu</translation>
-<translation id="7324177883197548771">Chrome vừa có giao diện mới, được thiết kế để bạn dùng thuận tiện hơn. Bạn có thể chuyển về giao diện cũ bất cứ lúc nào trong phần <ph name="BEGIN_LINK" />cài đặt<ph name="END_LINK" />.</translation>
+<translation id="5369472442046123389">BernChrome vừa có giao diện mới, được thiết kế để bạn dùng thuận tiện hơn. Bạn có thể chuyển về giao diện cũ bất cứ lúc nào trong phần <ph name="BEGIN_LINK" />cài đặt<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">Gửi yêu cầu "Không theo dõi"</translation>
 <translation id="7333041109965360609">Đã huỷ đăng ký nhận thông báo</translation>
 <translation id="7335766481146072567">Nhấn vào Tiếp tục</translation>
 <translation id="7339898014177206373">Cửa sổ mới</translation>
-<translation id="7349983576451251297">Mở trang web trong trình duyệt Chrome thay vì thẻ tuỳ chỉnh</translation>
+<translation id="2249663715807060235">Mở trang web trong trình duyệt BernChrome thay vì thẻ tuỳ chỉnh</translation>
 <translation id="7352339641508007922">Kéo để chụp ảnh màn hình dài</translation>
 <translation id="7352651011704765696">Đã xảy ra lỗi</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Chia sẻ 1 mục đã chọn}other{Chia sẻ # mục đã chọn}}</translation>
@@ -1685,12 +1685,12 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7387951778417998929">Để dùng một công cụ tìm kiếm khác với công cụ mặc định, hãy nhập lối tắt của công cụ đó trong thanh địa chỉ rồi nhập phím tắt ưu tiên của bạn. Bạn cũng có thể thay đổi công cụ tìm kiếm mặc định tại đây.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Khác, 1 tệp trong danh sách}other{Khác, # tệp trong danh sách}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Trải nghiệm lần chạy đầu tiên của Chrome</translation>
+<translation id="6428688075619763466">Trải nghiệm lần chạy đầu tiên của BernChrome</translation>
 <translation id="7411224099004328643">Người dùng Tài khoản Google</translation>
 <translation id="7419565702166471774">Luôn sử dụng kết nối bảo mật</translation>
 <translation id="7421293530411019405">Rời khỏi nhóm thẻ?</translation>
 <translation id="7435356471928173109">Quản trị viên đã tắt</translation>
-<translation id="7437998757836447326">Đăng xuất khỏi Chrome</translation>
+<translation id="6328626385602177175">Đăng xuất khỏi BernChrome</translation>
 <translation id="7439467816829380878">Di chuyển thẻ vào nhóm</translation>
 <translation id="7439749340204407129">Mở Trình quản lý dấu trang</translation>
 <translation id="7453810262525006706">Thu gọn thành chế độ xem từ một bên</translation>
@@ -1724,7 +1724,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7525248386620136756">Đã đóng và lưu <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
 <translation id="7545347190366646170">Người có quyền truy cập</translation>
 <translation id="7553482318994371148">Mở lại các thẻ đã đóng</translation>
-<translation id="7554643625247105821">Không thể kiểm tra phiên bản Chrome</translation>
+<translation id="4479282922881997869">Không thể kiểm tra phiên bản BernChrome</translation>
 <translation id="7557508262441527045">Đã đăng xuất</translation>
 <translation id="7573665567024262965">Chọn các ứng dụng mặc định</translation>
 <translation id="757855969265046257">{FILES,plural, =1{Đã tải <ph name="FILES_DOWNLOADED_ONE" /> tệp xuống}other{Đã tải <ph name="FILES_DOWNLOADED_MANY" /> tệp xuống}}</translation>
@@ -1738,16 +1738,16 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7603168929588204083">Ngày không hợp lệ</translation>
 <translation id="7605594153474022051">Đồng bộ hóa không hoạt động</translation>
 <translation id="7607002721634913082">Đã tạm dừng</translation>
-<translation id="7608245556672190037">Đã mở bảng chọn tham gia Chrome Finds trên toàn màn hình</translation>
+<translation id="617387047910247055">Đã mở bảng chọn tham gia BernChrome Finds trên toàn màn hình</translation>
 <translation id="7612619742409846846">Đã đăng nhập vào Google bằng</translation>
 <translation id="7612989789287281429">Đang đăng nhập…</translation>
-<translation id="7617512710641355143">Chrome được quản lý</translation>
+<translation id="2776572620755324779">BernChrome được quản lý</translation>
 <translation id="7619072057915878432">Tải xuống không thành công <ph name="FILE_NAME" /> do lỗi mạng.</translation>
-<translation id="7626032353295482388">Chào mừng bạn đến với Chrome</translation>
+<translation id="8856549603957417892">Chào mừng bạn đến với BernChrome</translation>
 <translation id="7628417132421583481">Chuyển đến Trình quản lý mật khẩu</translation>
 <translation id="7630202231528827509">URL của nhà cung cấp</translation>
 <translation id="7638584964844754484">Cụm mật khẩu không chính xác</translation>
-<translation id="764047009170754705">Đã đóng bảng chọn tham gia Chrome Finds</translation>
+<translation id="3658454907367826355">Đã đóng bảng chọn tham gia BernChrome Finds</translation>
 <translation id="7645712301713737707">Tuỳ chỉnh bố cục để thẻ xuất hiện ở trên cùng hoặc dọc theo cạnh của trình duyệt.</translation>
 <translation id="7646499124171960488">Cảnh báo bạn về các trang web công khai không an toàn</translation>
 <translation id="7655240423373329753">7 ngày qua</translation>
@@ -1758,11 +1758,11 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7665445336029073980">Toàn bộ nhật ký tải xuống</translation>
 <translation id="766587987807204883">Các bài viết xuất hiện ở đây và bạn có thể đọc ngay cả khi không có kết nối mạng</translation>
 <translation id="7666185984446444960">Đã đóng <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
-<translation id="767157537088426800">Đăng nhập vào trang web này và Chrome để sử dụng mật khẩu và các nội dung khác trên tất cả thiết bị của bạn</translation>
+<translation id="2676690603558704848">Đăng nhập vào trang web này và BernChrome để sử dụng mật khẩu và các nội dung khác trên tất cả thiết bị của bạn</translation>
 <translation id="7682724950699840886">Thử các mẹo sau: đảm bảo thiết bị của bạn có đủ dung lượng, sau đó thử xuất lại.</translation>
-<translation id="7690596512217303514">Thiết bị của bạn không thể mở Chrome. Để khắc phục vấn đề, hãy tải xuống bản cập nhật Chrome mới nhất từ cửa hàng ứng dụng của bạn.</translation>
+<translation id="2786100251916651162">Thiết bị của bạn không thể mở BernChrome. Để khắc phục vấn đề, hãy tải xuống bản cập nhật BernChrome mới nhất từ cửa hàng ứng dụng của bạn.</translation>
 <translation id="7692761875510935111">Mở nhanh trong trình duyệt. Để chỉnh sửa lối tắt này, hãy chạm và giữ lối tắt.</translation>
-<translation id="7695270712963178084">Khám phá từ Chrome</translation>
+<translation id="198183561740249580">Khám phá từ BernChrome</translation>
 <translation id="7695610746377249436">Các trang web (bao gồm cả Google) sẽ tự quyết định cách phản hồi yêu cầu này.</translation>
 <translation id="7697383401610880082">Nút kéo</translation>
 <translation id="7698359219371678927">Tạo email trong <ph name="APP_NAME" /></translation>
@@ -1770,7 +1770,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. Gói thành viên <ph name="SUBSCRIPTION_NAME" />.</translation>
 <translation id="7707922173985738739">Sử dụng dữ liệu di động</translation>
 <translation id="7708994397325774423">Truy cập tất cả mật khẩu của bạn</translation>
-<translation id="7714077993070342304">Mở trình đơn Chrome</translation>
+<translation id="5953388715351610928">Mở trình đơn BernChrome</translation>
 <translation id="7733878270780732638">Không đủ dung lượng trên thiết bị.</translation>
 <translation id="7740287852186792672">Kết quả tìm kiếm</translation>
 <translation id="7740996059027112821">Chuẩn</translation>
@@ -1791,7 +1791,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7792388396321542707">Dừng chia sẻ</translation>
 <translation id="780287761701992588">Sử dụng dấu trang, mật khẩu và nhiều nội dung khác trên mọi thiết bị của bạn</translation>
 <translation id="780301667611848630">Không, cảm ơn</translation>
-<translation id="7804364787702057554">Tài khoản của bạn trong Chrome</translation>
+<translation id="5998123741391158252">Tài khoản của bạn trong BernChrome</translation>
 <translation id="7810647596859435254">Mở bằng…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Tất cả tệp, 1 tệp trong danh sách}other{Tất cả tệp, # tệp trong danh sách}}</translation>
 <translation id="7815484226266492798">Ảnh chụp toàn bộ màn hình</translation>
@@ -1814,7 +1814,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7866213166286285359">Nhấp vào đây để chọn dịch trang</translation>
 <translation id="7875915731392087153">Tạo email</translation>
 <translation id="7876243839304621966">Xoá tất cả</translation>
-<translation id="7886917304091689118">Đang chạy trong Chrome</translation>
+<translation id="6699937941271422888">Đang chạy trong BernChrome</translation>
 <translation id="7887174313503389866">Xem hướng dẫn về các chế độ kiểm soát quan trọng đối với quyền riêng tư và tính bảo mật. Để có thêm lựa chọn, hãy chuyển đến từng phần cài đặt cụ thể.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{Tổ chức của bạn đã chặn 1 tệp tải xuống}other{Tổ chức của bạn đã chặn # tệp tải xuống}}</translation>
 <translation id="7914399737746719723">Đã cài đặt ứng dụng</translation>
@@ -1822,7 +1822,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7919123827536834358">Tự động dịch những ngôn ngữ này</translation>
 <translation id="7926975587469166629">Biệt hiệu của thẻ</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome tự động loại bỏ quyền của các trang web gửi thông báo sai mục đích hoặc các trang web mà gần đây bạn không truy cập</translation>
+<translation id="8026631902583726851">BernChrome tự động loại bỏ quyền của các trang web gửi thông báo sai mục đích hoặc các trang web mà gần đây bạn không truy cập</translation>
 <translation id="7934668619883965330">Không thể tải tệp xuống. Định dạng tệp không được hỗ trợ.</translation>
 <translation id="7951102827450076904">Luôn mở tệp PDF đã tải xuống</translation>
 <translation id="7952148074468405586">Tìm hiểu thêm về <ph name="BEGIN_LINK" />thông tin mà tổ chức của bạn có thể xem hoặc quản lý<ph name="END_LINK" /></translation>
@@ -1837,7 +1837,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="7968982339740310781">Xem chi tiết</translation>
 <translation id="7969391000881506217">Ngày hết hạn*</translation>
 <translation id="7977451675950311423">Cảnh báo bạn nếu bạn sử dụng mật khẩu đã bị lộ trong một sự cố rò rỉ dữ liệu.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
+<translation id="5182364568000893713"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> BernChrome đã loại bỏ các quyền này vì gần đây bạn không truy cập</translation>
 <translation id="799576009106109668">Bạn sẽ duyệt web nhanh hơn vì nội dung được tải chủ động dựa trên trang web bạn đang truy cập</translation>
 <translation id="7997875520309653083">Vuốt từ mép phải sang để quay lại</translation>
 <translation id="7998918019931843664">Mở lại thẻ đã đóng</translation>
@@ -1860,27 +1860,27 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="804335162455518893">Không tìm thấy thẻ SD</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> thẻ ẩn danh}other{<ph name="TAB_COUNT_NORMAL" /> thẻ ẩn danh}}</translation>
 <translation id="8051695050440594747">Còn <ph name="MEGABYTES" /> MB</translation>
-<translation id="8058746566562539958">Mở trong thẻ Chrome mới</translation>
+<translation id="376315058902788483">Mở trong thẻ BernChrome mới</translation>
 <translation id="8062594758852531064">Chế độ tải trước mở rộng:</translation>
 <translation id="8063895661287329888">Không thêm được dấu trang.</translation>
 <translation id="8064081231614696741">Chọn một thư mục khác</translation>
 <translation id="8066816452984416180">Nhanh chóng đánh dấu trang này. Để chỉnh sửa lối tắt này, hãy chạm và giữ lối tắt.</translation>
 <translation id="8068041627541121907">Gemini muốn sử dụng micrô của bạn</translation>
-<translation id="8072436850275034464">Bạn có thể mở lại các thẻ gần đây bạn đã đóng trên bất cứ thiết bị nào mà bạn có dùng Chrome</translation>
+<translation id="2979859243746807238">Bạn có thể mở lại các thẻ gần đây bạn đã đóng trên bất cứ thiết bị nào mà bạn có dùng BernChrome</translation>
 <translation id="8073388330009372546">Mở ảnh trong thẻ mới</translation>
 <translation id="8076492880354921740">Thẻ</translation>
 <translation id="8078096376109663956">Chỉ chia sẻ văn bản</translation>
 <translation id="8078348702936632821">Ghim lối tắt này</translation>
 <translation id="8079031581361219619">Tải lại trang web?</translation>
 <translation id="8084285576995584326">Kiểm soát dữ liệu Tài khoản Google của bạn</translation>
-<translation id="8084864785646838999">Một phần nhật ký duyệt web của bạn có thể không xuất hiện ở đây. Để xem toàn bộ nhật ký duyệt web trên Chrome, hãy mở nhật ký duyệt web đầy đủ trên Chrome. Tài khoản Google của bạn cũng có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5651022157459921440">Một phần nhật ký duyệt web của bạn có thể không xuất hiện ở đây. Để xem toàn bộ nhật ký duyệt web trên BernChrome, hãy mở nhật ký duyệt web đầy đủ trên BernChrome. Tài khoản Google của bạn cũng có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Để chia sẻ với những người ở gần, hãy cho phép họ quét Mã QR này</translation>
 <translation id="8090732854597034573">Nếu bạn cần trợ giúp, hãy nhờ cha mẹ</translation>
 <translation id="8101414242770404289">Không có thẻ nào trong <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Bảng thông báo quảng cáo tính năng kèm mẹo và các bước sử dụng ở dưới cùng</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Giúp cải thiện hiệu suất và các tính năng của Chrome</translation>
-<translation id="8110087112193408731">Bạn có muốn hiển thị hoạt động của mình trên Chrome trong Digital Wellbeing không?</translation>
+<translation id="718721572921663842">Giúp cải thiện hiệu suất và các tính năng của BernChrome</translation>
+<translation id="444071693494265299">Bạn có muốn hiển thị hoạt động của mình trên BernChrome trong Digital Wellbeing không?</translation>
 <translation id="8118117428362942925">Nếu bạn cần trợ giúp, hãy nhờ cha mẹ (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Không có mật khẩu nào bị lộ trên thiết bị này</translation>
 <translation id="8122623268651408616">Sắp xếp theo thứ tự từ mới nhất đến cũ nhất</translation>
@@ -1926,7 +1926,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8259179246279078674">Vì các trang tải trước đã được mã hóa, nên Google sẽ không tìm hiểu bất cứ điều gì về nội dung trên trang được tải trước. Máy chủ của Google sẽ tìm hiểu những trang web nào đã được tải trước ở chế độ riêng tư. Thông tin này chỉ được dùng để tải trước các trang và không được liên kết với thông tin khác trong Tài khoản Google của bạn.</translation>
 <translation id="8261506727792406068">Xoá</translation>
 <translation id="82619448491672958">Xem các thẻ khác</translation>
-<translation id="8265730590513812063">Mở trình đơn Chrome</translation>
+<translation id="7552766732949383616">Mở trình đơn BernChrome</translation>
 <translation id="8266753737658117282">Tiếp tục bằng <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Vị trí tải xuống</translation>
 <translation id="8271267069224406035">Báo cáo nội dung rác</translation>
@@ -1956,14 +1956,14 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8393700583063109961">Gửi tin nhắn</translation>
 <translation id="8398389123831319859">Nhấn đúp và giữ để chuyển sang chế độ Ẩn danh</translation>
 <translation id="8401904657382223224">Lọc theo máy chủ lưu trữ</translation>
-<translation id="8412037385861858490">Để bảo mật công việc của bạn trên Chrome, tổ chức bạn sẽ có thể xem hoặc quản lý một số thông tin khi bạn đăng nhập vào Chrome. <ph name="BEGIN_LINK" />Tìm hiểu thêm<ph name="END_LINK" /></translation>
+<translation id="1635445947723259957">Để bảo mật công việc của bạn trên BernChrome, tổ chức bạn sẽ có thể xem hoặc quản lý một số thông tin khi bạn đăng nhập vào BernChrome. <ph name="BEGIN_LINK" />Tìm hiểu thêm<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Hiện toàn bộ nhật ký</translation>
-<translation id="8413795581997394485">Bảo vệ bạn khỏi các trang web, nội dung tải xuống và tiện ích được xác định là nguy hiểm. Khi bạn truy cập vào một trang web, Chrome sẽ gửi cho Google một phần URL đã làm rối mã nguồn thông qua một máy chủ đảm bảo quyền riêng tư giúp ẩn địa chỉ IP của bạn. Nếu một trang web có hành vi đáng ngờ, thì Chrome cũng sẽ gửi URL đầy đủ và các đoạn nội dung trên trang cho Google.</translation>
+<translation id="645370112713025470">Bảo vệ bạn khỏi các trang web, nội dung tải xuống và tiện ích được xác định là nguy hiểm. Khi bạn truy cập vào một trang web, BernChrome sẽ gửi cho Google một phần URL đã làm rối mã nguồn thông qua một máy chủ đảm bảo quyền riêng tư giúp ẩn địa chỉ IP của bạn. Nếu một trang web có hành vi đáng ngờ, thì BernChrome cũng sẽ gửi URL đầy đủ và các đoạn nội dung trên trang cho Google.</translation>
 <translation id="8414396119627470038">Đăng nhập vào <ph name="SITE_ETLD_PLUS_ONE" /> bằng tài khoản <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Xoá nhật ký, kể cả dữ liệu trong hộp tìm kiếm</translation>
 <translation id="8419244640277402268">Bao gồm</translation>
 <translation id="8422250855136581222">Không có thẻ nào trên thiết bị này</translation>
-<translation id="842386925677997438">Công cụ đảm bảo an toàn của Chrome</translation>
+<translation id="6933838602237021693">Công cụ đảm bảo an toàn của BernChrome</translation>
 <translation id="8427875596167638501">Thẻ xem trước đang mở trên nửa màn hình</translation>
 <translation id="8428213095426709021">Cài đặt</translation>
 <translation id="8430824733382774043">Chỉ chia sẻ ảnh chụp màn hình</translation>
@@ -1971,7 +1971,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8438566539970814960">Cải thiện tính năng tìm kiếm và duyệt web</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - Ngôn ngữ đã sẵn sàng, hãy khởi động lại <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Không có tin bài nào</translation>
-<translation id="8443209985646068659">Chrome không thể cập nhật</translation>
+<translation id="6167145538621006596">BernChrome không thể cập nhật</translation>
 <translation id="8443600937324357591">Chuyển thẻ sang cửa sổ khác</translation>
 <translation id="8445448999790540984">Không xuất được mật khẩu</translation>
 <translation id="8446884382197647889">Tìm hiểu thêm</translation>
@@ -1981,7 +1981,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8455675988389029454">Sử dụng dấu trang, mật khẩu và nhiều nội dung khác trên mọi thiết bị của bạn</translation>
 <translation id="8458341576712814616">Lối tắt</translation>
 <translation id="8458413889418591446">Để nhanh chóng quay lại các trang web bạn đã truy cập, hãy đồng bộ hoá nhật ký và các thẻ</translation>
-<translation id="84594714173170813">Tiếp tục sử dụng dữ liệu Chrome trong Tài khoản Google</translation>
+<translation id="837368450209325899">Tiếp tục sử dụng dữ liệu BernChrome trong Tài khoản Google</translation>
 <translation id="8460008946585880786">Kéo và thả một thẻ lên một thẻ khác</translation>
 <translation id="8460448946170646641">Xem xét các chế độ kiểm soát quan trọng đối với quyền riêng tư và bảo mật</translation>
 <translation id="8460932807646981183">Quản lý các công cụ tìm kiếm và tính năng tìm kiếm trong trang web</translation>
@@ -1990,7 +1990,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8473863474539038330">Địa chỉ và thông tin khác</translation>
 <translation id="847433688444405067">Duyệt xem trên các thiết bị</translation>
 <translation id="8477178913400731244">Xoá dữ liệu</translation>
-<translation id="8481771036036087705">Đã mở bảng chọn tham gia Chrome Finds trên một nửa màn hình</translation>
+<translation id="3902198797428247951">Đã mở bảng chọn tham gia BernChrome Finds trên một nửa màn hình</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Không có cửa sổ không hoạt động</translation>
 <translation id="8493948351860045254">Giải phóng dung lượng</translation>
@@ -2015,25 +2015,25 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8570677896027847510">Không thể tải tệp xuống một cách an toàn</translation>
 <translation id="8571213806525832805">4 tuần qua</translation>
 <translation id="8580435650274205305">Bạn cần điền ngày hết hạn</translation>
-<translation id="8584698523080138290">Sử dụng Chrome trên mọi thiết bị</translation>
+<translation id="4348959983697245300">Sử dụng BernChrome trên mọi thiết bị</translation>
 <translation id="8585103689515290060">Dịch vụ tự động điền</translation>
-<translation id="8586116786993312006">Nhấn để xoá dữ liệu duyệt web trong Chrome</translation>
+<translation id="5206551929656390424">Nhấn để xoá dữ liệu duyệt web trong BernChrome</translation>
 <translation id="859046281437143747">Theo dõi giá trong nút Tuỳ chọn khác</translation>
 <translation id="859064343657890103">Đã xoá nhóm thẻ <ph name="TAB_GROUP_TITLE" /></translation>
 <translation id="860043288473659153">Tên chủ thẻ</translation>
-<translation id="8602358303461588329">Đã đóng trang Đăng nhập vào Chrome.</translation>
+<translation id="7016172382180598277">Đã đóng trang Đăng nhập vào BernChrome.</translation>
 <translation id="860282621117673749">Thông báo khi có mặt hàng giảm giá</translation>
 <translation id="8611922158252451755">Bất cứ ai có đường liên kết này đều có thể chỉnh sửa tất cả các thẻ. Vì vậy, hãy chia sẻ một cách sáng suốt. Đường liên kết này sẽ hết hạn sau 48 giờ nữa.</translation>
 <translation id="8616006591992756292">Tài khoản Google của bạn có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">Chế độ AI của Google Tìm kiếm và các ứng dụng có thể kết nối</translation>
 <translation id="8626572875733549102">Dịch sang <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Mở trình đơn Chrome &gt; Cài đặt</translation>
+<translation id="7254027681608077013">Mở trình đơn BernChrome &gt; Cài đặt</translation>
 <translation id="8634050254805484913">Ẩn trên màn hình hẹp</translation>
 <translation id="8635399646025169806">Giữ lại nhóm thẻ?</translation>
 <translation id="8636825310635137004">Để có các thẻ từ các thiết bị khác của bạn, hãy bật đồng bộ hóa.</translation>
 <translation id="8639963783467694461">Cài đặt tự động điền</translation>
-<translation id="8642256427178803328">Bật chế độ Khoá các thẻ ẩn danh khi bạn đóng Chrome</translation>
-<translation id="8644482734962137770">Gemini cần có quyền sử dụng Chrome</translation>
+<translation id="3556994342243984001">Bật chế độ Khoá các thẻ ẩn danh khi bạn đóng BernChrome</translation>
+<translation id="8751154520901218031">Gemini cần có quyền sử dụng BernChrome</translation>
 <translation id="8653883575875371543">Hiện Gemini trong thanh công cụ</translation>
 <translation id="8662474268934425487">Đăng nhập vào <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">Tên tệp đã tồn tại</translation>
@@ -2051,7 +2051,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> sẽ bị đóng</translation>
 <translation id="8723453889042591629">Dịch nhanh trang này. Để chỉnh sửa lối tắt này, hãy chạm và giữ.</translation>
 <translation id="8725066075913043281">Thử lại</translation>
-<translation id="8727043961453758442">Khai thác tối đa Chrome</translation>
+<translation id="4997282599983378711">Khai thác tối đa BernChrome</translation>
 <translation id="8728810647305130936">Mở thẻ mới</translation>
 <translation id="8730621377337864115">Xong</translation>
 <translation id="8731268612289859741">Mã bảo mật</translation>
@@ -2061,8 +2061,8 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="874918643257405732">Đánh dấu thẻ này</translation>
 <translation id="8754448020583829686">Sao chép không kèm liên kết</translation>
 <translation id="8756969031206844760">Cập nhật mật khẩu?</translation>
-<translation id="8765470054473112089">Khi bạn nhập vào thanh địa chỉ hoặc hộp tìm kiếm, Chrome sẽ gửi nội dung bạn nhập đến công cụ tìm kiếm mặc định để đề xuất cho bạn cụm từ phù hợp hơn. Tính năng này bị tắt trong chế độ ẩn danh.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome đã phát hiện một mật khẩu yếu mà bạn có thể cải thiện}other{Chrome đã phát hiện # mật khẩu yếu mà bạn có thể cải thiện}}</translation>
+<translation id="6145940988158638378">Khi bạn nhập vào thanh địa chỉ hoặc hộp tìm kiếm, BernChrome sẽ gửi nội dung bạn nhập đến công cụ tìm kiếm mặc định để đề xuất cho bạn cụm từ phù hợp hơn. Tính năng này bị tắt trong chế độ ẩn danh.</translation>
+<translation id="4059710874098786487">{NUM_PASSWORDS,plural, =1{BernChrome đã phát hiện một mật khẩu yếu mà bạn có thể cải thiện}other{BernChrome đã phát hiện # mật khẩu yếu mà bạn có thể cải thiện}}</translation>
 <translation id="8766529642647037772">Tạo một đường liên kết được làm nổi bật tương tự đường liên kết này?</translation>
 <translation id="8769783688897433958">Xem thông tin và quyền của trang web</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> cần được bạn cho phép để chạy <ph name="COUNT" /> tiện ích</translation>
@@ -2072,7 +2072,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8803526663383843427">Khi bật</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Đã lưu mục vào Tài khoản Google <ph name="ACCOUNT_EMAIL" /> của bạn.}other{Đã lưu các mục vào Tài khoản Google <ph name="ACCOUNT_EMAIL" /> của bạn.}}</translation>
 <translation id="8804742093141782941">Giữ lại nhóm</translation>
-<translation id="880967149107462122">Chuyển đến phần cài đặt Chrome</translation>
+<translation id="3406755591894762048">Chuyển đến phần cài đặt BernChrome</translation>
 <translation id="8812260976093120287">Trên một số trang web, bạn có thể thanh toán bằng các ứng dụng thanh toán được hỗ trợ bên trên trên thiết bị của bạn.</translation>
 <translation id="8816556050903368450">Bao gồm đường liên kết: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Không thể xem nội dung trên thẻ Xem trước.</translation>
@@ -2087,7 +2087,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8856607253650333758">Tải nội dung mô tả</translation>
 <translation id="8863714995118816041">Đã cấp lại quyền cho <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">Đang chia sẻ <ph name="TAB_NAME" /> với <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Dữ liệu trên Chrome trong tài khoản của bạn</translation>
+<translation id="505528735527946263">Dữ liệu trên BernChrome trong tài khoản của bạn</translation>
 <translation id="8866771569205959287">Ngôn ngữ ưu tiên, bản dịch</translation>
 <translation id="886968456388055613">Lọc theo người đã duyệt xem</translation>
 <translation id="8872506776304248286">Mở trong ứng dụng</translation>
@@ -2104,7 +2104,7 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8922289737868596582">Tải trang xuống từ nút Thêm tùy chọn để sử dụng ngoại tuyến</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Tìm hiểu thêm<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> đã sẵn sàng</translation>
-<translation id="8937772741022875483">Bạn có muốn xóa hoạt động của mình trên Chrome khỏi Digital Wellbeing không?</translation>
+<translation id="5107847277512360282">Bạn có muốn xóa hoạt động của mình trên BernChrome khỏi Digital Wellbeing không?</translation>
 <translation id="8942627711005830162">Mở trong cửa sổ khác</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – Không thể tải ngôn ngữ này xuống. Hãy thử lại sau.</translation>
 <translation id="8945348199139712719">Dán và chuyển đến văn bản đã sao chép</translation>
@@ -2118,32 +2118,32 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="8970887620466824814">Đã xảy ra lỗi.</translation>
 <translation id="8972098258593396643">Tải xuống thư mục mặc định?</translation>
 <translation id="8987736167266086032">Bắt đầu từ nơi bạn đã dừng lại</translation>
-<translation id="8992769679401294069">Dữ liệu đã được mã hoá bằng cụm mật khẩu của bạn. Nhập cụm mật khẩu để sử dụng và lưu dữ liệu trên Chrome vào Tài khoản Google của bạn.</translation>
+<translation id="8630225274338670813">Dữ liệu đã được mã hoá bằng cụm mật khẩu của bạn. Nhập cụm mật khẩu để sử dụng và lưu dữ liệu trên BernChrome vào Tài khoản Google của bạn.</translation>
 <translation id="8993760627012879038">Mở thẻ mới trong chế độ Ẩn danh</translation>
 <translation id="8995521496079646922">Các ứng dụng bạn chọn sẽ được sử dụng theo mặc định. Nếu chưa có trên thiết bị này thì ứng dụng sẽ được tải xuống trong giây lát.</translation>
 <translation id="8996847606757455498">Chọn nhà cung cấp khác</translation>
 <translation id="8998837250940831980">Không thể thu nhỏ thẻ. Hãy thử lại sau.</translation>
 <translation id="9000089900434778519">Bạn đang dùng công cụ tìm kiếm <ph name="DSE_NAME" />. Để xóa nhật ký tìm kiếm, hãy xem hướng dẫn (nếu có) của công cụ tìm kiếm đó.</translation>
-<translation id="9001604755921395912">Mở trong thẻ Chrome ẩn danh</translation>
+<translation id="7509183658890274951">Mở trong thẻ BernChrome ẩn danh</translation>
 <translation id="9010094279589497751">Nhanh chóng mở Gemini khi bạn cần</translation>
 <translation id="9012585441087414258">Bảo vệ bạn khỏi các trang web, nội dung tải xuống và tiện ích được xác định là nguy hiểm. Nếu một trang có hoạt động đáng ngờ, thì URL và một phần nội dung của trang sẽ được gửi tới dịch vụ Duyệt web An toàn của Google.</translation>
 <translation id="9015111999662965458">Để đảm bảo bạn có thể dùng thiết bị này một cách an toàn, tổ chức bạn có thể cần xem thông tin về hệ điều hành, trình duyệt, chế độ cài đặt và phần mềm được cài đặt trên thiết bị</translation>
 <translation id="9019199799064251516">Tiếp tục mà không cần khoá hồ sơ ô tô?</translation>
 <translation id="9022774213089566801">Truy cập thường xuyên</translation>
-<translation id="9024318700713112071">Đặt Chrome làm trình duyệt mặc định</translation>
+<translation id="3547504172006217583">Đặt BernChrome làm trình duyệt mặc định</translation>
 <translation id="9027728231343310283">Khôi phục quyền cho <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Chuyển đến\u2026</translation>
 <translation id="9038316201889095704">Tính năng Tìm trong trang bị tắt khi có thay đổi chưa lưu.</translation>
 <translation id="904146253922032365">Chạm và giữ để hiện các thẻ theo chiều dọc</translation>
 <translation id="9042893549633094279">Quyền riêng tư và bảo mật</translation>
-<translation id="9047347135558855162">Nhanh chóng bắt đầu tìm kiếm trong Chrome</translation>
+<translation id="592438838677290749">Nhanh chóng bắt đầu tìm kiếm trong BernChrome</translation>
 <translation id="9050666287014529139">Cụm mật khẩu</translation>
 <translation id="9057030985451135243">Tìm hiểu về nhóm thẻ được chia sẻ</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />: Thẻ được ghim đã chọn và đang ở chế độ hình trong hình</translation>
 <translation id="9063400323119781058">Đã huỷ đăng ký</translation>
 <translation id="9063523880881406963">Tắt Yêu cầu trang web dành cho máy tính</translation>
 <translation id="9065203028668620118">Chỉnh sửa</translation>
-<translation id="9065383040763568503">Dữ liệu lưu trữ mà Chrome cho là không quan trọng (ví dụ: những trang web không được lưu tùy chọn cài đặt hoặc những trang web mà bạn không truy cập thường xuyên)</translation>
+<translation id="2884652164261350542">Dữ liệu lưu trữ mà BernChrome cho là không quan trọng (ví dụ: những trang web không được lưu tùy chọn cài đặt hoặc những trang web mà bạn không truy cập thường xuyên)</translation>
 <translation id="9067341854474068781">Trang thông báo "Không có khoá truy cập nào" đã mở trên toàn màn hình</translation>
 <translation id="906781307897697745">trong <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, Thẻ ẩn danh đang phát âm thanh, được ghim và được chọn cùng với nhiều thẻ khác</translation>
@@ -2154,8 +2154,8 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Các trang web bạn truy cập không được lưu ở chế độ Ẩn danh</translation>
 <translation id="9086455579313502267">Không thể truy cập mạng</translation>
-<translation id="9093915805850895575">Mở trong cửa sổ Chrome</translation>
-<translation id="909756639352028172">Để có trải nghiệm phù hợp với nhu cầu cá nhân nhất, hãy tích hợp Chrome vào phần Hoạt động trên web và ứng dụng cũng như các dịch vụ của Google được liên kết</translation>
+<translation id="386098433067095054">Mở trong cửa sổ BernChrome</translation>
+<translation id="6220488700083656028">Để có trải nghiệm phù hợp với nhu cầu cá nhân nhất, hãy tích hợp BernChrome vào phần Hoạt động trên web và ứng dụng cũng như các dịch vụ của Google được liên kết</translation>
 <translation id="9099674669267916096">Số lượng trang</translation>
 <translation id="9100610230175265781">Yêu cầu cụm mật khẩu</translation>
 <translation id="9101137867221042551">Quản lý</translation>
@@ -2176,14 +2176,14 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="916607977885256133">Ảnh trong ảnh</translation>
 <translation id="9168847423516963845">Chuyển thanh địa chỉ xuống dưới cùng</translation>
 <translation id="9169507124922466868">Lịch sử di chuyển đang mở ở nửa dưới màn hình</translation>
-<translation id="9174218240999351230">Để Gemini có thể giúp bạn xử lý các việc, hãy cho phép Gemini sử dụng tính năng tự động duyệt web của Chrome trên thiết bị này</translation>
+<translation id="2470028403402496578">Để Gemini có thể giúp bạn xử lý các việc, hãy cho phép Gemini sử dụng tính năng tự động duyệt web của BernChrome trên thiết bị này</translation>
 <translation id="9183563643084679152">Bạn đã quét mã QR để đăng nhập vào Chrome. Bạn có thể sử dụng mật khẩu, dấu trang và nhiều nội dung khác trong tài khoản này.</translation>
 <translation id="9189607089796819144">Bạn vẫn muốn tải "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) xuống?</translation>
 <translation id="9190276265094487094">Bạn sẽ thấy nhật ký duyệt web trên tất cả những thiết bị đã đồng bộ hoá, nhờ vậy bạn có thể tiếp tục những việc bạn đang làm</translation>
 <translation id="9190355771000652811">Trong thanh địa chỉ, hãy dùng phím tắt này với các lối tắt để tìm kiếm bằng công cụ tìm kiếm và tìm kiếm trên trang web.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, Thẻ ẩn danh được chọn và ghim</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Đã kiểm tra 1 phút trước}other{Đã kiểm tra # phút trước}}</translation>
-<translation id="9199610579638564405">Đăng nhập vào trang web này và Chrome để sử dụng thông tin đã lưu và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
+<translation id="7876515126519199493">Đăng nhập vào trang web này và BernChrome để sử dụng thông tin đã lưu và các nội dung khác trên <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Tải xuống từ trang web này?</translation>
 <translation id="9204836675896933765">Còn lại 1 tệp</translation>
 <translation id="9205933215779845960">Không tìm được trang đó. Hãy kiểm tra lỗi chính tả hoặc thử tìm kiếm trên <ph name="SEARCH_ENGINE" />.</translation>
@@ -2192,10 +2192,10 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="9213433120051936369">Tùy chỉnh giao diện</translation>
 <translation id="9218430445555521422">Đặt làm mặc định</translation>
 <translation id="9219103736887031265">Hình ảnh</translation>
-<translation id="922152298093051471">Tuỳ chỉnh Chrome</translation>
-<translation id="924447568950697217">Đặt Chrome làm trình duyệt mặc định của bạn</translation>
-<translation id="926205370408745186">Xóa hoạt động của bạn trên Chrome khỏi Digital Wellbeing</translation>
-<translation id="927968626442779827">Dùng Chế độ thu gọn trên Google Chrome</translation>
+<translation id="5688535118106811286">Tuỳ chỉnh BernChrome</translation>
+<translation id="4015829538856205721">Đặt BernChrome làm trình duyệt mặc định của bạn</translation>
+<translation id="7579893228409968171">Xóa hoạt động của bạn trên BernChrome khỏi Digital Wellbeing</translation>
+<translation id="7753395334002643956">Dùng Chế độ thu gọn trên BernChrome</translation>
 <translation id="930124987204876019">Xoá nhật ký, cookie, dữ liệu trang web, bộ nhớ đệm…</translation>
 <translation id="930834144334005936">Đặt lại chế độ "<ph name="MODE_NAME" />" hiện tại thành Tìm kiếm</translation>
 <translation id="938850635132480979">Lỗi: <ph name="ERROR_CODE" /></translation>
@@ -2204,8 +2204,8 @@ Ví dụ: một số trang web có thể phản hồi yêu cầu này bằng cá
 <translation id="94161319503679839"><ph name="TAB_TITLE" />: Thẻ ẩn danh được ghim đang ở chế độ hình trong hình</translation>
 <translation id="945522503751344254">Gửi phản hồi</translation>
 <translation id="948276827484905248">Tạo mã QR</translation>
-<translation id="95817756606698420">Chrome có thể sử dụng <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> để tìm kiếm tại Trung Quốc. Bạn có thể thay đổi điều này trong <ph name="BEGIN_LINK" />Cài đặt<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Tổ chức của bạn yêu cầu bạn đăng nhập để dùng Chrome</translation>
+<translation id="2023116173387894664">BernChrome có thể sử dụng <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> để tìm kiếm tại Trung Quốc. Bạn có thể thay đổi điều này trong <ph name="BEGIN_LINK" />Cài đặt<ph name="END_LINK" />.</translation>
+<translation id="4659372543307732909">Tổ chức của bạn yêu cầu bạn đăng nhập để dùng BernChrome</translation>
 <translation id="961856697154696964">Xoá dữ liệu duyệt web</translation>
 <translation id="963246339335003378">Mở Trình quản lý tác vụ</translation>
 <translation id="966337994629449077">Bạn đã đăng nhập bằng tài khoản <ph name="FROM_EMAIL" />.\n\nĐể tiếp tục trên máy tính, hãy chuyển sang tài khoản <ph name="TO_EMAIL" />. Bạn có thể sử dụng mật khẩu, dấu trang và nhiều dữ liệu khác từ tài khoản này.</translation>

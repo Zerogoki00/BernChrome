@@ -2,28 +2,28 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="hr">
 <translation id="130631256467250065">Promjene će početi vrijediti sljedeći put kad ponovo pokrenete uređaj.</translation>
-<translation id="1965068424387304464">Savjet za Chromium: spremite zaporke</translation>
-<translation id="261308610302996111">Otvorite izbornik preglednika Chromium &gt;
+<translation id="7938826079243112366">Savjet za BernChrome: spremite zaporke</translation>
+<translation id="8655411605912872908">Otvorite izbornik preglednika BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
           &gt;
           <ph name="PROXIES_TITLE" />
           i provjerite je li konfiguracija postavljena na "bez proxyja" ili "izravno".</translation>
-<translation id="275588974610408078">Prijavljivanje padova nije dostupno u pregledniku Chromium.</translation>
-<translation id="3064346599913645280">Gledate sigurnu stranicu Chromiuma</translation>
-<translation id="3255926992597692024">Chromium pokušava izmijeniti postavke za popunjavanje načina plaćanja.</translation>
-<translation id="358997566136285270">Logotip Chromiuma</translation>
-<translation id="3837584850181228767">Savjet za Chromium: poboljšano sigurno pregledavanje</translation>
-<translation id="4050599136622776556">Chromium pokušava urediti načine plaćanja.</translation>
-<translation id="4365115785552740256">Chromium omogućuju projekt utemeljen na otvorenom kôdu <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> i drugi <ph name="BEGIN_LINK_OSS" />softveri utemeljeni na otvorenom kôdu<ph name="END_LINK_OSS" />.</translation>
-<translation id="4622039161600275920">Chromium je blokirao ovu stranicu</translation>
-<translation id="48558539577516920">U postavkama vatrozida ili antivirusnog programa omogućite Chromiumu da pristupa mreži.</translation>
+<translation id="2602847586753596679">Prijavljivanje padova nije dostupno u pregledniku BernChrome.</translation>
+<translation id="5339912125675818449">Gledate sigurnu stranicu Chromiuma</translation>
+<translation id="8891560579195210649">BernChrome pokušava izmijeniti postavke za popunjavanje načina plaćanja.</translation>
+<translation id="1883976492937907438">Logotip Chromiuma</translation>
+<translation id="1264090534841578190">Savjet za BernChrome: poboljšano sigurno pregledavanje</translation>
+<translation id="1337143678415059662">BernChrome pokušava urediti načine plaćanja.</translation>
+<translation id="2245495219538402535">BernChrome omogućuju projekt utemeljen na otvorenom kôdu <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" /> i drugi <ph name="BEGIN_LINK_OSS" />softveri utemeljeni na otvorenom kôdu<ph name="END_LINK_OSS" />.</translation>
+<translation id="392238295508242726">BernChrome je blokirao ovu stranicu</translation>
+<translation id="3817908856365571757">U postavkama vatrozida ili antivirusnog programa omogućite Chromiumu da pristupa mreži.</translation>
 <translation id="4949828774841497663">Idite na Aplikacije &gt; Postavke sustava &gt; Mreža, odaberite
           aktivnu mrežu, kliknite gumb Pojedinosti... i poništite odabir svih proxyja
           koji su možda odabrani.</translation>
 <translation id="5228339820845278804">Podsjetnik: najbolje Chromiumove sigurnosne značajke u vašem džepu</translation>
-<translation id="6480456350195404966">Otvorite izbornik Chromiuma &gt;
+<translation id="8423950778525077283">Otvorite izbornik Chromiuma &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
@@ -31,14 +31,14 @@
           <ph name="PROXIES_TITLE" />
           &gt;
           Mreža i internet &gt; Proxy i poništite odabir opcije Automatski otkrij postavke.</translation>
-<translation id="648062525172759633">Te su stranice namijenjene razvojnim programerima Chromiuma i možda se ne održavaju ili testiraju aktivno. Da biste ih omogućili, otvorite <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite gumb za omogućivanje stranica za otklanjanje pogrešaka, a zatim se ponovo vratite na ovu stranicu.</translation>
-<translation id="6549378540556750549">Chromium je omogućio i drugi <ph name="BEGIN_LINK_OSS" />softver otvorenog izvornog koda<ph name="END_LINK_OSS" />.</translation>
+<translation id="3868446644074087009">Te su stranice namijenjene razvojnim programerima Chromiuma i možda se ne održavaju ili testiraju aktivno. Da biste ih omogućili, otvorite <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite gumb za omogućivanje stranica za otklanjanje pogrešaka, a zatim se ponovo vratite na ovu stranicu.</translation>
+<translation id="7231049398861183332">BernChrome je omogućio i drugi <ph name="BEGIN_LINK_OSS" />softver otvorenog izvornog koda<ph name="END_LINK_OSS" />.</translation>
 <translation id="6613594504749178791">Promjene će početi vrijediti sljedeći put kad ponovo pokrenete Chromium.</translation>
-<translation id="691026815377248078">Chromium treba pristup Bluetoothu za nastavak 
+<translation id="5788350867842213123">BernChrome treba pristup Bluetoothu za nastavak 
  uparivanja. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
 <translation id="7641677656706511803">Preuzmite aplikaciju Chromium da biste uvijek pri ruci imali Chromiumovu sigurnost</translation>
-<translation id="7681937895330411637">Chromium je omogućio <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" />, projekt otvorenog izvornog koda.</translation>
-<translation id="7861509383340276692">Otvorite
+<translation id="3139722691393834775">BernChrome je omogućio <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" />, projekt otvorenog izvornog koda.</translation>
+<translation id="570559313646013903">Otvorite
         izbornik Chromiuma &gt;
         <ph name="SETTINGS_TITLE" />
         &gt;
@@ -46,7 +46,7 @@
         pa poništite odabir stavke "<ph name="NO_PREFETCH_DESCRIPTION" />".
         Ako se time ne riješi poteškoća, preporučujemo da ponovo odaberete tu opciju
         radi bolje izvedbe.</translation>
-<translation id="8597726643333341451">Pregledavate sigurnu stranicu Chrome for Testing</translation>
-<translation id="8684913864886094367">Chromium se nije ispravno zatvorio.</translation>
-<translation id="9183331186620388872">Savjet za Chromium: pretražujte pomoću Objektiva</translation>
+<translation id="1315632737856796270">Pregledavate sigurnu stranicu BernChrome for Testing</translation>
+<translation id="5638520643168298934">BernChrome se nije ispravno zatvorio.</translation>
+<translation id="558960727558719105">Savjet za BernChrome: pretražujte pomoću Objektiva</translation>
 </translationbundle>

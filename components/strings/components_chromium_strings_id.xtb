@@ -2,31 +2,31 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="id">
 <translation id="130631256467250065">Perubahan Anda akan diterapkan pada saat Anda nanti menyalakan ulang perangkat.</translation>
-<translation id="1965068424387304464">Tips Chromium: Simpan Sandi</translation>
-<translation id="261308610302996111">Buka
-          menu Chromium &gt;
+<translation id="7938826079243112366">Tips BernChrome: Simpan Sandi</translation>
+<translation id="8655411605912872908">Buka
+          menu BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
           &gt;
           <ph name="PROXIES_TITLE" />
           dan pastikan konfigurasi disetel ke "tidak ada proxy" atau "langsung".</translation>
-<translation id="275588974610408078">Pelaporan kerusakan tidak tersedia di Chromium.</translation>
-<translation id="3064346599913645280">Anda melihat halaman Chromium yang aman</translation>
-<translation id="3255926992597692024">Chromium mencoba mengubah setelan pengisian metode pembayaran.</translation>
-<translation id="358997566136285270">Logo Chromium</translation>
-<translation id="3837584850181228767">Tips Chromium: Safe Browsing yang Disempurnakan</translation>
-<translation id="4050599136622776556">Chromium mencoba mengedit metode pembayaran.</translation>
-<translation id="4365115785552740256">Chromium tercipta berkat proyek sumber terbuka <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> dan berbagai <ph name="BEGIN_LINK_OSS" />software sumber terbuka<ph name="END_LINK_OSS" /> lainnya.</translation>
-<translation id="4622039161600275920">Halaman ini telah diblokir oleh Chromium</translation>
-<translation id="48558539577516920">Izinkan Chromium untuk mengakses jaringan di setelan firewall atau antivirus
+<translation id="2602847586753596679">Pelaporan kerusakan tidak tersedia di BernChrome.</translation>
+<translation id="5339912125675818449">Anda melihat halaman BernChrome yang aman</translation>
+<translation id="8891560579195210649">BernChrome mencoba mengubah setelan pengisian metode pembayaran.</translation>
+<translation id="1883976492937907438">Logo BernChrome</translation>
+<translation id="1264090534841578190">Tips BernChrome: Safe Browsing yang Disempurnakan</translation>
+<translation id="1337143678415059662">BernChrome mencoba mengedit metode pembayaran.</translation>
+<translation id="2245495219538402535">BernChrome tercipta berkat proyek sumber terbuka <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" /> dan berbagai <ph name="BEGIN_LINK_OSS" />software sumber terbuka<ph name="END_LINK_OSS" /> lainnya.</translation>
+<translation id="392238295508242726">Halaman ini telah diblokir oleh BernChrome</translation>
+<translation id="3817908856365571757">Izinkan BernChrome untuk mengakses jaringan di setelan firewall atau antivirus
           Anda.</translation>
 <translation id="4949828774841497663">Buka Aplikasi &gt; Setelan Sistem &gt; Jaringan, pilih
           jaringan aktif, klik tombol Detail..., dan batalkan pilihan proxy
           yang mungkin telah dipilih.</translation>
 <translation id="5228339820845278804">Pengingat: Fitur keamanan terbaik Chromium ada di genggaman Anda</translation>
-<translation id="6480456350195404966">Buka
-          menu Chromium &gt;
+<translation id="8423950778525077283">Buka
+          menu BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
@@ -35,22 +35,22 @@
           &gt;
           Jaringan &amp; internet &gt; Proxy
           dan batalkan pilihan "Otomatis deteksi setelan".</translation>
-<translation id="648062525172759633">Halaman ini ditujukan untuk digunakan oleh developer Chromium, dan mungkin tidak dikelola atau diuji secara aktif. Untuk mengaktifkannya, buka <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klik tombol untuk mengaktifkan halaman debug, lalu buka lagi halaman ini.</translation>
-<translation id="6549378540556750549">Chromium juga terwujud karena adanya <ph name="BEGIN_LINK_OSS" />software open source<ph name="END_LINK_OSS" /> lainnya.</translation>
+<translation id="3868446644074087009">Halaman ini ditujukan untuk digunakan oleh developer BernChrome, dan mungkin tidak dikelola atau diuji secara aktif. Untuk mengaktifkannya, buka <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klik tombol untuk mengaktifkan halaman debug, lalu buka lagi halaman ini.</translation>
+<translation id="7231049398861183332">BernChrome juga terwujud karena adanya <ph name="BEGIN_LINK_OSS" />software open source<ph name="END_LINK_OSS" /> lainnya.</translation>
 <translation id="6613594504749178791">Perubahan Anda akan berlaku saat berikutnya Anda membuka Chromium.</translation>
-<translation id="691026815377248078">Chromium memerlukan akses Bluetooth untuk melanjutkan 
+<translation id="5788350867842213123">BernChrome memerlukan akses Bluetooth untuk melanjutkan 
  penyambungan. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
 <translation id="7641677656706511803">Gunakan aplikasi Chromium untuk mendapatkan keamanan Chromium kapan saja di mana saja</translation>
-<translation id="7681937895330411637">Chromium terwujud karena adanya project open source <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" />.</translation>
-<translation id="7861509383340276692">Buka
-          menu Chromium &gt;
+<translation id="3139722691393834775">BernChrome terwujud karena adanya project open source <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="570559313646013903">Buka
+          menu BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="ADVANCED_TITLE" />
           dan batalkan pilihan "<ph name="NO_PREFETCH_DESCRIPTION" />."
           Jika hal ini tidak menyelesaikan masalah, sebaiknya pilih lagi opsi ini
           untuk meningkatkan kinerja.</translation>
-<translation id="8597726643333341451">Anda melihat halaman Chrome for Testing yang aman</translation>
-<translation id="8684913864886094367">Chromium tidak menutup dengan benar.</translation>
-<translation id="9183331186620388872">Tips Chromium: Telusuri Dengan Lens</translation>
+<translation id="1315632737856796270">Anda melihat halaman BernChrome for Testing yang aman</translation>
+<translation id="5638520643168298934">BernChrome tidak menutup dengan benar.</translation>
+<translation id="558960727558719105">Tips BernChrome: Telusuri Dengan Lens</translation>
 </translationbundle>

@@ -2,31 +2,31 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="cy">
 <translation id="130631256467250065">Bydd eich newidiadau yn dod i rym y tro nesaf y byddwch yn ailgychwyn eich dyfais.</translation>
-<translation id="1965068424387304464">Awgrym Chromium: Cadw Cyfrineiriau</translation>
-<translation id="261308610302996111">Ewch i
-          ddewislen Chromium &gt;
+<translation id="7938826079243112366">Awgrym BernChrome: Cadw Cyfrineiriau</translation>
+<translation id="8655411605912872908">Ewch i
+          ddewislen BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
           &gt;
           <ph name="PROXIES_TITLE" />
           a gwnewch yn siŵr bod eich ffurfweddiad wedi'i osod i "dim dirprwy weinydd" neu i "uniongyrchol."</translation>
-<translation id="275588974610408078">Nid yw adrodd am doriadau ar gael yn Chromium.</translation>
-<translation id="3064346599913645280">Rydych yn edrych ar dudalen Chromium ddiogel</translation>
-<translation id="3255926992597692024">Mae Chromium yn ceisio addasu gosodiadau ar gyfer llenwi dulliau talu.</translation>
-<translation id="358997566136285270">Logo Chromium</translation>
-<translation id="3837584850181228767">Awgrym Chromium: Gwell Pori'n Ddiogel</translation>
-<translation id="4050599136622776556">Mae Chromium yn ceisio golygu dulliau talu.</translation>
-<translation id="4365115785552740256">Mae Chromium yn bosib oherwydd prosiect ffynhonnell agored <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> a <ph name="BEGIN_LINK_OSS" />meddalwedd ffynhonnell agored<ph name="END_LINK_OSS" /> eraill.</translation>
-<translation id="4622039161600275920">Mae'r dudalen hon wedi'i rhwystro gan Chromium</translation>
-<translation id="48558539577516920">Caniatewch i Chromium gael mynediad at y rhwydwaith yn eich gosodiadau wal dân neu 
+<translation id="2602847586753596679">Nid yw adrodd am doriadau ar gael yn BernChrome.</translation>
+<translation id="5339912125675818449">Rydych yn edrych ar dudalen BernChrome ddiogel</translation>
+<translation id="8891560579195210649">Mae BernChrome yn ceisio addasu gosodiadau ar gyfer llenwi dulliau talu.</translation>
+<translation id="1883976492937907438">Logo BernChrome</translation>
+<translation id="1264090534841578190">Awgrym BernChrome: Gwell Pori'n Ddiogel</translation>
+<translation id="1337143678415059662">Mae BernChrome yn ceisio golygu dulliau talu.</translation>
+<translation id="2245495219538402535">Mae BernChrome yn bosib oherwydd prosiect ffynhonnell agored <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" /> a <ph name="BEGIN_LINK_OSS" />meddalwedd ffynhonnell agored<ph name="END_LINK_OSS" /> eraill.</translation>
+<translation id="392238295508242726">Mae'r dudalen hon wedi'i rhwystro gan BernChrome</translation>
+<translation id="3817908856365571757">Caniatewch i BernChrome gael mynediad at y rhwydwaith yn eich gosodiadau wal dân neu 
          wrthfeirysau.</translation>
 <translation id="4949828774841497663">Ewch i Apiau &gt; Gosodiadau System &gt; Rhwydwaith, dewiswch y
           rhwydwaith gweithredol, cliciwch ar y botwm Manylion... a dad-ddewiswch unrhyw ddirprwyon gweinydd
           a allai fod wedi cael eu dewis.</translation>
 <translation id="5228339820845278804">Atgoffwr: Nodweddion diogelwch gorau Chromium yn eich poced</translation>
-<translation id="6480456350195404966">Ewch i
-          ddewislen Chromium &gt;
+<translation id="8423950778525077283">Ewch i
+          ddewislen BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
@@ -35,22 +35,22 @@
           &gt;
           Rhwydwaith a rhyngrwyd &gt; Dirprwy weinydd
           a dad-ddewis "Canfod gosodiadau yn awtomatig".</translation>
-<translation id="648062525172759633">Mae'r tudalennau hyn wedi'u bwriadu i'w defnyddio gan ddatblygwyr Chromium, ac mae'n bosib na fyddant yn cael eu cynnal na'u profi'n weithredol. Er mwyn eu galluogi, llywiwch i <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, cliciwch ar y botwm i alluogi tudalennau dadfygio, ac yna llywiwch i'r dudalen hon eto.</translation>
-<translation id="6549378540556750549">Mae Chromium hefyd yn bosib oherwydd <ph name="BEGIN_LINK_OSS" />meddalwedd ffynhonnell agored<ph name="END_LINK_OSS" /> eraill.</translation>
+<translation id="3868446644074087009">Mae'r tudalennau hyn wedi'u bwriadu i'w defnyddio gan ddatblygwyr BernChrome, ac mae'n bosib na fyddant yn cael eu cynnal na'u profi'n weithredol. Er mwyn eu galluogi, llywiwch i <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, cliciwch ar y botwm i alluogi tudalennau dadfygio, ac yna llywiwch i'r dudalen hon eto.</translation>
+<translation id="7231049398861183332">Mae BernChrome hefyd yn bosib oherwydd <ph name="BEGIN_LINK_OSS" />meddalwedd ffynhonnell agored<ph name="END_LINK_OSS" /> eraill.</translation>
 <translation id="6613594504749178791">Bydd eich newidiadau yn dod i rym y tro nesaf y byddwch yn ail-lansio Chromium.</translation>
-<translation id="691026815377248078">Mae angen mynediad Bluetooth ar Chromium i barhau i 
+<translation id="5788350867842213123">Mae angen mynediad Bluetooth ar BernChrome i barhau i 
 baru <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
 <translation id="7641677656706511803">Defnyddiwch yr ap Chromium i fynd â diogelwch Chromium gyda chi wrth fynd</translation>
-<translation id="7681937895330411637">Mae Chromium yn bosib oherwydd y prosiect ffynhonnell agored <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" />.</translation>
-<translation id="7861509383340276692">Ewch i
-          ddewislen Chromium &gt;
+<translation id="3139722691393834775">Mae BernChrome yn bosib oherwydd y prosiect ffynhonnell agored <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="570559313646013903">Ewch i
+          ddewislen BernChrome &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="ADVANCED_TITLE" />
           a dad-ddewiswch "<ph name="NO_PREFETCH_DESCRIPTION" />."
           Os na fydd hyn yn datrys y broblem, rydym yn argymell dewis yr opsiwn hwn
           eto ar gyfer perfformiad gwell.</translation>
-<translation id="8597726643333341451">Rydych yn edrych ar dudalen Chrome for Testing ddiogel</translation>
-<translation id="8684913864886094367">Ni wnaeth Chromium gau'n gywir.</translation>
-<translation id="9183331186620388872">Awgrym Chromium: Chwilio â Google Lens</translation>
+<translation id="1315632737856796270">Rydych yn edrych ar dudalen BernChrome for Testing ddiogel</translation>
+<translation id="5638520643168298934">Ni wnaeth BernChrome gau'n gywir.</translation>
+<translation id="558960727558719105">Awgrym BernChrome: Chwilio â Google Lens</translation>
 </translationbundle>

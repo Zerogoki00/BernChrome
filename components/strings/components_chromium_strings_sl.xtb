@@ -2,8 +2,8 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="sl">
 <translation id="130631256467250065">Spremembe bodo uveljavljene pri naslednjem vnovičnem zagonu naprave.</translation>
-<translation id="1965068424387304464">Nasvet za Chromium: Shranite gesla</translation>
-<translation id="261308610302996111">Odprite
+<translation id="7938826079243112366">Nasvet za BernChrome: Shranite gesla</translation>
+<translation id="8655411605912872908">Odprite
           Chromiumov meni &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
@@ -11,21 +11,21 @@
           &gt;
           <ph name="PROXIES_TITLE" />
           in poskrbite, da je konfiguracija nastavljena na »brez strežnika proxy« ali »neposredno«.</translation>
-<translation id="275588974610408078">Poročanje o zrušitvah ni na voljo v Chromiumu.</translation>
-<translation id="3064346599913645280">Ogledujete si varno stran Chromiuma</translation>
-<translation id="3255926992597692024">Chromium poskuša spremeniti nastavitve za izpolnjevanje podatkov o plačilnih sredstvih.</translation>
-<translation id="358997566136285270">Logotip Chromiuma</translation>
-<translation id="3837584850181228767">Nasvet za Chromium: Izboljšano varno brskanje</translation>
-<translation id="4050599136622776556">Chromium poskuša urediti plačilna sredstva.</translation>
-<translation id="4365115785552740256">Chromium omogočata odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> in druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
-<translation id="4622039161600275920">To stran je blokiral Chromium.</translation>
-<translation id="48558539577516920">V nastavitvah požarnega zidu ali protivirusnega programa omogočite Chromiumu dostop do
+<translation id="2602847586753596679">Poročanje o zrušitvah ni na voljo v Chromiumu.</translation>
+<translation id="5339912125675818449">Ogledujete si varno stran Chromiuma</translation>
+<translation id="8891560579195210649">BernChrome poskuša spremeniti nastavitve za izpolnjevanje podatkov o plačilnih sredstvih.</translation>
+<translation id="1883976492937907438">Logotip Chromiuma</translation>
+<translation id="1264090534841578190">Nasvet za BernChrome: Izboljšano varno brskanje</translation>
+<translation id="1337143678415059662">BernChrome poskuša urediti plačilna sredstva.</translation>
+<translation id="2245495219538402535">BernChrome omogočata odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" /> in druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
+<translation id="392238295508242726">To stran je blokiral BernChrome.</translation>
+<translation id="3817908856365571757">V nastavitvah požarnega zidu ali protivirusnega programa omogočite Chromiumu dostop do
         omrežja.</translation>
 <translation id="4949828774841497663">Odprite »Aplikacije &gt; Sistemske nastavitve &gt; Omrežje«, izberite
           aktivno omrežje, kliknite gumb »Podrobnosti …« in počistite vse strežnike proxy,
           ki so morda izbrani.</translation>
 <translation id="5228339820845278804">Opomnik: Chromiumove najboljše varnostne funkcije v vašem žepu</translation>
-<translation id="6480456350195404966">Odprite
+<translation id="8423950778525077283">Odprite
           Chromiumov meni &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
@@ -35,14 +35,14 @@
           &gt;
           Omrežje in internet &gt; Strežnik proxy
           in počistite izbiro možnosti »Samodejno zaznaj nastavitve«.</translation>
-<translation id="648062525172759633">Te strani so namenjene razvijalcem za Chromium in morda niso aktivno vzdrževane ali preizkušane. Če jih želite omogočiti, odprite <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite gumb, da omogočite strani za odpravljanje napak, in se znova pomaknite na to stran.</translation>
-<translation id="6549378540556750549">Chromium omogoča tudi druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
+<translation id="3868446644074087009">Te strani so namenjene razvijalcem za BernChrome in morda niso aktivno vzdrževane ali preizkušane. Če jih želite omogočiti, odprite <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite gumb, da omogočite strani za odpravljanje napak, in se znova pomaknite na to stran.</translation>
+<translation id="7231049398861183332">BernChrome omogoča tudi druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
 <translation id="6613594504749178791">Spremembe bodo začele veljati ob naslednjem zagonu Chromiuma.</translation>
-<translation id="691026815377248078">Chromium potrebuje dostop do Bluetootha za nadaljevanje 
+<translation id="5788350867842213123">BernChrome potrebuje dostop do Bluetootha za nadaljevanje 
  seznanjanja. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
 <translation id="7641677656706511803">Uporabite aplikacijo Chromium, da boste s Chromiumom varni tudi na poti</translation>
-<translation id="7681937895330411637">Chromium omogoča odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" />.</translation>
-<translation id="7861509383340276692">Odprite
+<translation id="3139722691393834775">BernChrome omogoča odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="570559313646013903">Odprite
         meni Chromiuma &gt;
         <ph name="SETTINGS_TITLE" />
         &gt;
@@ -50,7 +50,7 @@
         in počistite polje »<ph name="NO_PREFETCH_DESCRIPTION" />«.
         Če s tem težave ne odpravite, priporočamo, da to možnost
         zaradi izboljšanja delovanja znova izberete.</translation>
-<translation id="8597726643333341451">Ogledujete si varno stran brskalnika Chrome for Testing</translation>
-<translation id="8684913864886094367">Chromium se ni pravilno zaustavil.</translation>
-<translation id="9183331186620388872">Nasvet za Chromium: Iščite z Googlom Lens</translation>
+<translation id="1315632737856796270">Ogledujete si varno stran brskalnika BernChrome for Testing</translation>
+<translation id="5638520643168298934">BernChrome se ni pravilno zaustavil.</translation>
+<translation id="558960727558719105">Nasvet za BernChrome: Iščite z Googlom Lens</translation>
 </translationbundle>

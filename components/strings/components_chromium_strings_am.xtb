@@ -2,8 +2,8 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="am">
 <translation id="130631256467250065">ለውጦችዎ መሣሪያዎን ዳግም በሚያስጀምሩበት ቀጣዩ ጊዜ ላይ ይተገበራሉ።</translation>
-<translation id="1965068424387304464">የChromium ጠቃሚ ምክር፦ የተቀመጡ የይለፍ ቃላት</translation>
-<translation id="261308610302996111">ወደ
+<translation id="7938826079243112366">የChromium ጠቃሚ ምክር፦ የተቀመጡ የይለፍ ቃላት</translation>
+<translation id="8655411605912872908">ወደ
           የChromium ምናሌ &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
@@ -11,22 +11,22 @@
           &gt;
           <ph name="PROXIES_TITLE" />
           ይሂዱ እና ውቅርዎ ወደ «ምንም ተኪ» ወይም «ቀጥታ» መዋቀሩን ያረጋግጡ።</translation>
-<translation id="275588974610408078">የብልሽት ሪፖርት በChromium ውስጥ አይገኝም።</translation>
-<translation id="3064346599913645280">ደህንነቱ የተጠበቀ የChromium ገፅ እየተመለከቱ ነው</translation>
-<translation id="3255926992597692024">Chromium የመክፈያ ዘዴዎችን ለመሙላት ቅንብሮችን ለማሻሻል እየሞከረ ነው።</translation>
-<translation id="358997566136285270">የChromium ዓርማ</translation>
-<translation id="3837584850181228767">የChromium ጠቃሚ ምክር፦ የተሻሻለ የደህንነት አሰሳ</translation>
-<translation id="4050599136622776556">Chromium የመክፈያ ዘዴዎችን ለማርትዕ እየሞከረ ነው።</translation>
-<translation id="4365115785552740256">Chromium በ<ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" />  ክፍት ምንጭ ፕሮጀክት እና በሌላ <ph name="BEGIN_LINK_OSS" />ክፍት ምንጭ ሶፍትዌር<ph name="END_LINK_OSS" /> እውን ሊሆን ችሏል።</translation>
-<translation id="4622039161600275920">ይህ ገፅ በChromium ታግዷል</translation>
-<translation id="48558539577516920">Chromium በኬላ ወይም የጸረ-ቫይረስ ቅንብሮችዎን አውታረ መረቡን እንዲደርስበት
+<translation id="2602847586753596679">የብልሽት ሪፖርት በChromium ውስጥ አይገኝም።</translation>
+<translation id="5339912125675818449">ደህንነቱ የተጠበቀ የChromium ገፅ እየተመለከቱ ነው</translation>
+<translation id="8891560579195210649">BernChrome የመክፈያ ዘዴዎችን ለመሙላት ቅንብሮችን ለማሻሻል እየሞከረ ነው።</translation>
+<translation id="1883976492937907438">የChromium ዓርማ</translation>
+<translation id="1264090534841578190">የChromium ጠቃሚ ምክር፦ የተሻሻለ የደህንነት አሰሳ</translation>
+<translation id="1337143678415059662">BernChrome የመክፈያ ዘዴዎችን ለማርትዕ እየሞከረ ነው።</translation>
+<translation id="2245495219538402535">BernChrome በ<ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" />  ክፍት ምንጭ ፕሮጀክት እና በሌላ <ph name="BEGIN_LINK_OSS" />ክፍት ምንጭ ሶፍትዌር<ph name="END_LINK_OSS" /> እውን ሊሆን ችሏል።</translation>
+<translation id="392238295508242726">ይህ ገፅ በChromium ታግዷል</translation>
+<translation id="3817908856365571757">BernChrome በኬላ ወይም የጸረ-ቫይረስ ቅንብሮችዎን አውታረ መረቡን እንዲደርስበት
         ይፍቀዱለት።</translation>
 <translation id="4949828774841497663">ወደ መተግበሪያዎች &gt; የሥርዓት ቅንብሮች &gt; አውታረ መረብ ይሂዱ፣
           ንቁ አውታረ መረብ የሚለውን ይምረጡ፣ የዝርዝሮች... አዝራሩ ላይ ጠቅ ያድርጉ እና የተመረጡ ሊሆኑ የሚችሉ
           ማናቸውም ተኪዎችን አይምረጡ።</translation>
 <translation id="5228339820845278804">አስታዋሽ፦ የChromium ምርጥ የደኅንነት ባህሪያት በኪስዎ ውስጥ</translation>
-<translation id="6480456350195404966">ወደ
-          Chromium ምናሌ &gt;
+<translation id="8423950778525077283">ወደ
+          BernChrome ምናሌ &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
           <ph name="SYSTEM_TITLE" />
@@ -35,20 +35,20 @@
           &gt;
           አውታረ መረብ እና በይነመረብ &gt; ተኪ
           ይሂዱ እና «በራስ-ሰር ቅንብሮችን እወቅ» የሚለውን አይምረጡ።</translation>
-<translation id="648062525172759633">እነዚህ ገፆች በChromium ገንቢዎች ጥቅም ላይ እንዲውሉ የታሰቡ ናቸው እና በንቃት ተጠብቀው ላይቆዩ ወይም ላይፈተሹ ይችላሉ። እነሱን ለማንቃት ወደ <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" /> ያስሱ፣ የስሕተት አርም ገፆችን ለማንቃት አዝራሩን ጠቅ ያድርጉ እና ከዚያም እንደገና ወደዚህ ገፅ ያስሱ።</translation>
-<translation id="6549378540556750549">እንዲሁም Chromium በሌላ <ph name="BEGIN_LINK_OSS" />ክፍት ምንጭ ሶፍትዌር<ph name="END_LINK_OSS" /> እንዲሆን ተደርጓል።</translation>
+<translation id="3868446644074087009">እነዚህ ገፆች በChromium ገንቢዎች ጥቅም ላይ እንዲውሉ የታሰቡ ናቸው እና በንቃት ተጠብቀው ላይቆዩ ወይም ላይፈተሹ ይችላሉ። እነሱን ለማንቃት ወደ <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" /> ያስሱ፣ የስሕተት አርም ገፆችን ለማንቃት አዝራሩን ጠቅ ያድርጉ እና ከዚያም እንደገና ወደዚህ ገፅ ያስሱ።</translation>
+<translation id="7231049398861183332">እንዲሁም BernChrome በሌላ <ph name="BEGIN_LINK_OSS" />ክፍት ምንጭ ሶፍትዌር<ph name="END_LINK_OSS" /> እንዲሆን ተደርጓል።</translation>
 <translation id="6613594504749178791">ለውጦችዎ Chromium በሚያስጀምሩበት ቀጣዩ ጊዜ ላይ ይተገበራሉ።</translation>
-<translation id="691026815377248078">Chromium ማጣመርን ለመቀጠል የብሉቱዝ መዳረሻ ያስፈልገዋል። <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5788350867842213123">BernChrome ማጣመርን ለመቀጠል የብሉቱዝ መዳረሻ ያስፈልገዋል። <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
 <translation id="7641677656706511803">በመሄድ ላይ ሳሉ የChromium ደኅንነትን ለመውሰድ የChromium መተግበሪያን ይጠቀሙ</translation>
-<translation id="7681937895330411637">Chromium በ<ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> ክፍት ምንጭ ፕሮጀክት እንዲሆን ተደርጓል።</translation>
-<translation id="7861509383340276692">ወደ
+<translation id="3139722691393834775">BernChrome በ<ph name="BEGIN_LINK_CHROMIUM" />BernChrome<ph name="END_LINK_CHROMIUM" /> ክፍት ምንጭ ፕሮጀክት እንዲሆን ተደርጓል።</translation>
+<translation id="570559313646013903">ወደ
         የChromium ምናሌ &gt;
         <ph name="SETTINGS_TITLE" />
         &gt;
         <ph name="ADVANCED_TITLE" />
         ይሂዱና «<ph name="NO_PREFETCH_DESCRIPTION" />»ን አይምረጡ።
         ይሄ ችግሩን ካልፈታው ለተሻሻለ አፈጻጸም ይህን አማራጭ እንደገና መምረጥ እንመክራለን።</translation>
-<translation id="8597726643333341451">ደህንነቱ የተጠበቀ የChrome ለሙከራ ገፅ እየተመለከቱ ነው</translation>
-<translation id="8684913864886094367">Chromium በትክክል አልተዘጋም።</translation>
-<translation id="9183331186620388872">የChromium ጠቃሚ ምክር፦ በሌንስ ይፈልጉ</translation>
+<translation id="1315632737856796270">ደህንነቱ የተጠበቀ የChrome ለሙከራ ገፅ እየተመለከቱ ነው</translation>
+<translation id="5638520643168298934">BernChrome በትክክል አልተዘጋም።</translation>
+<translation id="558960727558719105">የChromium ጠቃሚ ምክር፦ በሌንስ ይፈልጉ</translation>
 </translationbundle>
