@@ -8489,6 +8489,11 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the Chrome d
       <message name="IDS_ENABLE_EXTERNAL_DOWNLOAD_MANAGER_SUMMARY" desc="Summary for 'External download manager' option.">
         Use an external app to handle file downloads
       </message>
+
+      <!-- Gesture settings -->
+      <message name="IDS_PREFS_GESTURES" desc="Title of the Gesture Settings screen.">
+        Gesture settings
+      </message>
     </messages>
   </release>
 </grit>

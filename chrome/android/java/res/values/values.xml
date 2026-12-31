@@ -25,4 +25,8 @@ found in the LICENSE file.
     <integer name="downloading_fill_animation_bar_start_offset">800</integer>
     <integer name="downloading_fill_animation_bar_fill_in_delay">400</integer>
     <integer name="downloading_fill_animation_bar_fill_out_delay">200</integer>
+
+    <string name="pull_to_refresh_title">Disable pull to refresh</string>
+    <string name="pull_to_refresh_on">Pull to refresh disabled</string>
+    <string name="pull_to_refresh_off">Pull to refresh enabled</string>
 </resources>
