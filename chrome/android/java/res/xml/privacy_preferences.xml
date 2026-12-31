@@ -24,6 +24,11 @@ found in the LICENSE file.
         android:key="third_party_cookies"
         android:title="@string/third_party_cookies_link_row_label"
         android:fragment="org.chromium.components.browser_ui.site_settings.SingleCategorySettings" />
+    <org.chromium.components.browser_ui.settings.ChromeSwitchPreference
+        android:key="close_tabs_on_exit"
+        android:title="@string/close_tabs_on_exit_title"
+        android:summary="@string/close_tabs_on_exit_summary"
+        android:defaultValue="false" />
     <org.chromium.components.browser_ui.settings.ChromeBasePreference
         android:key="do_not_track"
         android:title="@string/do_not_track_title"
