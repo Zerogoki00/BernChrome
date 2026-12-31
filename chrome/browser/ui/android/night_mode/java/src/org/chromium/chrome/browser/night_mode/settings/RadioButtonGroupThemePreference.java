@@ -94,12 +94,14 @@ public class RadioButtonGroupThemePreference extends ContainedRadioButtonGroupPr
 
         mCheckBox.setChecked(mDarkenWebsitesEnabled);
 
-        assert ThemeType.NUM_ENTRIES == 3;
+        assert ThemeType.NUM_ENTRIES == 4;
         mButtons.set(
                 ThemeType.SYSTEM_DEFAULT,
                 (RadioButtonWithDescription) holder.findViewById(R.id.system_default));
         mButtons.set(ThemeType.LIGHT, (RadioButtonWithDescription) holder.findViewById(R.id.light));
         mButtons.set(ThemeType.DARK, (RadioButtonWithDescription) holder.findViewById(R.id.dark));
+        mButtons.set(
+                ThemeType.AMOLED, (RadioButtonWithDescription) holder.findViewById(R.id.amoled));
 
         final Context context = getContext();
         for (int theme = 0; theme < mButtons.size(); theme++) {
@@ -116,7 +118,9 @@ public class RadioButtonGroupThemePreference extends ContainedRadioButtonGroupPr
         assertBound();
         if (ChromeFeatureList.isEnabled(
                 ChromeFeatureList.DARKEN_WEBSITES_CHECKBOX_IN_THEMES_SETTING)) {
-            if (mSetting == ThemeType.SYSTEM_DEFAULT || mSetting == ThemeType.DARK) {
+            if (mSetting == ThemeType.SYSTEM_DEFAULT
+                    || mSetting == ThemeType.DARK
+                    || mSetting == ThemeType.AMOLED) {
                 mGroup.attachAccessoryView(mCheckboxContainer, mSettingRadioButton);
                 mCheckboxContainer.setVisibility(View.VISIBLE);
             } else {

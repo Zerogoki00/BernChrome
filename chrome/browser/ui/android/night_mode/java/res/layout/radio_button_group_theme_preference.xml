@@ -42,6 +42,14 @@ found in the LICENSE file.
           android:paddingTop="@dimen/settings_item_default_padding"
           android:paddingBottom="@dimen/settings_item_default_padding" />
 
+      <org.chromium.components.browser_ui.widget.RadioButtonWithDescription
+          android:id="@+id/amoled"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:minHeight="@dimen/min_touch_target_size"
+          android:paddingTop="@dimen/settings_item_default_padding"
+          android:paddingBottom="@dimen/settings_item_default_padding" />
+
     </org.chromium.components.browser_ui.widget.RadioButtonWithDescriptionLayout>
 
     <!-- Make the row clickable -->

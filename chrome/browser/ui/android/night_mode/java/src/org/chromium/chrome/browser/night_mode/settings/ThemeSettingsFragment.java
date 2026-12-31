@@ -31,6 +31,7 @@ public class ThemeSettingsFragment extends ChromeBaseSettingsFragment
     static final String PREF_UI_THEME_PREF = "ui_theme_pref";
     private static final String PREF_UI_THEME_PREF_LIGHT = "ui_theme_pref_light";
     private static final String PREF_UI_THEME_PREF_DARK = "ui_theme_pref_dark";
+    private static final String PREF_UI_THEME_PREF_AMOLED = "ui_theme_pref_amoled";
 
     private boolean mWebContentsDarkModeEnabled;
 
@@ -127,6 +128,16 @@ public class ThemeSettingsFragment extends ChromeBaseSettingsFragment
                             PREF_UI_THEME_PREF,
                             2,
                             darkTitle,
+                            null);
+                    String amoledTitle =
+                            NightModeUtils.getThemeSettingTitle(context, ThemeType.AMOLED);
+                    addEntryForKey(
+                            indexData,
+                            prefFragment,
+                            PREF_UI_THEME_PREF_AMOLED,
+                            PREF_UI_THEME_PREF,
+                            3,
+                            amoledTitle,
                             null);
                 }
 

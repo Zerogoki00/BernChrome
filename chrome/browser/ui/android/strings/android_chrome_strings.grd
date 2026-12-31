@@ -3207,6 +3207,9 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the BernChro
       <message name="IDS_DARK_MODE" desc="Title of button that will change theme of distilled pages to dark mode.">
         Dark
       </message>
+      <message name="IDS_AMOLED_MODE" desc="Title of radio button that selects pure-black AMOLED dark theme.">
+        AMOLED
+      </message>
       <message name="IDS_LIGHT_MODE" desc="Title of button that will change theme of distilled pages to light mode.">
         Light
       </message>

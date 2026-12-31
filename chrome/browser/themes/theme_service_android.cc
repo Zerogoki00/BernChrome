@@ -72,8 +72,14 @@ void ThemeServiceAndroid::SetBrowserColorScheme(
 
 ThemeService::BrowserColorScheme ThemeServiceAndroid::GetBrowserColorScheme()
     const {
-  return static_cast<BrowserColorScheme>(
-      NightModeUtilsJni::getThemeSetting(jni_zero::AttachCurrentThread()));
+  int32_t theme_setting =
+      NightModeUtilsJni::getThemeSetting(jni_zero::AttachCurrentThread());
+  // Map BernChrome's AMOLED theme (ThemeType.AMOLED = 3) to kDark for native
+  // and web content color scheme resolution.
+  if (theme_setting == 3) {
+    return BrowserColorScheme::kDark;
+  }
+  return static_cast<BrowserColorScheme>(theme_setting);
 }
 
 namespace night_mode {

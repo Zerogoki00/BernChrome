@@ -58,6 +58,7 @@ import org.chromium.chrome.browser.flags.ChromeFeatureList;
 import org.chromium.chrome.browser.glic.GlicHelper;
 import org.chromium.chrome.browser.init.ActivityLifecycleDispatcherImpl;
 import org.chromium.chrome.browser.init.ChromeBrowserInitializer;
+import org.chromium.chrome.browser.night_mode.NightModeUtils;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.profiles.ProfileManager;
 import org.chromium.chrome.browser.profiles.ProfileManagerUtils;
@@ -389,6 +390,9 @@ public class SettingsActivity extends ChromeBaseAppCompatActivity
     @Override
     public void onConfigurationChanged(Configuration newConfig) {
         super.onConfigurationChanged(newConfig);
+        if (NightModeUtils.isAmoledThemeEnabled()) {
+            applySingleThemeOverlay(R.style.ThemeOverlay_Chromium_Settings_Amoled);
+        }
         if (mMultiColumnSettings != null) {
             mContainmentHelper.updateContainmentForAttachedFragments(getSupportFragmentManager());
         }
@@ -502,6 +506,9 @@ public class SettingsActivity extends ChromeBaseAppCompatActivity
     public void applyThemeOverlays() {
         applySingleThemeOverlay(R.style.ThemeOverlay_Chromium_Settings_Containment);
         super.applyThemeOverlays();
+        if (NightModeUtils.isAmoledThemeEnabled()) {
+            applySingleThemeOverlay(R.style.ThemeOverlay_Chromium_Settings_Amoled);
+        }
     }
 
     @Override

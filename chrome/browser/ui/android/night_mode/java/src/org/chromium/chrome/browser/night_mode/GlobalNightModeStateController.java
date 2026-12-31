@@ -35,6 +35,9 @@ class GlobalNightModeStateController
      */
     private Boolean mNightModeOn;
 
+    /** Whether AMOLED theme is currently enabled. If null, not initialized yet. */
+    private @Nullable Boolean mAmoledModeOn;
+
     /** The last observed theme setting. If null, it has not been read yet. */
     private @ThemeType @Nullable Integer mThemeSetting;
 
@@ -129,11 +132,17 @@ class GlobalNightModeStateController
         final int theme = NightModeUtils.getThemeSetting();
         final boolean themeSettingChanged = mThemeSetting != null && theme != mThemeSetting;
         mThemeSetting = theme;
+        final boolean newAmoledModeOn = theme == ThemeType.AMOLED;
         final boolean newNightModeOn =
                 (theme == ThemeType.SYSTEM_DEFAULT
                                 && SystemNightModeMonitor.getInstance().isSystemNightModeOn())
-                        || theme == ThemeType.DARK;
-        if (mNightModeOn == null || newNightModeOn != mNightModeOn) {
+                        || theme == ThemeType.DARK
+                        || newAmoledModeOn;
+        final boolean nightModeChanged = mNightModeOn == null || newNightModeOn != mNightModeOn;
+        final boolean amoledModeChanged =
+                mAmoledModeOn != null && newAmoledModeOn != mAmoledModeOn;
+        mAmoledModeOn = newAmoledModeOn;
+        if (nightModeChanged) {
             mNightModeOn = newNightModeOn;
             AppCompatDelegate.setDefaultNightMode(
                     mNightModeOn
@@ -142,6 +151,8 @@ class GlobalNightModeStateController
             for (Observer observer : mObservers) observer.onNightModeStateChanged();
 
             NightModeMetrics.recordNightModeState(mNightModeOn);
+        } else if (amoledModeChanged) {
+            for (Observer observer : mObservers) observer.onNightModeStateChanged();
         }
 
         if (themeSettingChanged) {
