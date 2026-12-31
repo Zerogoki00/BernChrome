@@ -54,11 +54,17 @@ bool ExtensionKeybindingRegistryAndroid::PopulateCommands(
                                         CommandService::REGULAR, commands);
 
   Command cmd;
-  bool populated_action_command = command_service->GetExtensionActionCommand(
-      extension->id(), ActionInfo::Type::kAction,
-      CommandService::QueryType::ACTIVE, &cmd, /*active=*/nullptr);
-  if (populated_action_command) {
-    (*commands)[cmd.command_name()] = cmd;
+  bool populated_action_command = false;
+  for (ActionInfo::Type action_type : {ActionInfo::Type::kAction,
+                                       ActionInfo::Type::kBrowser,
+                                       ActionInfo::Type::kPage}) {
+    if (command_service->GetExtensionActionCommand(
+            extension->id(), action_type, CommandService::QueryType::ACTIVE,
+            &cmd, /*active=*/nullptr)) {
+      (*commands)[cmd.command_name()] = cmd;
+      populated_action_command = true;
+      break;
+    }
   }
 
   return populated_named_commands || populated_action_command;
