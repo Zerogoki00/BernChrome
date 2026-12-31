@@ -635,7 +635,13 @@ GlicEnabling::ProfileEnablement ComputeProfileEnablement(
   GlicGlobalEnabling& global_enabling =
       g_browser_process->GetFeatures()->glic_global_enabling();
 
+#if BUILDFLAG(IS_ANDROID)
+  // Glic ("Ask Gemini") requires Google Chrome OAuth/branding credentials
+  // unavailable in BernChrome; keep disabled even under fieldtrial configs.
+  result.feature_flag_enabled = false;
+#else
   result.feature_flag_enabled = base::FeatureList::IsEnabled(features::kGlic);
+#endif
   if (country_override.has_value()) {
     result.allowed_by_country_filter =
         GlicEnabling::IsRetailDemoModeDesktop() ||
@@ -960,8 +966,12 @@ bool GlicGlobalEnabling::IsEnabledByGlobalCriteria() const {
   }
   // It is important that this value not change at runtime in production. Any
   // future updates to this function must maintain that property.
+#if BUILDFLAG(IS_ANDROID)
+  bool is_enabled = false;
+#else
   bool is_enabled = base::FeatureList::IsEnabled(features::kGlic) &&
                     locale_enablement_.value_or(true);
+#endif
 
   return is_enabled && IsOsVersionSupported() && IsSystemRequirementMet();
 }
