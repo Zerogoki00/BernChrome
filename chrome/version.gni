@@ -43,8 +43,9 @@ if (target_os == "android") {
 
   declare_args() {
     # BernChrome fork revision number for releases based on the same upstream
-    # Chromium version (tag v<chromium>-r<N>, Android versionName
-    # "<chromium>-r<N>", Android versionCode offset +(N - 1), up to 26).
+    # Chromium version (tag v<chromium>-r<N>, Android versionCode offset
+    # +(N - 1), up to 26; Android versionName stays pure <chromium> because
+    # Android version_info::GetVersionNumber() parses package_version_name()).
     bernchrome_revision = 1
   }
   assert(bernchrome_revision >= 1 && bernchrome_revision <= 26,
@@ -247,7 +248,7 @@ if (is_mac) {
                            "webview_auto_64_32_high_version_code",
                          ])
 
-  chrome_version_name = "${chrome_version_full}-r${bernchrome_revision}"
+  chrome_version_name = chrome_version_full
 
   # There is a different version code only for arm64.
   if (is_high_end_android && target_cpu != "arm64") {
