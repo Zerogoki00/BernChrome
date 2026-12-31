@@ -699,20 +699,58 @@ public class ToolbarPhone extends ToolbarLayout
     public void setExtensionsToolbarCoordinator(
             @Nullable ExtensionsToolbarCoordinator extensionsToolbarCoordinator) {
         mExtensionsToolbarCoordinator = extensionsToolbarCoordinator;
-        updateExtensionsToolbarWidth();
+        updateExtensionsToolbarWidth(getMeasuredWidth());
     }
 
-    private void updateExtensionsToolbarWidth() {
+    private void updateExtensionsToolbarWidth(int toolbarWidth) {
         if (mExtensionsToolbarCoordinator == null) {
             return;
         }
         int buttonWidth = getResources().getDimensionPixelSize(R.dimen.toolbar_button_width);
         mExtensionsToolbarCoordinator.getRequestAccessButtonWidthConsumer().updateVisibility(0);
+        int poppedWidth =
+                mExtensionsToolbarCoordinator
+                        .getPoppedOutActionWidthConsumer()
+                        .updateVisibility(buttonWidth);
+        int menuWidth =
+                mExtensionsToolbarCoordinator
+                        .getMenuButtonWidthConsumer()
+                        .updateVisibility(buttonWidth);
+
+        int effectiveToolbarWidth =
+                toolbarWidth > 0
+                        ? toolbarWidth
+                        : getResources().getDisplayMetrics().widthPixels;
+        int otherButtonsWidth = 0;
+        if (mHomeButton != null && mHomeButton.getVisibility() != GONE) {
+            otherButtonsWidth += Math.max(mHomeButton.getMeasuredWidth(), buttonWidth);
+        }
+        if (mToolbarBackButton != null && mToolbarBackButton.getVisibility() != GONE) {
+            otherButtonsWidth += Math.max(mToolbarBackButton.getMeasuredWidth(), buttonWidth);
+        }
+        if (mToolbarButtonsContainer != null) {
+            for (int i = 0; i < mToolbarButtonsContainer.getChildCount(); i++) {
+                View child = mToolbarButtonsContainer.getChildAt(i);
+                if (child.getVisibility() == GONE
+                        || child.getId() == R.id.extensions_toolbar_container) {
+                    continue;
+                }
+                otherButtonsWidth += Math.max(child.getMeasuredWidth(), buttonWidth);
+            }
+        }
+        int minLocationBarWidth =
+                Math.round(190 * getResources().getDisplayMetrics().density);
+        int availableForPinned =
+                Math.max(
+                        0,
+                        effectiveToolbarWidth
+                                - otherButtonsWidth
+                                - menuWidth
+                                - poppedWidth
+                                - minLocationBarWidth);
         mExtensionsToolbarCoordinator
-                .getPoppedOutActionWidthConsumer()
-                .updateVisibility(buttonWidth);
-        mExtensionsToolbarCoordinator.getMenuButtonWidthConsumer().updateVisibility(buttonWidth);
-        mExtensionsToolbarCoordinator.getActionListWidthConsumer().updateVisibility(0);
+                .getActionListWidthConsumer()
+                .updateVisibility(availableForPinned);
     }
 
     @Override
@@ -723,7 +761,7 @@ public class ToolbarPhone extends ToolbarLayout
             super.onMeasure(widthMeasureSpec, heightMeasureSpec);
             return;
         }
-        updateExtensionsToolbarWidth();
+        updateExtensionsToolbarWidth(MeasureSpec.getSize(widthMeasureSpec));
         if (!mDisableLocationBarRelayout) {
             super.onMeasure(widthMeasureSpec, heightMeasureSpec);
 
