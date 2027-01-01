@@ -139,3 +139,25 @@ managed-footnote {
    * is clickable. */
   z-index: 1;
 }
+
+@media (max-width: 560px) {
+  .section-header-contents {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #pinned-toggle-container {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  #pinned-toggle-label {
+    flex: 1;
+    margin-inline-end: 12px;
+  }
+
+  #pinned-toggle {
+    flex-shrink: 0;
+  }
+}

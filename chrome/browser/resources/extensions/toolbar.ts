@@ -171,8 +171,10 @@ export class ExtensionsToolbarElement extends ExtensionsToolbarElementBase {
         drawer.offsetTop;
       }
     } else {
-      if (previous === undefined) {
+      if (previous === undefined ||
+          window.matchMedia('(max-width: 600px)').matches) {
         drawer.hidden = true;
+        this.expanded_ = false;
         return;
       }
 

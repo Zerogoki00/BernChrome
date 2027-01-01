@@ -16,7 +16,9 @@
   box-sizing: border-box;
   color: var(--google-grey-900);
   display: flex;
-  height: var(--cr-toolbar-height);
+  flex-wrap: var(--cr-toolbar-flex-wrap, nowrap);
+  height: var(--cr-toolbar-height-override, var(--cr-toolbar-height));
+  min-height: var(--cr-toolbar-height);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -43,6 +45,9 @@ h1 {
 }
 
 #leftContent {
+  align-items: center;
+  display: flex;
+  min-height: var(--cr-toolbar-row-min-height, auto);
   position: relative;
   transition: opacity 100ms;
 }
@@ -69,13 +74,22 @@ cr-icon-button {
 }
 
 #centeredContent {
+  align-items: center;
   display: flex;
   flex: 1 1 0;
   justify-content: center;
+  min-height: var(--cr-toolbar-row-min-height, auto);
+  padding-inline-end: var(--cr-toolbar-centered-padding-inline-end, 0);
+}
+
+#rightContent {
+  box-sizing: border-box;
+  flex-basis: var(--cr-toolbar-right-content-flex-basis, auto);
 }
 
 #rightSpacer {
-  padding-inline-end: 12px;
+  padding-inline-end: var(--cr-toolbar-right-spacer-padding-inline-end, 12px);
+  padding-inline-start: var(--cr-toolbar-right-spacer-padding-inline-start, 0);
 }
 
 :host([narrow]) #centeredContent {
