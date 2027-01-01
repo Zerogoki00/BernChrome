@@ -5,7 +5,7 @@
 <h1 align="center">BernChrome</h1>
 
 <p align="center">
-  A Chromium-based Android browser (currently based on Chromium <strong>159.0.8154.112</strong>) focused on full <strong>WebExtensions support (including Manifest V2)</strong>, clean privacy defaults, and practical mobile UI/UX options.
+  A Chromium-based Android browser (currently based on Chromium <strong>160.0.8195.92</strong>) focused on full <strong>WebExtensions support (including Manifest V2)</strong>, clean privacy defaults, and practical mobile UI/UX options.
 </p>
 
 <p align="center">
@@ -31,6 +31,9 @@
   - **Supported protocols & PAC:** **HTTP**, **HTTPS**, **SOCKS4**, **SOCKS5**, and **PAC script (URL)** (`http://`, `https://`, or `data:`), with a **Mandatory PAC** toggle and configurable **Bypass list**.
   - **Proxy authentication:** Optional username and password support for **HTTP/HTTPS** (automatic `407` proxy auth) and **SOCKS5 (RFC 1929)** username/password authentication, stored locally in profile preferences and omitted from NetLog/extensions.
   - **Extension coexistence:** Remembers your custom configuration across mode switches; when a `chrome.proxy` extension takes control, the Proxy menu automatically greys out with a *"Managed by an extension"* notice and restores your saved settings once the extension releases control.
+- **Ultimatum `#Net` & Low-Level Extension APIs:**
+  - **`#Net`** (`hash://` / signed / related URL schemes, `HashNetRequestManager`, Blink `HashNet` API, `settings.hashnet.*` prefs).
+  - **`chrome.profiles`**, **`chrome.diskCache`**, **`chrome.hstsCache`**, **`chrome.sqliteCache`**, and **`chrome.localStorages`** extension APIs (enabled under `enable_extensions_core` on Android).
 - **UI/UX Options:**
   - **Pure-black AMOLED theme** (`Settings > Appearance > Theme`)
   - **Global Tab Groups ON/OFF toggle** (`Settings > Tabs and tab groups`, **OFF by default**, takes effect immediately without restarting)
@@ -83,7 +86,7 @@ The built APK will be output to `out/Release/apks/ChromePublic.apk` with package
 
 ## Release Naming
 
-Releases use `v<chromium>-r<N>` tags and `BernChrome-<chromium>-r<N>-<abi>.apk` filenames (e.g., `v159.0.8154.112-r1`, `v159.0.8154.112-r2`). Set `bernchrome_revision = N` (1–26) in `args.gn` when cutting additional releases on the same upstream Chromium version so Android `versionCode` increments monotonically while keeping `versionName`, `chrome/VERSION`, and the User-Agent string strictly numeric (`<chromium>`).
+Releases use `v<chromium>-r<N>` tags and `BernChrome-<chromium>-r<N>-<abi>.apk` filenames (e.g., `v160.0.8195.92-r1`, `v160.0.8195.92-r2`). Set `bernchrome_revision = N` (1–26) in `args.gn` when cutting additional releases on the same upstream Chromium version so Android `versionCode` increments monotonically while keeping `versionName`, `chrome/VERSION`, and the User-Agent string strictly numeric (`<chromium>`).
 
 ## Credits
 
