@@ -255,3 +255,28 @@ cr-tooltip {
   height: 0;
   overflow: hidden;
 }
+
+@media (max-width: 560px) {
+  #card,
+  #card.review-prompting-enabled,
+  #card.dev-mode,
+  #card.dev-mode.review-prompting-enabled {
+    height: auto;
+    min-height: var(--extensions-card-height);
+  }
+
+  #main {
+    padding: 14px 16px;
+  }
+
+  #content {
+    margin-inline-start: 14px;
+  }
+
+  #button-strip {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: var(--cr-section-min-height);
+    padding-inline-end: 16px;
+  }
+}
