@@ -16,9 +16,11 @@ import androidx.annotation.DrawableRes;
 import androidx.annotation.Px;
 
 import org.chromium.build.annotations.NullMarked;
+import org.chromium.chrome.browser.night_mode.NightModeUtils;
 import org.chromium.chrome.browser.ui.android.bars_common.CaptureSafeRippleDrawable;
 import org.chromium.chrome.browser.ui.theme.BrandedColorScheme;
 import org.chromium.components.browser_ui.styles.IncognitoColors;
+import org.chromium.components.browser_ui.styles.SemanticColorUtils;
 import org.chromium.components.browser_ui.widget.highlight.ViewHighlighter.HighlightParams;
 import org.chromium.components.browser_ui.widget.highlight.ViewHighlighter.HighlightShape;
 import org.chromium.ui.base.ViewUtils;
@@ -52,6 +54,9 @@ public class BottomBarUtils {
      * @return The background color int.
      */
     public static @ColorInt int getBottomBarBackgroundColor(Context context, boolean isIncognito) {
+        if (!isIncognito && NightModeUtils.isAmoledThemeEnabled()) {
+            return SemanticColorUtils.getColorSurface(context);
+        }
         return IncognitoColors.getColorSurfaceContainerHigh(context, isIncognito);
     }
 
