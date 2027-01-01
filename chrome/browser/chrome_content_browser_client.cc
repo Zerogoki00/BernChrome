@@ -430,6 +430,7 @@
 #include "net/base/url_util.h"
 #include "net/cookies/cookie_setting_override.h"
 #include "net/cookies/site_for_cookies.h"
+#include "net/url_request/hash_net_utils.h"
 #include "net/ssl/client_cert_store.h"
 #include "net/ssl/ssl_cert_request_info.h"
 #include "net/ssl/ssl_private_key.h"
@@ -4813,6 +4814,28 @@ void ChromeContentBrowserClient::OverrideWebPreferences(
   if (!prefs->GetBoolean(prefs::kWebKitJavascriptEnabled)) {
     web_prefs->javascript_enabled = false;
   }
+
+  std::string private_key = prefs->GetString(prefs::kHashNetPrivateKey);
+  std::string public_key = net::DerivePublicKeyFromPrivate(private_key);
+  web_prefs->hash_net_public_key = public_key;
+
+  std::string product_sub = prefs->GetString(prefs::kChameleonProductSub);
+  web_prefs->product_sub = product_sub;
+
+  bool product_sub_substitution = prefs->GetBoolean(prefs::kChameleonProductSubSubstitution);
+  web_prefs->product_sub_substitution = product_sub_substitution;
+
+  std::string platform = prefs->GetString(prefs::kChameleonPlatform);
+  web_prefs->platform = platform;
+
+  bool platform_substitution = prefs->GetBoolean(prefs::kChameleonPlatformSubstitution);
+  web_prefs->platform_substitution = platform_substitution;
+
+  std::string vendor = prefs->GetString(prefs::kChameleonVendor);
+  web_prefs->vendor = vendor;
+
+  bool vendor_substitution = prefs->GetBoolean(prefs::kChameleonVendorSubstitution);
+  web_prefs->vendor_substitution = vendor_substitution;
 
   if (!prefs->GetBoolean(prefs::kWebKitWebSecurityEnabled)) {
     web_prefs->web_security_enabled = false;

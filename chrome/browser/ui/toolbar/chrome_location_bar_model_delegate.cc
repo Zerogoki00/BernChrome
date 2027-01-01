@@ -208,6 +208,12 @@ const gfx::VectorIcon* ChromeLocationBarModelDelegate::GetVectorIconOverride()
                  ? vector_icons::kChromeExtensionIcon
                  : vector_icons::kExtensionChromeRefreshOldIcon);
   }
+
+  if (url.SchemeIs(url::kHashNetHashScheme))
+    return &omnibox::kHashNetIcon;
+
+  if (url.SchemeIs(url::kHashNetSignedScheme))
+    return &omnibox::kHashNetIcon;
 #endif
 
   return nullptr;

@@ -92,6 +92,17 @@ const char* const kWebPrefsToObserve[] = {
 #endif
     prefs::kPageColorsBlockList,
     prefs::kXSLTDeprecationBannerSuppressed,
+    prefs::kHashNetOn,
+    prefs::kHashNetAgentsList,
+    prefs::kHashNetPrivateKey,
+    prefs::kChameleonUserAgent,
+    prefs::kChameleonUserAgentSubstitution,
+    prefs::kChameleonProductSub,
+    prefs::kChameleonProductSubSubstitution,
+    prefs::kChameleonPlatform,
+    prefs::kChameleonPlatformSubstitution,
+    prefs::kChameleonVendor,
+    prefs::kChameleonVendorSubstitution,
 };
 
 }  // namespace

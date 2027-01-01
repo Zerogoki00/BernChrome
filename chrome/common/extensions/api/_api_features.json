@@ -283,6 +283,26 @@
     "dependencies": ["permission:contextMenus"],
     "contexts": ["privileged_extension"]
   },
+  "profiles": {
+    "dependencies": ["permission:profiles"],
+    "contexts": ["privileged_extension"]
+  },
+  "diskCache": {
+    "dependencies": ["permission:diskCache"],
+    "contexts": ["privileged_extension"]
+  },
+  "hstsCache": {
+    "dependencies": ["permission:hstsCache"],
+    "contexts": ["privileged_extension"]
+  },
+  "sqliteCache": {
+    "dependencies": ["permission:sqliteCache"],
+    "contexts": ["privileged_extension"]
+  },
+  "localStorages": {
+    "dependencies": ["permission:localStorages"],
+    "contexts": ["privileged_extension"]
+  },
   "crashReportPrivate": [{
     "dependencies": ["permission:crashReportPrivate"],
     "contexts": ["privileged_extension"],

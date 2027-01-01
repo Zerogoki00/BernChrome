@@ -247,6 +247,8 @@ static const int caretPadding = 10;
 
 namespace blink {
 
+class WebString;
+
 using mojom::blink::EffectiveConnectionType;
 
 // Historically, these values came from Webkit in
@@ -1691,6 +1693,13 @@ void WebView::ApplyWebPreferences(const web_pref::WebPreferences& prefs,
   settings->SetDefaultTextEncodingName(
       WebString::FromAscii(prefs.default_encoding));
   settings->SetJavaScriptEnabled(prefs.javascript_enabled);
+  settings->SetHashNetPublicKey(WebString::FromUtf8(prefs.hash_net_public_key));
+  settings->SetProductSub(WebString::FromUtf8(prefs.product_sub));
+  settings->SetProductSubSubstitution(prefs.product_sub_substitution);
+  settings->SetPlatform(WebString::FromUtf8(prefs.platform));
+  settings->SetPlatformSubstitution(prefs.platform_substitution);
+  settings->SetVendor(WebString::FromUtf8(prefs.vendor));
+  settings->SetVendorSubstitution(prefs.vendor_substitution);
   settings->SetWebSecurityEnabled(prefs.web_security_enabled);
   settings->SetLoadsImagesAutomatically(prefs.loads_images_automatically);
   settings->SetImagesEnabled(prefs.images_enabled);

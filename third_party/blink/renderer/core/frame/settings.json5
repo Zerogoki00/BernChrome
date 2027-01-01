@@ -74,6 +74,41 @@
       type: "String",
     },
 
+    {
+      name: "productSub",
+      type: "String",
+    },
+
+    {
+      name: "productSubSubstitution",
+      type: "bool",
+    },
+
+    {
+      name: "platform",
+      type: "String",
+    },
+
+    {
+      name: "platformSubstitution",
+      type: "bool",
+    },
+
+    {
+      name: "vendor",
+      type: "String",
+    },
+
+    {
+      name: "vendorSubstitution",
+      type: "bool",
+    },
+
+    {
+      name: "hashNetPublicKey",
+      type: "String",
+    },
+
     // Do not hide chars typed in password fields immediately, but let the last char stay
     // visible for N seconds, configured by the passwordEchoDurationInSeconds setting.
 

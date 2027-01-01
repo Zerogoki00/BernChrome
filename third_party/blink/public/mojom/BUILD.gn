@@ -76,6 +76,7 @@ mojom("mojom_platform") {
     "background_sync/background_sync.mojom",
     "badging/badging.mojom",
     "browser_interface_broker.mojom",
+    "cache_storage_raw/cache_storage_raw.mojom",
     "cache_storage/cache_storage.mojom",
     "call_stack_generator/call_stack_generator.mojom",
     "choosers/color_chooser.mojom",

@@ -77,6 +77,11 @@ std::u16string GetSecurityChipText(const LocationBarModel* model,
     return l10n_util::GetStringUTF16(IDS_OMNIBOX_READER_MODE);
   }
 
+  if (model->GetURL().SchemeIs(url::kHashNetHashScheme) ||
+      model->GetURL().SchemeIs(url::kHashNetSignedScheme)) {
+    return std::u16string(u"HashNet");  // without localizations!!!
+  }
+
   return model->GetSecureDisplayText();
 }
 
@@ -89,6 +94,8 @@ bool ShouldShowSecurityChipText(const LocationBarModel* model,
 
   const GURL& url = model->GetURL();
   if (url.SchemeIs(content::kChromeUIScheme) ||
+      url.SchemeIs(url::kHashNetHashScheme) ||
+      url.SchemeIs(url::kHashNetSignedScheme) ||
       url.SchemeIs(extensions::kExtensionScheme) ||
       url.SchemeIs(url::kFileScheme) ||
       url.SchemeIs(web_distiller::kWebDistillerScheme) ||

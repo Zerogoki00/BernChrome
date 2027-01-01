@@ -133,6 +133,8 @@ class HistoryDatabase : public DownloadDatabase,
   // Returns true if at least one `Transaction` is active on the database.
   bool HasActiveTransactions() const { return db_.HasActiveTransactions(); }
 
+  std::unique_ptr<sql::SqliteResponse> ExecRawSql(std::string request, base::ListValue bindings);
+
   // Drops all tables except the URL, and download tables, and recreates them
   // from scratch. This is done to rapidly clean up stuff when deleting all
   // history. It is faster and less likely to have problems that deleting all

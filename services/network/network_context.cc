@@ -885,6 +885,15 @@ NetworkContext::NetworkContext(
       std::move(on_url_request_context_builder_configured));
   url_request_context_ = url_request_context_owner_.url_request_context.get();
 
+  url_request_context_->SetHashNetOn(params_->hash_net_on);
+  hash_net_on_ = params_->hash_net_on;
+
+  url_request_context_->SetHashNetAgentsList(params_->hash_net_agents_list);
+  hash_net_agents_ = params_->hash_net_agents_list;
+
+  url_request_context_->SetHashNetPrivateKey(params_->hash_net_private_key);
+  hash_net_private_key_ = params_->hash_net_private_key;
+
   cookie_manager_ = std::make_unique<CookieManager>(
       url_request_context_, std::move(session_cleanup_cookie_store),
       std::move(params_->cookie_manager_params));
@@ -1182,6 +1191,33 @@ std::unique_ptr<NetworkContext> NetworkContext::CreateForTesting(
 void NetworkContext::SetCertVerifierForTesting(
     net::CertVerifier* cert_verifier) {
   g_cert_verifier_for_testing = cert_verifier;
+}
+
+void NetworkContext::SetHashNetOn(bool new_hash_net_on) {
+  hash_net_on_ = new_hash_net_on;
+  url_request_context_->SetHashNetOn(new_hash_net_on);
+}
+
+bool NetworkContext::GetHashNetOn() const {
+  return hash_net_on_;
+}
+
+void NetworkContext::SetHashNetAgentsList(const std::string& new_hash_net_agents) {
+  hash_net_agents_ = new_hash_net_agents; // TODO REMOVE
+  url_request_context_->SetHashNetAgentsList(new_hash_net_agents);
+}
+
+std::string NetworkContext::GetHashNetAgentsList() const {
+  return hash_net_agents_;
+}
+
+void NetworkContext::SetHashNetPrivateKey(const std::string& new_hash_net_private_key) {
+  hash_net_private_key_ = new_hash_net_private_key; // TODO REMOVE
+  url_request_context_->SetHashNetPrivateKey(params_->hash_net_private_key);
+}
+
+std::string NetworkContext::GetHashNetPrivateKey() const { // NOT SURE IF WE EVEN NEED THIS ANYMORE
+  return hash_net_private_key_;
 }
 
 void NetworkContext::CreateURLLoaderFactory(
@@ -1689,6 +1725,229 @@ void NetworkContext::ClearHttpCacheInternal(base::Time start_time,
   StartHttpCacheDataRemover(std::move(filter), start_time, end_time,
                             std::move(callback));
 }
+
+// start of disk_cache webextensions api support
+disk_cache::Backend* NetworkContext::GetHttpCacheBackend(std::string& status) {
+  net::HttpCache* http_cache = url_request_context_->http_transaction_factory()->GetCache();
+  if (!http_cache) {
+    status = "http cache not found";
+    return nullptr;
+  }
+
+  disk_cache::Backend* backend = http_cache->GetCurrentBackend();
+  if (!backend) {
+    status = "http cache backend not found";
+    return nullptr;
+  }
+  return backend;
+}
+
+// GetHttpCacheKeys
+void NetworkContext::OnHttpCacheKeys(GetHttpCacheKeysCallback callback, std::unique_ptr<disk_cache::KeysResult> keysResult) {
+  auto response = network::mojom::DiskCacheKeysResponse::New();
+  response->status = keysResult->status;
+  if (keysResult->status == "ok") {
+    response->keys = std::move(keysResult->keys);
+  }
+  std::move(callback).Run(std::move(response));
+}
+
+void NetworkContext::GetHttpCacheKeys(GetHttpCacheKeysCallback callback) {
+  std::string status;
+  disk_cache::Backend* backend = GetHttpCacheBackend(status);
+  if (!backend) {
+    auto response = network::mojom::DiskCacheKeysResponse::New();
+    response->status = status;
+    std::move(callback).Run(std::move(response));
+    return;
+  }
+
+  if (!keys_exec_)
+    keys_exec_ = std::make_unique<disk_cache::CacheStorageRawApiKeys>();
+
+  auto keys_callback = base::BindOnce(&NetworkContext::OnHttpCacheKeys,
+                   weak_factory_.GetWeakPtr(), std::move(callback));
+  keys_exec_->Run(base::FilePath(), backend, std::move(keys_callback));
+}
+
+// GetHttpCacheEntry
+void NetworkContext::OnHttpCacheEntry(GetHttpCacheEntryCallback callback, std::unique_ptr<disk_cache::RawEntryResult> entryResult) {
+  auto response = network::mojom::DiskCacheEntryResponse::New();
+  response->status = entryResult->status;
+  if (entryResult->status == "ok") {
+    auto entry = network::mojom::DiskCacheEntry::New();
+    entry->key = std::move(entryResult->entry->key);
+    entry->stream0 = std::move(entryResult->entry->stream0);
+    entry->stream1 = std::move(entryResult->entry->stream1);
+    if (entryResult->entry->ranges.has_value()) {
+      std::vector<network::mojom::DiskCacheEntryRangePtr> ranges = {};
+      for (auto& it : entryResult->entry->ranges.value()) {
+        auto range = network::mojom::DiskCacheEntryRange::New(it.first, it.second);
+        ranges.push_back(std::move(range));
+      }
+      entry->ranges = std::move(ranges);
+    } else {
+      entry->stream2 = std::move(entryResult->entry->stream2);
+    }
+    response->entry = std::move(entry);
+  }
+  std::move(callback).Run(std::move(response));
+}
+
+void NetworkContext::GetHttpCacheEntry(const std::string& key, GetHttpCacheEntryCallback callback) {
+  std::string status;
+  disk_cache::Backend* backend = GetHttpCacheBackend(status);
+  if (!backend) {
+    auto response = network::mojom::DiskCacheEntryResponse::New();
+    response->status = status;
+    std::move(callback).Run(std::move(response));
+    return;
+  }
+
+  if (!entry_exec_)
+    entry_exec_ = std::make_unique<disk_cache::CacheStorageRawApiGetEntry>();
+
+  auto entry_callback = base::BindOnce(&NetworkContext::OnHttpCacheEntry,
+                   weak_factory_.GetWeakPtr(), std::move(callback));
+  entry_exec_->Run(base::FilePath(), backend, key, std::move(entry_callback));
+}
+
+// PutHttpCacheEntry
+void NetworkContext::OnHttpCachePutEntry(PutHttpCacheEntryCallback callback, std::string& status) {
+  std::move(callback).Run(status);
+}
+
+void NetworkContext::PutHttpCacheEntry(const mojom::DiskCacheEntryPtr entry, PutHttpCacheEntryCallback callback) {
+  std::string status;
+  disk_cache::Backend* backend = GetHttpCacheBackend(status);
+  if (!backend) {
+    std::move(callback).Run(std::move(status));
+    return;
+  }
+
+  if (!put_entry_exec_)
+    put_entry_exec_ = std::make_unique<disk_cache::CacheStorageRawApiPutEntry>();
+
+  auto put_entry_callback = base::BindOnce(&NetworkContext::OnHttpCachePutEntry,
+                   weak_factory_.GetWeakPtr(), std::move(callback));
+
+  auto raw_entry = std::make_unique<disk_cache::RawEntry>();
+  raw_entry->key = entry->key;
+  raw_entry->stream0 = std::move(entry->stream0);
+  raw_entry->stream1 = std::move(entry->stream1);
+
+  if (entry->ranges.has_value()) {
+    std::vector<std::pair<int64_t, size_t>> ranges = {};
+    for (const network::mojom::DiskCacheEntryRangePtr& range : entry->ranges.value()) {
+      std::pair<int64_t, size_t> new_range = std::make_pair(range->offset, static_cast<size_t>(range->length));
+      ranges.push_back(std::move(new_range));
+    }
+    raw_entry->ranges = std::move(ranges);
+  } else {
+    raw_entry->stream2 = std::move(entry->stream2);
+  }
+
+  put_entry_exec_->Run(base::FilePath(), backend, std::move(raw_entry), std::move(put_entry_callback));
+}
+
+// DeleteHttpCacheEntry
+void NetworkContext::OnHttpCacheDeleteEntry(DeleteHttpCacheEntryCallback callback, std::string& status) {
+  std::move(callback).Run(status);
+}
+
+void NetworkContext::DeleteHttpCacheEntry(const std::string& key, DeleteHttpCacheEntryCallback callback) {
+  std::string status;
+  disk_cache::Backend* backend = GetHttpCacheBackend(status);
+  if (!backend) {
+    std::move(callback).Run(std::move(status));
+    return;
+  }
+
+  if (!delete_exec_)
+    delete_exec_ = std::make_unique<disk_cache::CacheStorageRawApiDeleteEntry>();
+
+  auto delete_callback = base::BindOnce(&NetworkContext::OnHttpCacheDeleteEntry,
+                   weak_factory_.GetWeakPtr(), std::move(callback));
+  delete_exec_->Run(base::FilePath(), backend, key, std::move(delete_callback));
+}
+// end of disk_cache webextensions api support
+
+// start of hsts_cache webextensions api support
+void NetworkContext::GetHstsCacheKeys(GetHstsCacheKeysCallback callback) {
+  auto* ts_state = url_request_context_->transport_security_state();
+  auto keys_array = ts_state->GetHSTSKeys();
+  std::vector<std::vector<uint8_t>> keys_vector;
+  for(auto it = keys_array.begin(); it != keys_array.end(); ++it) {
+    keys_vector.push_back(std::vector<uint8_t>(it->begin(), it->end()));
+  }
+  auto response = network::mojom::HstsCacheKeysResponse::New();
+  response->status = "ok";
+  response->keys = std::move(keys_vector);
+  std::move(callback).Run(std::move(response));
+}
+
+// GetHstsCacheEntry
+void NetworkContext::GetHstsCacheEntry(const std::vector<uint8_t>& key, GetHstsCacheEntryCallback callback) {
+  mojom::HstsCacheGetEntryResponsePtr response = mojom::HstsCacheGetEntryResponse::New();
+  auto* ts_state = url_request_context_->transport_security_state();
+  bool success;
+  auto host = ts_state->ToHSTSKey(key, success);
+  if (!success) {
+    response->status = "illformed key";
+    std::move(callback).Run(std::move(response));
+    return;
+  }
+
+  bool found;
+  auto hsts_entry = ts_state->GetHSTSEntry(host, found);
+  if (found) {
+    response->status = "ok";
+    mojom::HstsCacheEntryPtr entry = mojom::HstsCacheEntry::New();
+    entry->key = key;
+    entry->upgrade_mode = hsts_entry.upgrade_mode;
+    entry->last_observed = hsts_entry.last_observed.InMillisecondsFSinceUnixEpochIgnoringNull();
+    entry->expiry = hsts_entry.expiry.InMillisecondsFSinceUnixEpochIgnoringNull();
+    entry->include_subdomains = hsts_entry.include_subdomains;
+
+    response->entry = std::move(entry);
+  } else {
+    response->status = "not found";
+  }
+  std::move(callback).Run(std::move(response));
+}
+
+void NetworkContext::PutHstsCacheEntry(const mojom::HstsCacheEntryPtr entry, PutHstsCacheEntryCallback callback) {
+  auto* ts_state = url_request_context_->transport_security_state();
+  bool success;
+  auto host = ts_state->ToHSTSKey(entry->key, success);
+  if (!success) {
+    std::move(callback).Run("illformed key");
+    return;
+  }
+
+  net::TransportSecurityState::STSState hsts_entry;
+  hsts_entry.last_observed = base::Time::FromMillisecondsSinceUnixEpoch(entry->last_observed);
+  hsts_entry.expiry = base::Time::FromMillisecondsSinceUnixEpoch(entry->expiry);
+  hsts_entry.upgrade_mode = static_cast<net::TransportSecurityState::STSState::UpgradeMode>(entry->upgrade_mode);
+  hsts_entry.include_subdomains = entry->include_subdomains;
+
+  std::string status = ts_state->PutHSTSEntry(host, hsts_entry);
+  std::move(callback).Run(status);
+}
+
+void NetworkContext::DeleteHstsCacheEntry(const std::vector<uint8_t>& key, DeleteHstsCacheEntryCallback callback) {
+  auto* ts_state = url_request_context_->transport_security_state();
+  bool success;
+  auto host = ts_state->ToHSTSKey(key, success);
+  if (!success) {
+    std::move(callback).Run("illformed key");
+    return;
+  }
+
+  std::string status = ts_state->DeleteHSTSEntry(host);
+  std::move(callback).Run(std::move(status));
+}
+// end of hsts_cache webextensions api support
 
 void NetworkContext::ComputeHttpCacheSize(
     base::Time start_time,

@@ -41,6 +41,8 @@ class CORE_EXPORT Navigator final : public NavigatorBase,
 
   bool webdriver() const;
 
+  String productSub() const override;
+  String vendor() const override;
   String platform() const override;
 
   String GetAcceptLanguages() override;
